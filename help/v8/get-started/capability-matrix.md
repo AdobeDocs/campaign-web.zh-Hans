@@ -52,9 +52,9 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: edf7c06a791d6b41622ff1dd93aa02cac7b94b33
 workflow-type: tm+mt
-source-wordcount: '2498'
+source-wordcount: '2491'
 ht-degree: 94%
 ---
 # Campaign Web 和 Campaign 客户端控制台 {#capabilities-matrix}
@@ -192,7 +192,7 @@ Adobe Campaign Web 用户界面带有全新的电子邮件设计器，通过其�
 以下集成功能可在 Campaign 客户端控制台中使用，但在 Campaign Web 用户界面中还无法使用。 使用提供的链接浏览 Campaign v8（客户端控制台）文档，并了解有关这些集成的更多信息：
 
 * Adobe Analytics 数据使用和 KPI 共享。 [了解详情](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aa.html?lang=zh-Hans){target="_blank"}
-* 与[!DNL Adobe CX Enterprise]共享受众(Adobe Audience Manager)。 [了解详情](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=zh-Hans){target="_blank"}
+* 与[!DNL Adobe CX Enterprise]共享受众(Adobe Audience Manager)。 [了解详情](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}
 * 与 Adobe Target 集成。 [了解详情](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-at.html?lang=zh-Hans){target="_blank"}
 * 与 Adobe Experience Cloud 触发器集成。 [了解详情](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-triggers.html?lang=zh-Hans){target="_blank"}
 
