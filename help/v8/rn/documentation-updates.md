@@ -12,19 +12,23 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 100%
+source-wordcount: '167'
+ht-degree: 83%
 ---
 # 文档更新 {#latest-updates}
 
 此页面列出了 Adobe Campaign Web 的所有文档更新。
 
+## 2026年11 {#november-2026}
+
+* 添加了有关已禁用活动的注释：如果启用的活动需要来自已禁用活动的数据，则无法启动工作流。 请改为暂停活动。 [了解更多信息](../workflows/orchestrate-activities.md#manage)
+
 ## 2026 年 6 月 {#june-2026}
 
-* 添加了有关针对 CJK 语言（日语、韩语、简体中文、繁体中文）的直邮投放编码要求的说明。 默认的 Latin-1 (1252) 编码不能表示 CJK 字符，从而导致文件预览为空。 用户必须在提取格式设置中选择 UTF-8 (65001)。 [了解更多](../direct-mail/content-direct-mail.md)
-* 新增了有关 CNIL 指南的页面，介绍电子邮件跟踪像素和相关的 Adobe Campaign 功能。 [了解更多](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}
+* 添加了有关针对 CJK 语言（日语、韩语、简体中文、繁体中文）的直邮投放编码要求的说明。 默认的 Latin-1 (1252) 编码不能表示 CJK 字符，从而导致文件预览为空。 用户必须在提取格式设置中选择 UTF-8 (65001)。 [了解更多信息](../direct-mail/content-direct-mail.md)
+* 新增了有关 CNIL 指南的页面，介绍电子邮件跟踪像素和相关的 Adobe Campaign 功能。 [了解更多信息](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}
 
 ## 2025 年 12 月 {#december-2025}
 
