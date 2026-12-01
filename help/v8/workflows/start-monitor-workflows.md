@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
+source-wordcount: '583'
 ht-degree: 5%
 ---
 # 启动和监测工作流 {#start-monitor}
@@ -23,6 +23,8 @@ ht-degree: 5%
 ## 启动工作流 {#start}
 
 要启动工作流，请导航到&#x200B;**[!UICONTROL 工作流]**&#x200B;菜单或关联的营销活动，然后单击画布右上角的&#x200B;**[!UICONTROL 开始]**&#x200B;按钮。
+
+如果启用的活动需要来自已禁用活动的数据，则无法启动工作流。 [了解详情](orchestrate-activities.md#manage)
 
 工作流运行后，画布中的每个活动都会按顺序执行，直到到达工作流结尾为止。
 
