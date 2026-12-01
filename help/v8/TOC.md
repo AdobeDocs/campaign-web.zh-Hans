@@ -6,7 +6,7 @@ title: Adobe Campaign Web 文档
 description: Campaign Web 文档
 breadcrumb-title: Campaign Web 用户界面
 nudge: true
-source-git-commit: fac753687b4d21f2b691ec3b1d30a839b2818eb9
+source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
 workflow-type: tm+mt
 source-wordcount: '1085'
 ht-degree: 97%
@@ -34,7 +34,7 @@ ht-degree: 97%
   + [选择属性并将其添加到收藏夹](get-started/attributes.md)
   + [权限](get-started/permissions.md)
   + [Campaign Web 和客户端控制台](get-started/capability-matrix.md)
-  + {hide-from-toc}[使用AI](get-started/ai-features.md)
+  + [使用AI](get-started/ai-features.md)
   + [从 Campaign Standard 到 v8](rn/acs-migration.md)
   + {hide-from-toc}[AI 驱动的上下文帮助](get-started/using-ai.md)
   + [常见问题解答](get-started/faq.md)
