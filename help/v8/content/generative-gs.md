@@ -24,7 +24,7 @@ ht-degree: 22%
 >[!CONTEXTUALHELP]
 >id="acw_generation_settings"
 >title="生成内容"
->abstract="精心制作和个性化定制您的传递内容后，可使用 AI 来提升您的内容质量。 使用此功能，您可以通过描述要生成什么来微调内容，从而简化个性化及提升内容的过程。"
+>abstract="精心制作和个性化定制您的传递内容后，可使用 AI 来提升您的内容质量。 使用此功能，您可以通过描述要生成什么来微调内容，从而简化个性化与内容优化过程。"
 
 >[!CONTEXTUALHELP]
 >id="acw_generation_context"

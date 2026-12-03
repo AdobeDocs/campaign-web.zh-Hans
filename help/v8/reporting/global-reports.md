@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 21%
+ht-degree: 42%
 ---
 # 全局报告入门 {#global-report-gs}
 
@@ -68,25 +68,25 @@ ht-degree: 21%
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="LINE投放概述"
->abstract="查看LINE要投放的消息、投放的消息和投放错误。"
+>title="LINE 投放概述"
+>abstract="查看 LINE 的要投放的消息、已投放的消息和投放错误。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
->title="LINE目标受众"
->abstract="查看LINE投放所定向的受众以及生成的投放结果。"
+>title="LINE 目标受众"
+>abstract="查看 LINE 投放的目标受众以及生成的投放结果。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
->title="LINE投放统计"
->abstract="查看LINE消息的关键投放结果，包括要投放的消息、投放的消息和投放错误。"
+>title="LINE 投放统计数据"
+>abstract="查看 LINE 消息的关键投放结果，包括要投放的消息、已投放的消息和投放错误。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
->title="LINE导致排除"
->abstract="查看目标用户档案从LINE投放中排除的原因，例如资格、验证或配置规则。"
+>title="LINE 排除原因"
+>abstract="查看目标轮廓被排除在 LINE 投放之外的原因，例如资格、验证或配置规则。"
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
->title="LINE投放吞吐量"
->abstract="查看LINE消息在一段时间内的发送速率。"
+>title="LINE 投放吞吐量"
+>abstract="查看 LINE 消息在一段时间内的发送速率。"
