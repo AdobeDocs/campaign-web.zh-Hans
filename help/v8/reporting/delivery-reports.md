@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 19%
+ht-degree: 21%
 ---
 # 投放报告入门 {#reports}
 
@@ -71,7 +71,7 @@ Adobe Campaign 提供了多种类型的报告，可供每次投放使用。 这�
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="LINE投放概述"
+>title="LINE 投放概述"
 >abstract="查看LINE投放要投放的消息、投放的消息和投放错误。"
 
 >[!CONTEXTUALHELP]
@@ -91,5 +91,5 @@ Adobe Campaign 提供了多种类型的报告，可供每次投放使用。 这�
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
->title="LINE投放吞吐量"
+>title="LINE 投放吞吐量"
 >abstract="**投放吞吐量**&#x200B;报告显示指定时间范围内LINE消息的投放速度。"

@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 9%
+ht-degree: 23%
 ---
 # 营销活动报告入门 {#campaign-reports}
 
@@ -49,7 +49,7 @@ ht-degree: 9%
 
    ![屏幕快照显示左菜单，其中包含渠道数据的报告选项和选项卡](assets/manage_campaign_report_4.png){zoomable="yes"}
 
-1. 在仪表板中，单击&#x200B;**[!UICONTROL 选择投放]**，以定向营销活动中包含的特定投放。
+1. 在仪表板中，单击&#x200B;**[!UICONTROL Select投放]**，以定向营销活动中包含的特定投放。
 
 1. 在&#x200B;**[!UICONTROL 投放吞吐量]**&#x200B;菜单中，选择&#x200B;**开始**&#x200B;和&#x200B;**[!UICONTROL 结束时间]**&#x200B;以关注特定数据。
 
@@ -68,19 +68,19 @@ ht-degree: 9%
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_deliveries_overview"
 >title="投放概述"
->abstract="查看LINE要投放的消息、投放的消息和投放错误。"
+>abstract="查看 LINE 的要投放的消息、已投放的消息和投放错误。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
 >title="初始目标受众统计信息"
->abstract="在执行LINE投放之前，查看初始目标群体和排除的用户档案。"
+>abstract="在执行 LINE 投放之前，查看初始目标群体和排除的轮廓。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
 >title="执行统计信息"
->abstract="查看LINE消息的处理和投放结果，包括投放的消息和错误。"
+>abstract="查看 LINE 消息的处理和投放结果，包括已投放的消息和错误。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="生成的点击流"
->abstract="查看LINE投放的收件人生成的跟踪链接活动。"
+>abstract="查看 LINE 投放的收件人生成的跟踪链接活动。"
