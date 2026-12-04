@@ -32,7 +32,7 @@ workflow-type: tm+mt
 source-wordcount: '659'
 ht-degree: 4%
 ---
-# 个性化您的内容 {#add-personalization}
+# 对内容进行个性化设置 {#add-personalization}
 
 >[!CONTEXTUALHELP]
 >id="acw_personalization_editor_add_current_date"
