@@ -56,7 +56,7 @@ ht-degree: 6%
 >[!CONTEXTUALHELP]
 >id="acw_personalization_editor_conditions"
 >title="条件"
->abstract="此菜单允许您利用助手功能来定义条件内容。"
+>abstract="此菜单允许您利用辅助函数来定义条件内容。"
 
 要使用表达式编辑器定义投放的条件内容，请执行以下步骤。 在此示例中，条件内容是根据收件人的语言（法语或英语）创建的。
 
@@ -116,7 +116,7 @@ ht-degree: 6%
 
 1. 创建或打开电子邮件投放，编辑其内容，然后单击&#x200B;**[!UICONTROL 编辑电子邮件正文]**&#x200B;按钮以打开电子邮件设计工作区。
 
-1. 选择一个内容组件并单击&#x200B;**[!UICONTROL 启用条件内容]**&#x200B;图标。
+1. Select内容组件，然后单击&#x200B;**[!UICONTROL 启用条件内容]**&#x200B;图标。
 
    ![在电子邮件设计器中显示“启用条件内容”图标的屏幕截图。](assets/condition-email-enable.png){zoomable="yes"}{width="800" align="center"}
 
