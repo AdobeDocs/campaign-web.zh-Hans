@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
-ht-degree: 4%
+source-wordcount: '2032'
+ht-degree: 2%
 ---
 # 将主题应用于您的电子邮件内容 {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="电子邮件设计器中的主题（LA）"
->abstract="应用可重复使用的主题样式和变量，确保电子邮件内容与您的品牌保持一致。 此功能仅面向一部分组织（限量发布）"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hans" text="请参阅发行说明"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"
@@ -92,11 +86,11 @@ ht-degree: 4%
 
 1. 若要开始，请创建新的[内容模板](../content/create-email-templates.md)。
 
-1. 选择创建或编辑主题&#x200B;**[!UICONTROL 选项。]**
+1. Select **[!UICONTROL 创建或编辑主题]**&#x200B;选项。
 
    ![显示“创建或编辑主题”选项的内容模板编辑器](assets/theme-create.png)
 
-1. 选择Adobe主题。 在此示例中，选择&#x200B;**[!UICONTROL 默认主题]**&#x200B;并单击&#x200B;**[!UICONTROL 创建]**。
+1. Select和Adobe主题。 在此示例中，选择&#x200B;**[!UICONTROL 默认主题]**&#x200B;并单击&#x200B;**[!UICONTROL 创建]**。
 
    已选择默认主题的![主题选择器和“创建”按钮](assets/theme-select.png)
 
@@ -114,7 +108,7 @@ ht-degree: 4%
 
 1. 从&#x200B;**[!UICONTROL 颜色]**&#x200B;选项卡：
 
-   * 使用&#x200B;**[!UICONTROL 编辑]**&#x200B;按钮为您的品牌设置带有默认颜色的&#x200B;**[!UICONTROL 调色板]**。 选择&#x200B;**[!UICONTROL 预设]**&#x200B;以快速创建颜色方案，或单独调整主题的每种颜色。 您也可以同时使用这两种方法。
+   * 使用&#x200B;**[!UICONTROL 编辑]**&#x200B;按钮为您的品牌设置带有默认颜色的&#x200B;**[!UICONTROL 调色板]**。 Select **[!UICONTROL 预设]**&#x200B;以快速创建配色方案，或单独调整主题的每种颜色。 您也可以同时使用这两种方法。
 
      ![使用预设和自定义颜色编辑主题调色板的动画](assets/theme-colors.gif)
 
@@ -154,7 +148,7 @@ ht-degree: 4%
 
 1. 您可以选择以下操作之一：
 
-   * 选择内置[电子邮件模板](../content/use-email-templates.md)以打开Email Designer。 系统会自动应用特定于每个模板的默认主题。
+   * Select内置的[电子邮件模板](../content/use-email-templates.md)以打开Email Designer。 系统会自动应用特定于每个模板的默认主题。
 
    * 从头开始设计[新内容](create-email-content.md)并选择&#x200B;**[!UICONTROL 使用主题]**&#x200B;以预定义样式主题开始。
 
@@ -226,7 +220,7 @@ ht-degree: 4%
 
 1. 在[!DNL Adobe Campaign]中，创建一个可视化片段，然后单击&#x200B;**[!UICONTROL 创建]**&#x200B;以设计片段的内容。 [了解如何操作](../content/create-fragment.md#create-from-scratch)
 
-1. 选择&#x200B;**[!UICONTROL 使用主题]**&#x200B;以预定义样式主题开始。
+1. Select **[!UICONTROL 使用主题]**&#x200B;以预定义的样式主题开始。
 
    ![片段电子邮件Designer开始选项，已选择使用主题](assets/fragment-use-themes.png){width="100%"}
 
@@ -240,13 +234,13 @@ ht-degree: 4%
 
    ![电子邮件Designer中的片段内容，主题边栏显示默认主题](assets/fragment-default-theme.png){width="100%" align="center" zoomable="yes"}
 
-1. 您可以选择其他主题来预览片段内容。 为此，请选择默认主题旁边的箭头，然后单击&#x200B;**[!UICONTROL 选择主题]**。
+1. 您可以选择其他主题来预览片段内容。 为此，请选择默认主题旁边的箭头，然后单击&#x200B;**[!UICONTROL Select主题]**。
 
-   ![带箭头的主题标题和为片段预览选择主题控件](assets/fragment-select-themes.png){width="40%"}
+   ![用于片段预览的带箭头和Select主题控件的主题标题](assets/fragment-select-themes.png){width="40%"}
 
 1. 您可以在&#x200B;**[!UICONTROL Adobe主题]**&#x200B;和&#x200B;**[!UICONTROL 我的主题]**&#x200B;选项卡之间导航，并为您的片段选择最多五个兼容的主题（从这两个选项卡）。
 
-   ![使用Adobe主题和“我的主题”选项卡的“选择兼容的主题”对话框](assets/fragment-select-compatible-themes.png){width=70%}
+   ![使用Select主题和“我的主题”选项卡的Adobe兼容主题对话框](assets/fragment-select-compatible-themes.png){width=70%}
 
    >[!CAUTION]
    >
@@ -254,11 +248,11 @@ ht-degree: 4%
 
 1. 单击&#x200B;**[!UICONTROL 关闭]**。
 
-1. 再次选择&#x200B;**[!UICONTROL 默认主题]**&#x200B;旁边的箭头。 现在，您可以在刚刚选择的其他主题之间切换，以预览每个样式渲染。
+1. 再次Select **[!UICONTROL 默认主题]**&#x200B;旁边的箭头。 现在，您可以在刚刚选择的其他主题之间切换，以预览每个样式渲染。
 
    ![已选择多个主题的片段画布在“主题”面板中预览](assets/fragment-selected-themes.png){width=90%}
 
-1. 再次单击&#x200B;**[!UICONTROL 选择主题]**&#x200B;以添加更多主题或更改您的选择。
+1. 再次单击&#x200B;**[!UICONTROL Select主题]**&#x200B;可添加更多主题或更改您的选择。
 
 ## 使模板与主题兼容 {#theme-convertor}
 
@@ -270,7 +264,7 @@ ht-degree: 4%
 
 1. 打开电子邮件[内容模板](../content/create-email-templates.md)并使用Email Designer编辑其内容。
 
-1. 选择右边栏上的&#x200B;**[!UICONTROL 主题]**&#x200B;图标，然后单击&#x200B;**[!UICONTROL 从内容生成主题]**&#x200B;按钮。
+1. Select右边栏上的&#x200B;**[!UICONTROL 主题]**&#x200B;图标，然后单击&#x200B;**[!UICONTROL 从内容生成主题]**&#x200B;按钮。
 
    ![主题面板，其中的“从内容生成主题”按钮突出显示](assets/generate-theme.png){width=100%}
 
