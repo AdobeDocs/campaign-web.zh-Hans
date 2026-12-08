@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 38%
+source-wordcount: '427'
+ht-degree: 29%
 ---
 # 连接 {#join}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn5"
->title="多个工作流分支和连接活动"
->abstract="现在支持多个分支。 您可以单击工具栏上的“添加分支”，而不是使用“分叉”。 AND-join 活动也已得到改进。 它现在是一个通用的 Join 活动，允许您在 AND 和 OR join 选项之间进行选择。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hans" text="请参阅发行说明"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_and-join"

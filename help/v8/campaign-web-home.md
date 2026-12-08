@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Adobe Campaign Web 用户界面文档 {#campaign-documentation}
 
@@ -66,13 +66,13 @@ ht-degree: 100%
 >[!BEGINTABS]
 
 
->[!TAB 2026 年 3 月版本]
+>[!TAB  26年9月版]
 
-3 月版本已上线。 Campaign Web 用户界面现已推出新功能和增强功能。 亮点包括：
+9月版已上线。 Campaign Web 用户界面现已推出新功能和增强功能。 亮点包括：
 
-* **架构创作（GA）**：直接在 Campaign Web UI 中创建和管理架构。
-* **电子邮件设计器中的主题（LA）**：应用可重复使用的主题样式和变量，确保电子邮件内容与您的品牌保持一致。
-* **工作流增强功能**：**自动投放**&#x200B;和&#x200B;**开始**&#x200B;活动现已可用，**连接**&#x200B;现支持 OR 选项。 现在，您还可以向工作流中添加多个分支。
+* **LINE频道** — 使用文本、图像或视频内容，在独立投放或工作流中，以及在您的其他频道旁创建和发送LINE消息。
+* **其他审批类型** — 除了内容和目标审批之外，您现在还可以要求Campaign投放的预算审批和投放开始审批。
+* **外部数据库扩充** — 您现在可以在&#x200B;**扩充**&#x200B;或&#x200B;**构建受众**&#x200B;活动中扩充外部数据库中的数据。
 
 如需完整概述，请查阅发行说明。
 

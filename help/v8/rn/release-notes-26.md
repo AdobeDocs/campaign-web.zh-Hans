@@ -42,11 +42,11 @@ _2026 年 8 月 18 日_
 
 ### 改进 {#26-8-improvements}
 
-* **打开跟踪**：您现在可以直接从 Campaign Web 用户界面启用或禁用打开跟踪。 这有助于您遵守数据保护法规。 [了解更多](../advanced-settings/delivery-settings.md#tracking-tab)
-* **项目列表视图**：现在，项目会在专用视图中列出，与营销活动、投放和工作流的展示方式类似。 您可以浏览现有项目并直接从此视图创建新项目。 [了解更多](../administration/plans-programs.md#create-program)
-* **自定义架构配置**：在&#x200B;**操作数据**&#x200B;部分中，您现在可以禁止对自定义架构的记录执行&#x200B;**复制**&#x200B;操作。 [了解更多](../administration/schemas-action-data.md#action-data)
-* **自定义过滤器**：在架构编辑器中，您现在可以使用新的&#x200B;**链接设置**&#x200B;对话框限制链接类型自定义过滤器的选取器中可用的值。 [了解更多](../administration/schemas-custom-filters.md#settings)
-* **架构验证**：您现在可以使用新的&#x200B;**检查**&#x200B;按钮，直接从架构编辑器验证架构的结构。 [了解更多](../administration/schemas-create-publish.md#create-new)
+* **打开跟踪**：您现在可以直接从 Campaign Web 用户界面启用或禁用打开跟踪。 这有助于您遵守数据保护法规。 [了解更多信息](../advanced-settings/delivery-settings.md#tracking-tab)
+* **项目列表视图**：现在，项目会在专用视图中列出，与营销活动、投放和工作流的展示方式类似。 您可以浏览现有项目并直接从此视图创建新项目。 [了解更多信息](../administration/plans-programs.md#create-program)
+* **自定义架构配置**：在&#x200B;**操作数据**&#x200B;部分中，您现在可以禁止对自定义架构的记录执行&#x200B;**复制**&#x200B;操作。 [了解更多信息](../administration/schemas-action-data.md#action-data)
+* **自定义过滤器**：在架构编辑器中，您现在可以使用新的&#x200B;**链接设置**&#x200B;对话框限制链接类型自定义过滤器的选取器中可用的值。 [了解更多信息](../administration/schemas-custom-filters.md#settings)
+* **架构验证**：您现在可以使用新的&#x200B;**检查**&#x200B;按钮，直接从架构编辑器验证架构的结构。 [了解更多信息](../administration/schemas-create-publish.md#create-new)
 * **文件夹安全性**：现在，文件夹上可执行的操作统一受操作员的权限管控，与客户端控制台的行为保持一致。 [了解详情](../get-started/work-with-folders.md#about-folders)。
   <!--* **Workflow and delivery templates (only msf???)**: When creating a new workflow or delivery, you must now explicitly select a template. A default template is no longer applied automatically.-->
 
@@ -139,16 +139,16 @@ _2026 年 7 月 28 日_
 ### 改进 {#26-7-improvements}
 
 * 已对&#x200B;**自定义架构配置**&#x200B;进行以下改进：
-  * 新的&#x200B;**操作数据**&#x200B;部分允许您限制自定义架构记录上的可用操作，而无论各个文件夹上配置的安全规则如何。 [了解更多](../administration/schemas-action-data.md)
-  * **自定义过滤器**&#x200B;已添加到&#x200B;**库存列表配置**&#x200B;部分。 它们允许您选择哪些属性在列表视图的过滤器窗格中显示为快速访问字段。 [了解更多](../administration/schemas-custom-filters.md)
+  * 新的&#x200B;**操作数据**&#x200B;部分允许您限制自定义架构记录上的可用操作，而无论各个文件夹上配置的安全规则如何。 [了解更多信息](../administration/schemas-action-data.md)
+  * **自定义过滤器**&#x200B;已添加到&#x200B;**库存列表配置**&#x200B;部分。 它们允许您选择哪些属性在列表视图的过滤器窗格中显示为快速访问字段。 [了解更多信息](../administration/schemas-custom-filters.md)
 
 * **工作流**&#x200B;已进行以下改进：
-  * 现在，删除工作流活动会更加灵活：当活动具有后续活动时，您可以选择删除所有后续活动、仅删除选定活动，或者在删除活动的同时将后续活动保留在新分支中。 [了解更多](../workflows/orchestrate-activities.md#delete-activity)
-  * 您现在可以断开两个工作流活动之间的过渡，而无需删除其中任一活动。 例如，您可以借此重新组织工作流图，将一组想要保留的活动暂时搁置在一旁，而无需删除它们再重新创建。 [了解更多](../workflows/orchestrate-activities.md#disconnect-transition)
-  * 现在，水平滚动条和垂直滚动条会显示在工作流画布周围，您可以通过直接拖动到要查看的区域来导航大型工作流。 [了解更多](../workflows/orchestrate-activities.md)
+  * 现在，删除工作流活动会更加灵活：当活动具有后续活动时，您可以选择删除所有后续活动、仅删除选定活动，或者在删除活动的同时将后续活动保留在新分支中。 [了解更多信息](../workflows/orchestrate-activities.md#delete-activity)
+  * 您现在可以断开两个工作流活动之间的过渡，而无需删除其中任一活动。 例如，您可以借此重新组织工作流图，将一组想要保留的活动暂时搁置在一旁，而无需删除它们再重新创建。 [了解更多信息](../workflows/orchestrate-activities.md#disconnect-transition)
+  * 现在，水平滚动条和垂直滚动条会显示在工作流画布周围，您可以通过直接拖动到要查看的区域来导航大型工作流。 [了解更多信息](../workflows/orchestrate-activities.md)
   * 现在，在保存或启动/重新启动工作流时，如果自您打开工作流后其他用户在 Web UI 或客户端控制台中修改了该工作流，则会显示警告。 您可以选择覆盖其他更改，重新加载工作流以获取最新版本，或者取消。
 
-* **发件人电子邮件地址**：您现在可以使用 **NmsDelivery_senderAddressMask** 选项，将投放的&#x200B;**发件人电子邮件**&#x200B;字段限制到预定义的地址列表。 [了解更多](../administration/options.md#restrict-sender-address)
+* **发件人电子邮件地址**：您现在可以使用 **NmsDelivery_senderAddressMask** 选项，将投放的&#x200B;**发件人电子邮件**&#x200B;字段限制到预定义的地址列表。 [了解更多信息](../administration/options.md#restrict-sender-address)
 * **登录错误消息**&#x200B;已得到改进：当登录尝试失败时，Web UI 现在会针对几种情况（例如，当用户未被分配安全区域或其 IP 地址受限制时）显示更具体的错误消息。
 
 ## 2026 年 6 月版本 {#26-6-release}

@@ -19,18 +19,12 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '348'
-ht-degree: 30%
+source-wordcount: '307'
+ht-degree: 21%
 ---
 # 关于架构 {#schemas}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn1"
->title="架构创作"
->abstract="您现在可以直接从 Campaign Web 用户界面创建和管理架构。 您可以创建新表、扩展现有架构以及创建自定义表单。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hans" text="请参阅发行说明"
 
 >[!CONTEXTUALHELP]
 >id="acw_schema"

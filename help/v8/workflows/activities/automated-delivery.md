@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 19%
+source-wordcount: '593'
+ht-degree: 12%
 ---
 # 自动投放 {#automated-delivery}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn4"
->title="自动投放活动"
->abstract="工作流调色板中现在提供了自动投放工作流活动。 您可以用它来创建或执行投放操作（准备、发送验证、准备和启动等） 直接在您的工作流中。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hans" text="请参阅发行说明"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_automated-delivery"
@@ -37,7 +31,7 @@ ht-degree: 19%
 要配置此活动，请执行以下步骤：
 
 1. 定义投放设置，[了解更多](#delivery-settings)
-1. 选择要执行的操作，[阅读更多](#action-to-execute)
+1. Select要执行的操作，[了解更多](#action-to-execute)
 1. 设置过渡，[了解更多](#transition-to-execute)
 1. 定义修改脚本，[阅读更多](#script)
 
@@ -47,11 +41,11 @@ ht-degree: 19%
 
 ![显示自动投放的屏幕截图](../assets/automated-delivery.png){zoomable="yes"}
 
-* 当您想要对现有投放执行操作时，例如，选择独立投放或从营销活动创建的投放，请选择&#x200B;**显式投放**。 使用&#x200B;**选择投放**&#x200B;按钮选择投放。 每次工作流运行并到达此活动时，它都会对&#x200B;**相同的**&#x200B;投放执行操作。 每次执行不会创建新投放。 活动会重复使用同一投放。 当您要重复准备或发送单个投放时（例如按计划或批准步骤后），这将很有用。
+* 当您想要对现有投放（例如独立投放或从营销活动创建的投放）执行操作时，可使用Select **显式投放**。 使用&#x200B;**Select投放**&#x200B;按钮选取投放。 每次工作流运行并到达此活动时，它都会对&#x200B;**相同的**&#x200B;投放执行操作。 每次执行不会创建新投放。 活动会重复使用同一投放。 当您要重复准备或发送单个投放时（例如按计划或批准步骤后），这将很有用。
 
 <!-- by default, the list shows unfinished deliveries in the Deliveries folder. You can browse other folders to select a delivery from another campaign. You choose the action to perform (prepare, prepare and start, send a proof, and so on).-->
 
-* 如果希望每次运行活动时都创建&#x200B;**新**&#x200B;投放，请选择&#x200B;**新建（从模板**&#x200B;创建）。 使用&#x200B;**选择模板**&#x200B;按钮选择投放模板。 每次执行都会根据该模板生成一个新投放。 当每个工作流执行都应导致其自身的独特交付（例如，每次运行一封电子邮件）时，请使用此选项。
+* Select **新建，当您希望每次运行活动时都创建**&#x200B;新&#x200B;**投放时，使用模板**&#x200B;创建。 使用&#x200B;**Select模板**&#x200B;按钮选取投放模板。 每次执行都会根据该模板生成一个新投放。 当每个工作流执行都应导致其自身的独特交付（例如，每次运行一封电子邮件）时，请使用此选项。
 
 <!-- Unlike the Continuous delivery activity, there is no “append” to a previous execution—each run produces a separate delivery. -->
 
@@ -59,7 +53,7 @@ ht-degree: 19%
 >
 >在过渡&#x200B;**中指定的**&#x200B;和由脚本计算的&#x200B;**选项（用于高级用例）只能在客户端控制台中配置。**&#x200B;请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/wf-activities/action-activities/delivery){target="_blank"}。
 
-## 选择要执行的操作 {#action-to-execute}
+## Select要执行的操作 {#action-to-execute}
 
 在此部分中，选择活动对投放执行的操作。 可以使用以下选项：
 
