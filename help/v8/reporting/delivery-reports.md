@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 21%
+ht-degree: 44%
 ---
 # 投放报告入门 {#reports}
 
@@ -37,7 +37,7 @@ ht-degree: 21%
 * [推送投放报告](push-report.md)
 * [直邮投放报告](direct-mail.md)
 
-## 管理您的报表仪表板 {#manage-reports}
+## 管理您的报告仪表板 {#manage-reports}
 
 Adobe Campaign 提供了多种类型的报告，可供每次投放使用。 这些报告在内置仪表板中测量并可视化消息的影响和性能。
 
@@ -72,24 +72,24 @@ Adobe Campaign 提供了多种类型的报告，可供每次投放使用。 这�
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
 >title="LINE 投放概述"
->abstract="查看LINE投放要投放的消息、投放的消息和投放错误。"
+>abstract="查看您的 LINE 投放中要投放的消息、已投放的消息和投放错误。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
->title="LINE目标人群"
->abstract="**目标群体**&#x200B;图形和表格显示与您的LINE受众相关的数据：要投放的消息和排除项。"
+>title="LINE 目标群体"
+>abstract="**目标群体**&#x200B;图表显示与 LINE 受众相关的数据：要投放的消息和排除项。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
->title="LINE总体统计信息"
->abstract="**总体统计信息**&#x200B;报告显示已发送LINE消息的数据：成功和错误。"
+>title="LINE 整体统计数据"
+>abstract="**整体统计数据**&#x200B;报告显示已发送的 LINE 信息的数据：成功次数和错误次数。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
->title="LINE排除"
->abstract="**排除项**&#x200B;图形和表格显示了阻止排除的用户档案接收LINE消息的原因。"
+>title="LINE 排除项"
+>abstract="**排除项**&#x200B;图表显示阻止排除的轮廓接收 LINE 消息的原因。"
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="LINE 投放吞吐量"
->abstract="**投放吞吐量**&#x200B;报告显示指定时间范围内LINE消息的投放速度。"
+>abstract="**投放吞吐量**&#x200B;报告显示指定时间范围内的 LINE 消息的投放速度。"

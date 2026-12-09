@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 42%
+ht-degree: 43%
 ---
 # 全局报告入门 {#global-report-gs}
 
@@ -42,7 +42,7 @@ ht-degree: 42%
 * [推送全局报告](global-report-push.md)
 * [直邮全局报告](global-report-direct.md)
 
-## 管理您的报表仪表板 {#manage-reports}
+## 管理您的报告仪表板 {#manage-reports}
 
 要访问和管理全局报告，请执行以下步骤：
 

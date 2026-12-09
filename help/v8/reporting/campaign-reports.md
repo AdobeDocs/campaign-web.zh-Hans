@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 23%
+ht-degree: 24%
 ---
 # 营销活动报告入门 {#campaign-reports}
 
@@ -33,7 +33,7 @@ ht-degree: 23%
 * [推送活动渠道](campaign-reports-push.md)
 * [直邮营销活动渠道](campaign-reports-direct-mail.md)
 
-## 管理您的报表仪表板 {#manage-reports}
+## 管理您的报告仪表板 {#manage-reports}
 
 要访问和管理营销活动报表，请执行以下步骤：
 
@@ -72,12 +72,12 @@ ht-degree: 23%
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_target"
->title="初始目标受众统计信息"
+>title="初始目标受众统计数据"
 >abstract="在执行 LINE 投放之前，查看初始目标群体和排除的轮廓。"
 
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_exec_stats"
->title="执行统计信息"
+>title="执行统计数据"
 >abstract="查看 LINE 消息的处理和投放结果，包括已投放的消息和错误。"
 
 >[!CONTEXTUALHELP]
