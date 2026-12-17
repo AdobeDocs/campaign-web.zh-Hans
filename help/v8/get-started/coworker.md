@@ -66,8 +66,8 @@ Adobe同事是Adobe的客户体验工作对话体验。 在Campaign Web中，您
 
 在同事文档中了解详情：
 
-* [开始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。
-* [同事聊天用例](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign技能、其背后的工具和示例提示。
+* [开始使用同事聊天](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。
+* [同事聊天用例](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign技能、其背后的工具和示例提示。
 
 ## 工作原理 {#how-it-works}
 
