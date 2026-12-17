@@ -14,7 +14,7 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '740'
 ht-degree: 3%
@@ -51,7 +51,7 @@ ht-degree: 3%
 
 请按照以下步骤创建投放并配置其属性：
 
-1. 选择&#x200B;**[!UICONTROL 投放]**&#x200B;菜单并单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;按钮。
+1. Select **[!UICONTROL 投放]**&#x200B;菜单并单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;按钮。
 
 1. 选择所需的自定义渠道，选择关联的模板，然后单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;以进行确认。
 
@@ -67,7 +67,7 @@ ht-degree: 3%
 
 现在，您需要定义将定向的受众。
 
-1. 从投放仪表板的&#x200B;**[!UICONTROL 受众]**&#x200B;部分，单击&#x200B;**[!UICONTROL 选择受众]**。
+1. 从投放仪表板的&#x200B;**[!UICONTROL 受众]**&#x200B;部分，单击&#x200B;**[!UICONTROL Select受众]**。
 
 1. 选择现有受众或创建您自己的受众。
 

@@ -1,11 +1,11 @@
 ---
-title: 使用AI
-description: 在Campaign Web中使用Adobe Co-worker来探索、构建和监控带有自然语言的Adobe Campaign实例
+title: 您可以做什么
+description: 探索Adobe Co-worker在Adobe Campaign中可以执行的操作，包括示例提示、在每个页面上建议的提示以及示例
 feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
+exl-id: 5a2eb212-5bd7-48db-9631-849e7920d7e2
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -34,117 +34,32 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '2485'
-ht-degree: 0%
+source-wordcount: '1507'
+ht-degree: 1%
 ---
-# 使用AI {#ai-features}
+# 您可以做什么 {#what-you-can-do}
 
 >[!BEGINSHADEBOX]
 
-**在此页面上：**&#x200B;了解如何从Campaign Web打开Adobe Co-worker，您可以要求它在您的Adobe Campaign实例上执行哪些操作，会提示以哪些开始，以及哪些护栏可让您进行控制。
+**在此页面上：**&#x200B;了解您可以要求同事在Adobe Campaign中执行哪些操作、提示从何开始，以及单个对话如何从创意变为优惠电子邮件。
 
 >[!ENDSHADEBOX]
 
-Adobe同事是Adobe的客户体验工作对话体验。 在Campaign Web中，您可以用日常语言描述所需的内容，然后由同事查找、构建、检查和报告真实的Campaign对象，如工作流、投放、报告和您的数据模型。 它会在更改任何内容之前要求您审批。
-
-同事通过Campaign MCP服务器连接到您的Campaign实例，并始终使用您自己的Adobe登录和Campaign权限。
-
-## 快速导航 {#quick-navigation}
-
-使用这些分组链接跳转到所需的主题：
-
-* **对话AI和辅助进程：** [关于辅助进程](#about-cx-coworker)，[访问辅助进程](#access-coworker)，[工作方式](#how-it-works)，[开始](#get-started)
-* **技能：** [您可以做什么](#what-you-can-do)，[建议的提示](#suggested-prompts)，[示例：从想法到提供电子邮件](#example)
-* **控制与安全：** [内置护栏](#guardrails)，[当前作用域](#scope)
-* **帮助：** [常见问题解答](#faq)
-
-## 关于同事 {#about-cx-coworker}
-
-同事是Adobe的对话式体验，可与您的业务应用程序集成，帮助您更高效地工作，并自动化整个Adobe应用程序中的客户体验和营销工作流。 您不必一次执行一个手动配置步骤，而是用自然语言描述业务目标，然后同事计划、执行和验证工作。
-
-在同事文档中了解详情：
-
-* [开始使用同事聊天](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。
-* [同事聊天用例](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign技能、其背后的工具和示例提示。
-
-## 访问同事 {#access-coworker}
-
-您可以通过两种方式将同事与Adobe Campaign配合使用：
-
-* **在Campaign Web中：**&#x200B;直接从Campaign Web界面的右侧面板中打开同事。
-* **在Co-worker应用程序中：**&#x200B;将Co-worker作为独立的全页体验打开。
-
-对于这两个选项，您都会使用所连接的Campaign实例。
-
-### 从Campaign Web打开同事 {#access-campaign-web}
-
-1. 在Campaign Web中，单击顶部栏中的&#x200B;**[!UICONTROL 询问同事]**&#x200B;图标。
-
-   ![](assets/coworker-ask-icon.png){width="100%"}
-
-1. 将在屏幕右侧打开&#x200B;**[!UICONTROL 询问同事]**&#x200B;面板。 Select是建议的提示之一，或者在&#x200B;**[!UICONTROL 向同事询问任何内容]**&#x200B;字段中输入您自己的请求。
-
-   ![](assets/coworker-side-panel.png){width="100%"}
-
-建议的提示取决于您所在的页面。 查看[建议的提示](#suggested-prompts)。
-
-### 打开同事应用程序 {#access-coworker-app}
-
-1. 使用您的Adobe ID登录到Adobe CX Enterprise。
-
-1. 在&#x200B;**[!UICONTROL 快速访问]**&#x200B;部分中，单击&#x200B;**[!UICONTROL 辅助进程]**。
-
-   ![](assets/coworker-quick-access.png){width="100%"}
-
-1. Select是建议的提示之一，或者在&#x200B;**[!UICONTROL 向同事询问任何内容]**&#x200B;字段中输入您自己的请求。
-
-   ![](assets/coworker-app.png){width="100%"}
-
-### 比较两个选项 {#compare-access}
-
-| | 直接在Campaign Web中 | 在同事应用程序中 |
-|---|---|---|
-| **打开的位置** | 在Campaign Web右侧的面板中，显示&#x200B;**[!UICONTROL 咨询同事]**&#x200B;图标 | 作为CX Enterprise **[!UICONTROL 快速访问]**&#x200B;部分中的整页体验 |
-| **起点** | 您所在的营销活动网页 | Co-worker主页，包含&#x200B;**[!UICONTROL 发现]**&#x200B;建议的提示 |
-| **建议的提示** | 与您所在的Campaign网页相关 | 常规建议提示 |
-| **导航** | 面板控件以开始新聊天、展开面板并关闭它 | 导航边栏包含&#x200B;**[!UICONTROL 新聊天]**、**[!UICONTROL 主页]**、**[!UICONTROL 聊天]**、**[!UICONTROL 项目]**&#x200B;和&#x200B;**[!UICONTROL 自定义项]**&#x200B;以及您最近的对话 |
-| **营销活动技能** | 相同技能 | 相同技能 |
-
-有关访问选项及其可用性的详细信息，请参阅[开始使用同事聊天](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide){target="_blank"}。
-
-## 工作原理 {#how-it-works}
-
-Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Campaign实例。
-
-1. 用日常语言提问或描述任务。
-1. 同事将请求发送到Campaign MCP服务器，这会将它转换为安全的Campaign操作。
-1. Campaign MCP服务器在Campaign实例上运行这些操作（工作流、投放、报告、数据模型），并将结果返回给同事。
-
-所有内容都运行在您自己的实例上。 由于每项操作都是通过您的Adobe登录和自己的Campaign权限来执行的，因此您只能查看和执行Campaign中已允许查看和执行的操作。
-
-## 快速入门 {#get-started}
-
-1. **连接：**&#x200B;同事显示您可以访问的Campaign实例。
-1. **浏览：**&#x200B;首先提出以下问题：什么正在运行，什么失败，它如何执行？
-1. **生成：**&#x200B;草稿工作流和投放，并批准每个更改。
-
-## 您可以做什么 {#what-you-can-do}
-
 在Adobe Campaign中，“同事”在以下功能方面提供技能：
 
-* **发现：**&#x200B;查找营销活动、工作流、投放和模板，并获取一个对象的完整详细信息。
-* **生成工作流：**&#x200B;描述工作流并获取验证草稿以供审查。
-* **运行并监视：**&#x200B;控制工作流并了解运行失败的原因。
-* **投放和内容：**&#x200B;创建和更新电子邮件、短信、iOS推送和Android推送投放。
-* **Assets：**&#x200B;上传、发布和附加图像和文件。
-* **性能报告：**&#x200B;将Pull Campaign的18个内置投放报告作为数据。
-* **数据模型：**&#x200B;浏览架构并使用自定义表扩展数据模型。
+* **[发现](#discover)：**&#x200B;查找营销活动、工作流、投放和模板，并获取一个对象的完整详细信息。
+* **[生成工作流](#build-workflows)：**&#x200B;描述工作流并获取验证草稿以供审查。
+* **[运行并监视](#run-monitor)：**&#x200B;控制工作流并了解运行失败的原因。
+* **[投放和内容](#deliveries)：**&#x200B;创建和更新电子邮件、短信、iOS推送和Android推送投放。
+* **[Assets](#assets)：**&#x200B;上传、发布和附加图像和文件。
+* **[性能报告](#reporting)：**&#x200B;将Pull Campaign的18个内置投放报告作为数据。
+* **[数据模型](#data-model)：**&#x200B;浏览架构并使用自定义表扩展数据模型。
 
 以下介绍了每种功能，以及您可以使用的提示示例。
 
-### 发现 {#discover}
+## 发现 {#discover}
 
 使用业务术语进行搜索，而不是在控制台中构建查询。
 
@@ -162,7 +77,7 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 
 +++
 
-### 构建工作流 {#build-workflows}
+## 构建工作流 {#build-workflows}
 
 描述您需要的工作流，并获取要审阅的草稿。 在批准草稿之前，不会向Campaign写入任何内容。
 
@@ -182,7 +97,7 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 
 +++
 
-### 运行和监测工作流 {#run-monitor}
+## 运行和监测工作流 {#run-monitor}
 
 保持工作流运行，并了解它们停止的原因。
 
@@ -209,7 +124,7 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 
 +++
 
-### 投放和内容 {#deliveries}
+## 投放和内容 {#deliveries}
 
 根据您的模板创建和调整电子邮件、短信、iOS推送和Android推送投放。
 
@@ -231,7 +146,7 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 
 +++
 
-### 资产 {#assets}
+## 资产 {#assets}
 
 将图像和文件放入您的邮件中。
 
@@ -246,7 +161,7 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 
 +++
 
-### 绩效报表 {#reporting}
+## 绩效报表 {#reporting}
 
 获取Campaign的18个内置投放报告作为数据，分别用于一个投放、一个投放列表或整个活动。 费率是根据实际总数重新计算的，因此合并报表会保持准确。
 
@@ -264,7 +179,7 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 
 +++
 
-### 数据模型 {#data-model}
+## 数据模型 {#data-model}
 
 了解并扩展您的数据模型。
 
@@ -367,57 +282,3 @@ Campaign MCP服务器将AI助手（例如同事）直接连接到您的Adobe Cam
 1. **报告：**&#x200B;发送投放后，它会拉出打开、点击和退回。
 
 您可以批准每个更改内容的步骤，然后从Campaign发送投放。
-
-## 内置护栏 {#guardrails}
-
-同事的力量强大，而您随时掌握控制权。
-
-* **您批准每个更改：**&#x200B;任何写入Campaign的内容都会首先要求您批准。
-* **首先预览：**&#x200B;在真实内容之前显示草稿、模拟和数据库预览。
-* **您的权限已应用：**&#x200B;您的Adobe登录和Campaign权限将决定允许的内容。
-* **受保护的对象：**&#x200B;内置模板和工作流，以及正在运行的工作流，无法编辑。 只能编辑草稿投放和已停止的工作流。
-* **没有意外发送：**&#x200B;同事可以准备投放，但不能发送或计划投放。 发送将保留在Campaign中。
-* **安全编辑：**&#x200B;在您覆盖对象时保留备份，如果其他人同时更改了对象，则会拒绝编辑。
-* **写入前验证：**&#x200B;在保存链接、引用、渠道和架构定义之前，会先检查这些链接、引用、渠道和架构定义。
-* **数据最小化：**&#x200B;日志示例默认情况下是关闭的，因为日志文本可以引用客户数据。
-
-## 当前范围 {#scope}
-
-**今天支持**
-
-* 电子邮件、短信、iOS推送和Android推送投放。
-* 营销投放和模板。
-* 您可以访问的任何Campaign实例。
-
-**尚不受支持或设计支持**
-
-* 发送和计划停留在Campaign中。
-* 尚不支持直邮和社交渠道。
-* 事务性（消息中心）消息即将推出。
-* 查看AI生成的草稿：复杂过滤器可能需要在Campaign中进行最终调整。
-
-## 常见问题解答 {#faq}
-
-+++**Co-worker支持哪些营销活动版本？**
-
-同事技能适用于Adobe Campaign v8。 不支持Campaign Classic v7和Campaign Standard。
-
-+++
-
-+++**同事能否发送投放？**
-
-没有。 同事可以创建并准备投放，以检查定位和个性化，但发送和计划仍保留在Campaign中。
-
-+++
-
-+++**同事可以在未经我批准的情况下更改我的数据吗？**
-
-没有。 写入Campaign的任何内容都会首先要求您审批，并且您的Campaign权限适用于每个操作。
-
-+++
-
-+++**在哪里可以找到Campaign技能和工具的完整列表？**
-
-查看[同事聊天用例：营销活动](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}。
-
-+++
