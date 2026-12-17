@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f151003c2cda09a454a8280720c92dd0e84fb1d1
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 89%
+source-wordcount: '752'
+ht-degree: 84%
 ---
 # Adobe Campaign Web 用户界面文档 {#campaign-documentation}
 
@@ -77,6 +77,13 @@ ht-degree: 89%
 如需完整概述，请查阅发行说明。
 
 [![了解更多按钮](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
+
+
+>Campaign Web中的[!TAB 同事]
+
+您现在可以将&#x200B;**Adobe Co-worker**&#x200B;与Campaign Web一起使用。 使用日常语言要求查找营销活动、工作流和投放，构建和监控工作流，创建和更新投放，以及探索数据模型，并在进行任何更改之前获得您的批准。
+
+[![了解更多按钮](assets/do-not-localize/learn-more-button.svg)](get-started/coworker.md)
 
 
 >[!TAB 生成内容]
