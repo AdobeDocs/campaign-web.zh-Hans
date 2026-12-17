@@ -79,7 +79,7 @@ ht-degree: 84%
 [![了解更多按钮](assets/do-not-localize/learn-more-button.svg)](../v8/rn/release-notes.md)
 
 
->Campaign Web中的[!TAB 同事]
+>[!TAB Campaign Web中的 同事]
 
 您现在可以将&#x200B;**Adobe Co-worker**&#x200B;与Campaign Web一起使用。 使用日常语言要求查找营销活动、工作流和投放，构建和监控工作流，创建和更新投放，以及探索数据模型，并在进行任何更改之前获得您的批准。
 
