@@ -14,7 +14,7 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 98%
@@ -31,7 +31,7 @@ ht-degree: 98%
 
 * **独立投放**：利用个人推送通知投放直接、即时地与客户互动，无需工作流或营销活动。
 
-![](../assets/do-not-localize/book.png) 通过 [Campaign v8（客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/push.html?lang=zh-Hans){target="_blank"}了解如何配置推送通知渠道。
+![](../assets/do-not-localize/book.png) 通过 [Campaign v8（客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/push.html){target="_blank"}了解如何配置推送通知渠道。
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>

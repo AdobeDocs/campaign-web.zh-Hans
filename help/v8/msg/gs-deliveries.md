@@ -32,7 +32,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '486'
 ht-degree: 36%
@@ -99,7 +99,7 @@ ht-degree: 36%
 
 要从工作流中删除投放，请执行以下步骤：
 
-1. 选择投放活动。
+1. Select投放活动。
 1. 单击右侧面板上的&#x200B;**[!UICONTROL 删除]**&#x200B;图标。
 1. 确认删除。 如果投放具有子节点，则选择同时删除或保留这些子节点。
 
