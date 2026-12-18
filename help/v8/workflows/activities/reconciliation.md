@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 42%
+source-wordcount: '887'
+ht-degree: 40%
 ---
 # 协调 {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 42%
 >id="acw_orchestration_reconciliation_complement"
 >title="协调生成补集"
 >abstract="协调生成补集"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何应用协调最佳实践，将未识别的数据链接到现有资源，配置活动并遵循导入文件示例，同时检查客户端控制台兼容性，然后再依赖现有工作流。
+
+>[!ENDSHADEBOX]
 
 **协调**&#x200B;活动是一个&#x200B;**定位**&#x200B;活动，它定义了Adobe Campaign数据库中的数据与工作表中的数据（如从外部文件加载的数据）之间的链接。
 
@@ -84,7 +90,7 @@ ht-degree: 42%
 
 1. 选择新的定位维度。 维度定义了目标群体：收件人、应用程序订阅者、运营商、订阅者等。 [了解有关定向维度的更多信息](../../audience/about-recipients.md#targeting-dimensions)。
 
-1. 选择要用于协调的字段。 您可以使用一个或多个协调标准。
+1. Select要用于协调的字段。 您可以使用一个或多个协调标准。
 
    1. 要使用属性协调数据，请选择&#x200B;**简单属性**&#x200B;选项。 **Source**&#x200B;字段列出了输入转换中要协调的可用字段。 **目标**&#x200B;字段对应于所选定向维度的字段。 当源和目标相等时，将协调数据。 例如，选择&#x200B;**电子邮件**&#x200B;字段，以根据用户档案的电子邮件地址删除重复的用户档案。
 

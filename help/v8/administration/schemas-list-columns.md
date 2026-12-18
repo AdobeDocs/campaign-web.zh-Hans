@@ -9,18 +9,24 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '247'
-ht-degree: 26%
+source-wordcount: '283'
+ht-degree: 22%
 ---
-# 配置列表列 {#list-columns}
+# 配置列表中的列 {#list-columns}
 
 >[!CONTEXTUALHELP]
 >id="acw_schema_inventory_list_configuration"
 >title="库存列表配置"
 >abstract="配置列表视图中默认显示的列。 每列都显示其标签和相应的属性。 添加自定义筛选条件，以在列表视图的筛选窗格中显示快速访问筛选条件字段。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-custom-filters.html?lang=zh-Hans" text="添加自定义过滤器"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-custom-filters.html?lang=cn" text="添加自定义过滤器"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何打开可编辑的架构屏幕定义，选择显示为默认列表列的属性，并检查配置文件列表中的结果，以便用户查看最重要的数据。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 清单列表配置]**&#x200B;部分允许您配置在列表视图中默认显示的列。 每列都显示其标签和相应的属性。
 
@@ -30,13 +36,13 @@ ht-degree: 26%
 
 1. 浏览到&#x200B;**[!UICONTROL 架构]**&#x200B;菜单，并使用筛选器找到可编辑的架构。
 
-1. 选择列表中的架构名称以将其打开，然后单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
+1. Select列表中的架构名称以将其打开，然后单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
 
 1. 单击省略号图标（三个点）。
-1. 选择&#x200B;**[!UICONTROL 选择列]**。
+1. 选择&#x200B;**[!UICONTROL Select列]**。
    ![列出列配置](assets/schemas-list-columns2.png)
 
-1. 选择要显示在列表视图中的属性并进行确认。
+1. Select要在列表视图中显示的属性并进行确认。
 
    ![列出列配置](assets/schemas-list-columns.png)
 
