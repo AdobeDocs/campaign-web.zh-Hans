@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 24%
+source-wordcount: '264'
+ht-degree: 21%
 ---
 # 关于预览和测试 {#about-preview-test}
 
@@ -25,8 +25,14 @@ ht-degree: 24%
 >id="acw_deliveries_simulate"
 >title="预览和测试内容"
 >abstract="定义内容后，即可使用轮廓和测试轮廓对其进行预览和测试。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=zh-Hans" text="发送校样"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=zh-Hans&#test-landing-page" text="测试登陆页面"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html" text="发送校样"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?#test-landing-page" text="测试登陆页面"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何预览[!DNL Adobe Campaign Web user interface]中的邮件内容和个性化、向选定的收件人发送校样以及检查跨常用客户端的电子邮件渲染，以便在发送之前确保准确性并消除错误。
+
+>[!ENDSHADEBOX]
 
 定义投放内容后，您可以使用用户档案和测试用户档案，在发送消息之前对其进行预览和测试。 此步骤可确保准确性并消除内容和个性化设置中的错误。
 

@@ -1,6 +1,6 @@
 ---
 audience: end-user
-title: LINE消息入门
+title: 开始使用 LINE 消息功能
 description: 了解如何使用Adobe Campaign Web用户界面创建和发送LINE消息
 feature: Line App
 topic: Content Management
@@ -28,14 +28,14 @@ level_v2:
 source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '213'
-ht-degree: 17%
+ht-degree: 35%
 ---
-# LINE消息入门 {#get-started-line}
+# 开始使用 LINE 消息功能 {#get-started-line}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn1"
 >title="LINE 渠道"
->abstract="Adobe Campaign现在支持LINE渠道。 使用文本、图像或视频内容，在独立投放或工作流中，以及其他渠道旁创建和发送LINE消息。"
+>abstract="Adobe Campaign 现在支持 LINE 渠道。 您可以将 LINE 与其他渠道并行使用，在独立投放或工作流中创建并发送包含文本、图像或视频内容的 LINE 消息。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=zh-hans" text="请参阅发行说明"
 
 LINE 是一款免费即时消息、语音和视频通话应用程序，可在所有移动设备和 PC 上使用。 您可以使用Adobe Campaign发送LINE消息。 在独立投放或工作流中，与其他渠道一起使用LINE。

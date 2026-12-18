@@ -30,9 +30,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1445'
+source-wordcount: '1481'
 ht-degree: 10%
 ---
 # 如何使用登陆页面 {#lp-use-cases}
@@ -46,7 +46,13 @@ ht-degree: 10%
 >id="acw_landingpages_templates"
 >title="谨慎复制 URL"
 >abstract="在创建登陆页面时，通过四个现成的模板可实现不同的用例：将轮廓添加到 Campaign 数据库或更新轮廓、为客户订阅服务、为客户取消订阅服务或帮助用户退出。"
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=zh-Hans&#create-landing-page" text="创建登陆页面"
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?#create-landing-page" text="创建登陆页面"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在[!DNL Adobe Campaign Web]界面中使用登陆页面模板来获取或更新用户档案、邀请客户订阅服务和管理退订，请遵循每个用例的相同主要步骤。
+
+>[!ENDSHADEBOX]
 
 要正确使用登陆页面，请使用专用选项将其引用为消息中的链接。 您无法将已发布的投放仪表板中显示的链接直接复制粘贴到您的投放或网页中。 请改用&#x200B;**模拟内容**&#x200B;功能对其进行测试。
 
@@ -60,7 +66,7 @@ ht-degree: 10%
 
 1. 根据您的情况，选择&#x200B;**[!UICONTROL 客户获取]**、**[!UICONTROL 订阅]**、**[!UICONTROL 退订]**&#x200B;或&#x200B;**[!UICONTROL 订阅]**&#x200B;页。
 
-1. 将显示页面内容。 选择与登陆页面表单对应的部分。
+1. 将显示页面内容。 Select与登陆页面表单对应的部分。
 
    ![显示登陆页面表单界面的屏幕截图。](assets/lp-uc-form.png){zoomable="yes"}
 
@@ -81,7 +87,7 @@ ht-degree: 10%
 
 1. 创建[电子邮件](../email/create-email.md)投放以将流量引导至登陆页面。
 
-1. [在消息内容中插入链接](../email/message-tracking.md#insert-links)。 选择&#x200B;**[!UICONTROL 登陆页面]**&#x200B;作为&#x200B;**[!UICONTROL 链接类型]**，然后选择您创建的登陆页面。
+1. [在消息内容中插入链接](../email/message-tracking.md#insert-links)。 Select **[!UICONTROL 登录页面]**&#x200B;作为&#x200B;**[!UICONTROL 链接类型]**，并选择您创建的登录页面。
 
    ![显示电子邮件链接插入界面的屏幕截图。](assets/lp-uc-email-link.png){zoomable="yes"}
 
@@ -104,7 +110,7 @@ ht-degree: 10%
 
 1. 在登陆页面属性中，选择&#x200B;**[!UICONTROL 使用表单]**&#x200B;中引用的数据预填充选项以预加载配置文件中的任何现有信息并避免创建重复项。
 
-1. 选择&#x200B;**[!UICONTROL 客户获取]**&#x200B;页面以编辑其内容。
+1. Select **[!UICONTROL 客户获取]**&#x200B;页面以编辑其内容。
 
 1. 根据要在用户档案上收集的信息，根据需要编辑文本字段。
 
@@ -143,17 +149,17 @@ ht-degree: 10%
 
 1. 创建订阅服务，该服务将存储您的事件的注册用户。 [了解如何创建服务](../audience/manage-services.md)
 
-1. 选择您创建的模板，作为用户订阅时将收到的确认电子邮件。
+1. Select您创建的模板，用户订阅时将收到该模板，作为确认电子邮件。
 
    ![显示订阅服务界面的屏幕截图。](assets/lp-uc-subscription-service.png){zoomable="yes"}
 
-1. [创建登陆页面](create-lp.md#create-landing-page)，让您的收件人注册您的活动。 选择&#x200B;**[!UICONTROL 订阅]**&#x200B;模板。
+1. [创建登陆页面](create-lp.md#create-landing-page)，让您的收件人注册您的活动。 Select **[!UICONTROL 订阅]**&#x200B;模板。
 
-1. 选择&#x200B;**[!UICONTROL 订阅]**&#x200B;页面以编辑其内容。
+1. Select **[!UICONTROL 订阅]**&#x200B;页面以编辑其内容。
 
-1. 将显示页面内容。 选择与登陆页面表单对应的部分，并展开&#x200B;**[!UICONTROL 复选框1]**&#x200B;部分。
+1. 将显示页面内容。 Select与登陆页面表单对应的部分，并展开&#x200B;**[!UICONTROL 复选框1]**&#x200B;部分。
 
-1. 在&#x200B;**[!UICONTROL 订阅和服务]**&#x200B;字段中，选择为事件创建的服务。 如果启用&#x200B;**选项，请保留** Subscribe in。
+1. 在&#x200B;**[!UICONTROL 订阅和服务]**&#x200B;字段中，选择为事件创建的服务。 如果启用&#x200B;]**选项，请保留**[!UICONTROL  Subscribe in。
 
    ![显示订阅复选框界面的屏幕截图。](assets/lp-uc-subscription-checkbox-1.png){zoomable="yes"}
 <!--
@@ -178,17 +184,17 @@ ht-degree: 10%
 
 1. 在您的[订阅服务](../audience/manage-services.md)中，选择您创建的模板，作为用户取消订阅时将收到的确认电子邮件。
 
-1. [创建登陆页面](create-lp.md#create-landing-page)。 选择&#x200B;**[!UICONTROL 取消订阅]**&#x200B;模板。
+1. [创建登陆页面](create-lp.md#create-landing-page)。 Select **[!UICONTROL 退订]**&#x200B;模板。
 
-1. 选择&#x200B;**[!UICONTROL 取消订阅]**&#x200B;页面以编辑其内容。
+1. Select **[!UICONTROL 退订]**&#x200B;页面以编辑其内容。
 
-1. 将显示页面内容。 选择与登陆页面表单对应的部分。
+1. 将显示页面内容。 Select与登陆页面表单对应的部分。
 
 1. 添加&#x200B;**[!UICONTROL 复选框]**&#x200B;部分，选择服务，然后选择&#x200B;**[!UICONTROL 如果选中，则取消订阅]**&#x200B;选项。
 
    ![显示取消订阅复选框界面的屏幕截图。](assets/lp-uc-unsubscription-checkbox-1.png){zoomable="yes"}
 
-1. 展开&#x200B;**[!UICONTROL Call to action]**&#x200B;部分并选择&#x200B;**[!UICONTROL 其他更新]**&#x200B;选项。 选择服务并选中&#x200B;**[!UICONTROL 选择退出]**&#x200B;选项。
+1. 展开&#x200B;**[!UICONTROL Call to action]**&#x200B;部分并选择&#x200B;**[!UICONTROL 其他更新]**&#x200B;选项。 Select服务并选中&#x200B;**[!UICONTROL 选择退出]**&#x200B;选项。
 
    ![显示取消订阅call-to-action界面的屏幕截图。](assets/lp-uc-unsubscription-call-to-action.png){zoomable="yes"}
 
@@ -206,9 +212,9 @@ ht-degree: 10%
 
 您可以设置&#x200B;**[!UICONTROL 阻止列表]**&#x200B;登录页面，以允许用户选择退出所有投放。
 
-1. 在[创建登陆页面](create-lp.md#create-landing-page)时，请选择&#x200B;**&#x200B;**&#x200B;模板。
+1. 在[创建登陆页面](create-lp.md#create-landing-page)时，请选择&#x200B;****&#x200B;模板。
 
-1. 选择&#x200B;**[!UICONTROL 阻止列表]**&#x200B;页面以编辑其内容。
+1. Select **[!UICONTROL 阻止列表]**&#x200B;页面以编辑其内容。
 
 1. 展开&#x200B;**[!UICONTROL Call to action]**&#x200B;部分并选择&#x200B;**[!UICONTROL 其他更新]**&#x200B;选项。
 
