@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1290'
 ht-degree: 3%
 ---
 # 故障排除{#troubleshooting}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查找动态报表的语言可用性，解释为什么唯一量度总数与单个行不同，并调查报表打开数和数据库计数之间的差异以解决常见的报表问题。
+
+>[!ENDSHADEBOX]
 
 您可以在此部分中找到与动态报告相关的常见问题。
 

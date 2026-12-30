@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '574'
-ht-degree: 38%
+source-wordcount: '610'
+ht-degree: 36%
 ---
 # 创建短信投放 {#create-sms}
 
@@ -34,6 +34,12 @@ ht-degree: 38%
 >title="短信模板选择"
 >abstract="选择预定义模板以开始投放您的短信。 通过投放模板，您可在各种营销活动和投放中重用自定义内容和设置。"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html?lang=zh-hans" text="使用投放模板"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过选择模板、输入其属性并选择具有可选控制组的受众来创建独立的短信投放，以便您可以衡量投放的影响。
+
+>[!ENDSHADEBOX]
 
 您可以创建独立的短信投放，或在活动工作流的上下文中创建短信。 以下步骤解释独立（一次性）短信投放的过程。 如果您在营销活动工作流的上下文中工作，将在[此部分](../workflows/activities/channels.md#create-a-delivery-in-a-workflow)中说明创建步骤。
 
@@ -61,7 +67,7 @@ ht-degree: 38%
 
    除了默认&#x200B;**[!UICONTROL 收件人]**&#x200B;目标映射之外，SMS投放还可以针对&#x200B;**[!UICONTROL 访客]**&#x200B;或&#x200B;**[!UICONTROL 访客订阅]**。 [了解有关定向维度的更多信息](../audience/targeting-dimensions.md#targeting)。
 
-   ![显示“选择受众”按钮的屏幕截图](assets/sms_create_2.png){zoomable="yes"}
+   ![显示“Select受众”按钮的屏幕截图](assets/sms_create_2.png){zoomable="yes"}
 
    了解如何在[此页面](../audience/add-audience.md)中选择现有受众。
 

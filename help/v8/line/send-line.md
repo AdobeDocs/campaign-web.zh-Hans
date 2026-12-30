@@ -25,13 +25,19 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '594'
+source-wordcount: '629'
 ht-degree: 3%
 ---
 
 # 发送LINE消息 {#send-line}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建LINE投放、选择受众、定义文本、图像或视频内容，以及计划和发送该内容，以便您能通过正确的消息联系LINE订阅者。
+
+>[!ENDSHADEBOX]
 
 您可以使用文本、图像或视频内容创建LINE消息并将其发送给订阅者。 LINE投放可创建为独立投放或添加到工作流中。
 
@@ -57,7 +63,7 @@ ht-degree: 3%
 
 ## 选择受众 {#audience}
 
-1. 单击&#x200B;**[!UICONTROL 选择受众]**&#x200B;以定位现有受众或构建一个受众。 LINE投放的定位基于&#x200B;**[!UICONTROL 访客订阅]**。 [了解有关受众的详细信息](../audience/about-recipients.md)。
+1. 单击&#x200B;**[!UICONTROL Select受众]**&#x200B;以定位现有受众或构建一个受众。 LINE投放的定位基于&#x200B;**[!UICONTROL 访客订阅]**。 [了解有关受众的详细信息](../audience/about-recipients.md)。
 
 1. 打开&#x200B;**[!UICONTROL 启用控制组]**&#x200B;选项以设置控制组并测量传递的影响。 消息不会发送到该控制组，因此您可以将收到消息的群体的行为与未收到消息的联系人的行为进行比较。 [了解详情](../audience/control-group.md)
 

@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 7%
+source-wordcount: '290'
+ht-degree: 6%
 ---
 # 浏览轮廓的详细信息 {#profile-view}
 
@@ -21,6 +21,12 @@ ht-degree: 7%
 >id="acw_recipients_subscription_list"
 >title="订阅列表"
 >abstract="此选项卡列出了轮廓订阅的所有服务。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何打开用户档案、检查和编辑其内置或自定义属性，以及在自定义选项卡中查看其服务订阅和相关数据，以便在一个位置查看有关用户档案的所有已知信息。
+
+>[!ENDSHADEBOX]
 
 要访问配置文件的详细信息，请浏览到&#x200B;**[!UICONTROL 客户管理]** > **[!UICONTROL 配置文件]**，然后单击要访问的配置文件。
 

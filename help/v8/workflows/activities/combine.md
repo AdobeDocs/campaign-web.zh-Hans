@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '950'
-ht-degree: 66%
+source-wordcount: '984'
+ht-degree: 63%
 ---
 # 合并 {#combine}
 
@@ -22,6 +22,12 @@ ht-degree: 66%
 >id="acw_orchestration_combine"
 >title="合并活动"
 >abstract="通过&#x200B;**合并**&#x200B;活动，可对集客群体执行分段。 您可以合并多个群体、排除其中的一部分或者仅保留多个目标共有的数据。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为传入群体配置组合活动，选择“并集”、“交集”或“排除”操作，并应用组合目标组的示例，以便您可以细化工作流可触及的对象。
+
+>[!ENDSHADEBOX]
 
 **合并**&#x200B;活动是&#x200B;**定位**&#x200B;活动。 此活动允许对集客群体进行分段。 您可以合并多个群体、排除其中的一部分或者仅保留多个目标共有的数据。 下面显示了可用的分段类型：
 
@@ -56,7 +62,7 @@ The **Combine** activity can be placed after any other activity, but not at the 
 
 1. 添加多个活动（如&#x200B;**构建受众**&#x200B;活动）以形成至少两个不同的执行分支。
 1. 向先前的任何分支添加一个&#x200B;**合并**&#x200B;活动。
-1. 选择分段类型： [联合](#union)、[交集](#intersection)或[排除](#exclusion)。
+1. Select分段类型： [联合](#union)、[交集](#intersection)或[排除](#exclusion)。
 1. 单击&#x200B;**继续**。
 1. 在&#x200B;**设置为加入**&#x200B;部分中，检查您之前希望加入的所有活动。
 
@@ -70,7 +76,7 @@ The **Combine** activity can be placed after any other activity, but not at the 
 在&#x200B;**组合**&#x200B;活动中，通过选择&#x200B;**协调类型**&#x200B;来配置&#x200B;**联合**&#x200B;以定义如何处理重复项：
 
 * **仅键**：这是默认模式。 当来自不同集客过渡的元素具有相同的键值时，该活动仅保留一个元素。 仅当集客群体具有同样的性质时，才能使用此选项。
-* **选择的列**：选择此选项可定义应用数据协调的列的列表。 首先，选择主集（源数据），然后选择要用于连接的列。
+* **选择的列**：Select此选项用于定义应用数据协调的列列表。 首先，选择主集（源数据），然后选择要用于连接的列。
 
 ## 交集 {#combine-intersection}
 

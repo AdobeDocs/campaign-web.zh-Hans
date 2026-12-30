@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # 创建和管理产品建议空间 {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建或修改优惠空间、定义其内容字段和渲染函数，然后部署和预览该空间，以便您可以控制向联系人公开优惠的位置和方式。
+
+>[!ENDSHADEBOX]
 
 **优惠空间**&#x200B;定义优惠向联系人公开的位置和方式：它使用的渠道（电子邮件、直邮、短信、入站Web等）、优惠可以使用的内容字段以及构建最终呈现的方式。 单个环境可以包含多个选件空间 — 每个展示点对应一个选件空间。
 
@@ -42,8 +48,8 @@ ht-degree: 1%
 此部分允许您：
 
 * 为优惠空间输入&#x200B;**[!UICONTROL 标签]**。
-* 选择与展示点（电子邮件、直邮、短信、Web等）匹配的&#x200B;**[!UICONTROL 渠道]**。
-* 如果此优惠空间除了批量投放调用外，还必须支持对优惠引擎的单一（实时、单一优惠）调用，请选择&#x200B;**[!UICONTROL 启用单一模式]**。
+* Select与展示点（电子邮件、直邮、短信、Web等）匹配的&#x200B;**[!UICONTROL 渠道]**。
+* 如果此优惠空间除了批量交付调用之外，还必须支持对优惠引擎的单一（实时、单一优惠）调用，则Select **[!UICONTROL 启用单一模式]**。
 
 ### 定义内容字段 {#content-fields}
 
@@ -61,7 +67,7 @@ ht-degree: 1%
 
 渲染函数从内容字段构建最终优惠表示形式。 您可以选择默认呈现（仅按原样输出内容）或将字段与HTML、XML或文本组合在一起的自定义函数。
 
-选择&#x200B;**[!UICONTROL HTML渲染]**、**[!UICONTROL XML渲染]**&#x200B;或&#x200B;**[!UICONTROL 文本渲染]**&#x200B;选项卡，并启用&#x200B;**[!UICONTROL 重载渲染函数]**&#x200B;以激活它。
+Select **[!UICONTROL HTML渲染]**、**[!UICONTROL XML渲染]**&#x200B;或&#x200B;**[!UICONTROL 文本渲染]**&#x200B;选项卡，并启用&#x200B;**[!UICONTROL 重载渲染函数]**&#x200B;以激活它。
 
 使用表达式编辑器编写渲染函数。 您可以引用[表达式编辑器](../query/expression-editor.md)中定义的内容字段、选件属性和任何函数。
 
@@ -107,7 +113,7 @@ ht-degree: 1%
 
    ![显示优惠预览的屏幕截图。](assets/offers-space-3.png){zoomable="yes"}
 
-1. 选择目标配置文件并运行预览。 匹配的选件将随渲染函数生成的表示法一起返回。
+1. Select目标配置文件并运行预览。 匹配的选件将随渲染函数生成的表示法一起返回。
 
 >[!NOTE]
 >

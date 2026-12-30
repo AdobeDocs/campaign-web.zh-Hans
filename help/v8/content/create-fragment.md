@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1038'
-ht-degree: 23%
+source-wordcount: '1078'
+ht-degree: 22%
 ---
 # 创建内容片段 {#fragments}
 
@@ -25,6 +25,12 @@ ht-degree: 23%
 >id="acw_fragments_create"
 >title="定义您自己的内容片段"
 >abstract="定义片段属性和您想要创建的片段类型。 然后，您可以使用电子邮件 Designer 或表达式编辑器来配置片段的内容。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从专用菜单创建内容片段，将部分电子邮件内容另存为可视化片段，以及编辑、删除、存档或复制这些片段，以便已保存的片段在任何投放或内容模板中均可用。
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 
@@ -96,11 +102,11 @@ ht-degree: 23%
 
 1. 在[电子邮件Designer](../email/get-started-email-designer.md)中，单击屏幕右上角的&#x200B;**更多**&#x200B;按钮。
 
-1. 从下拉菜单中选择&#x200B;**[!UICONTROL 另存为片段]**。
+1. 从下拉菜单中Select **[!UICONTROL 另存为片段]**。
 
    电子邮件Designer中的![另存为片段选项](assets/fragment-save-as.png)
 
-1. 将显示&#x200B;**[!UICONTROL 另存为片段]**&#x200B;屏幕。 选择要包含在片段中的元素，包括个性化字段和动态内容。
+1. 将显示&#x200B;**[!UICONTROL 另存为片段]**&#x200B;屏幕。 Select要包含在片段中的元素，包括个性化字段和动态内容。
 
    >[!CAUTION]
    >

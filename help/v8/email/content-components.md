@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 30%
+source-wordcount: '1556'
+ht-degree: 29%
 ---
 # 使用内容组件 {#content-components}
 
@@ -40,6 +40,12 @@ ht-degree: 30%
 >id="ac_content_components_template"
 >title="关于内容"
 >abstract="内容组件是空的内容占位符，您可用它来创建模板的版面。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中将内容组件添加到电子邮件结构、对容器应用单独的样式以及配置将收件人定向到其他页面的按钮，以便您可以定制电子邮件的每个元素。
+
+>[!ENDSHADEBOX]
 
 在创建电子邮件内容时，**[!UICONTROL Content]**&#x200B;组件允许您使用原始空组件对电子邮件进行个性化设置，您可以在放入电子邮件后使用这些组件。
 
@@ -175,7 +181,7 @@ ht-degree: 30%
    >
    >此选项需要有效的Adobe Experience Manager as a Cloud Service许可证。
 
-   在文件夹中导航以找到所需的特定资源，或使用搜索栏高效地找到所需资源。 找到资产后，单击&#x200B;**[!UICONTROL 选择]**。
+   在文件夹中导航以找到所需的特定资源，或使用搜索栏高效地找到所需资源。 找到资源后，单击&#x200B;**[!UICONTROL Select]**。
 
    ![显示Email Designer中的资源选择过程的屏幕截图。](assets/email_designer_29.png){zoomable="yes"}
 
@@ -185,7 +191,7 @@ ht-degree: 30%
 
    +++**[!UICONTROL 导入]**
 
-   选择此选项可从计算机上传新映像。 该文件将作为公共资源上传到Adobe Campaign实例上。
+   Select此选项用于从您的计算机上传新图像。 该文件将作为公共资源上传到Adobe Campaign实例上。
 
    +++
 
@@ -201,7 +207,7 @@ ht-degree: 30%
    >
    >安全约束与Client Console中的相同：根据用户权限，您只能选择您有权访问的资源。
 
-   选择资源，然后单击&#x200B;**[!UICONTROL 确认]**。
+   Select资源，然后单击&#x200B;**[!UICONTROL 确认]**。
 
    +++
 

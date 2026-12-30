@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '682'
 ht-degree: 1%
 ---
 # 审核记录 {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign Web用户界面中使用[!UICONTROL 审核跟踪]来查看记录的实体更改和修改历史记录，以便您能够查看执行每个操作的人员和时间。
+
+>[!ENDSHADEBOX]
 
 在Adobe Campaign Web用户界面中，**[!UICONTROL 审核跟踪]**&#x200B;功能可让用户完全了解对实例中的重要实体所做的所有修改，通常是对实例的顺利操作产生显着影响的修改。
 
@@ -112,7 +118,7 @@ ht-degree: 1%
 
 1. 将打开&#x200B;**[!UICONTROL 审核跟踪]**&#x200B;窗口，其中包含实体列表。 Adobe Campaign Web用户界面审核工作流、选项、投放和架构的创建、编辑和删除操作。
 
-   选择其中一个实体以了解有关上次修改的更多信息。
+   Select其中一个实体，用于了解有关上次修改的更多信息。
 
 1. **[!UICONTROL 审核实体]**&#x200B;窗口提供有关所选实体的详细信息，例如：
 

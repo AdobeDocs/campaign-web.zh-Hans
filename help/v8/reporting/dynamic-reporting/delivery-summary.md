@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '265'
 ht-degree: 1%
 ---
 # 投放摘要{#delivery-summary}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在投放统计数据中分析电子邮件发送结果，通过“打开”和“点击”跟踪收件人参与情况，以及使用域重新分区比较收件人域间的投放状态以评估投放是否成功。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 投放摘要]**&#x200B;报告详细列出了与电子邮件或若干电子邮件相关的主要信息。
 

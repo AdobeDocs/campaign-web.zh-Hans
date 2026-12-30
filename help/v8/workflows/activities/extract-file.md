@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '951'
-ht-degree: 17%
+source-wordcount: '987'
+ht-degree: 16%
 ---
 # 提取文件 {#extract-file}
 
@@ -27,6 +27,12 @@ ht-degree: 17%
 >id="acw_orchestration_extractfile"
 >title="提取文件"
 >abstract="利用&#x200B;**提取文件**&#x200B;活动，可将数据以外部文件的形式从 Adobe Campaign 中导出。 然后可以使用“传输文件”活动将数据导出到服务器位置，例如 SFTP、云存储或您的 Campaign 服务器。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何定义提取文件的数据和属性、配置其输出格式以及添加可选的处理阶段（如压缩或加密），以便导出目标配置文件。
+
+>[!ENDSHADEBOX]
 
 **提取文件**&#x200B;活动是&#x200B;**数据管理**&#x200B;活动。 使用此活动以外部文件的形式从Adobe Campaign导出数据。 然后可以使用“传输文件”活动将数据导出到服务器位置，例如 SFTP、云存储或您的 Campaign 服务器。
 

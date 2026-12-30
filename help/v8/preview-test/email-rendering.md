@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '245'
+source-wordcount: '282'
 ht-degree: 2%
 ---
 # 测试电子邮件渲染 {#email-rendering}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何满足在[!DNL Adobe Campaign]中呈现电子邮件的先决条件，连接您的Litmus帐户，并运行可在桌面、移动和基于Web的客户端间显示预览的测试，以使您的消息以最佳方式向收件人显示。
+
+>[!ENDSHADEBOX]
 
 在发送电子邮件之前，请确保消息以最佳方式显示在各种Web客户端和设备中的收件人。
 
@@ -32,13 +38,13 @@ ht-degree: 2%
 要访问电子邮件渲染功能，请完成以下先决条件：
 
 * 拥有Litmus帐户。
-* 选择配置文件和/或测试配置文件。 在[本节](preview-content.md)中了解详情。
+* Select配置文件和/或测试配置文件。 在[本节](preview-content.md)中了解详情。
 
 然后，执行以下步骤。
 
 1. 在[编辑内容](../email/edit-content.md)屏幕或[电子邮件Designer](../email/get-started-email-designer.md)中，单击&#x200B;**[!UICONTROL 模拟内容]**&#x200B;按钮。
 
-1. 选择&#x200B;**[!UICONTROL 渲染电子邮件]**&#x200B;按钮。
+1. Select **[!UICONTROL 渲染电子邮件]**&#x200B;按钮。
 
    在电子邮件编辑器中![模拟内容按钮](assets/simulate-rendering-button.png){zoomable="yes"}
 

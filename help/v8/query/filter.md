@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '450'
+source-wordcount: '487'
 ht-degree: 0%
 ---
 # 过滤器列表 {#filter-lists}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将上下文筛选器应用于Adobe Campaign Web列表，然后使用查询建模器创建自定义筛选规则，以便您可以使用自己的条件来优化列表中显示的信息。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web在每个对象列表中提供过滤器，使您能够根据特定的上下文条件过滤信息。 例如，您可以根据投放的状态、渠道、联系日期或文件夹来筛选投放。 您还可以隐藏校样。
 

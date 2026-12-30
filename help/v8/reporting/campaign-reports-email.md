@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1707'
+source-wordcount: '1740'
 ht-degree: 23%
 ---
 # 电子邮件渠道的营销活动报表 {#campaign-reports-email-channel}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何分析电子邮件促销活动投放结果、按错误类型和域调查无法投放项，以及审查跟踪指示器，以便您了解收件人如何参与邮件。
+
+>[!ENDSHADEBOX]
 
 每个营销活动报告都分为不同的小组件，其中详细说明了营销活动的成功和错误。 对于电子邮件渠道，报告和量度详述如下。 在[此页面](campaign-reports.md)中了解如何访问您的营销活动报告。
 

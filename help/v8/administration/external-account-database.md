@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3945'
 ht-degree: 1%
 ---
 # 外部数据库帐户 {#external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用特定于提供程序的设置为Amazon Redshift、Azure Synapse Analytics和Databricks等数据库配置外部帐户，以便将Adobe Campaign连接到第三方数据库。
+
+>[!ENDSHADEBOX]
 
 使用外部数据库类型外部帐户将Adobe Campaign连接到第三方数据库。
 
@@ -50,7 +56,7 @@ Amazon Redshift外部帐户允许您将Campaign实例连接到Amazon Redshift外
 
    * **[!UICONTROL 选项]**：添加您的环境可能需要的任何高级配置选项。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Amazon Redshift外部帐户配置字段的屏幕截图。](assets/ext-account-amazon.png)
 
@@ -84,7 +90,7 @@ Amazon Redshift（旧版）外部帐户允许您将Campaign实例连接到Amazon
 
    * **[!UICONTROL 工作架构]**：输入Adobe Campaign将操作的架构名称。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Amazon Redshift（旧版）外部帐户配置字段的屏幕截图。](assets/ext-account-amazon-legacy.png)
 
@@ -116,7 +122,7 @@ Azure Synapse Analytics外部帐户允许您将Campaign实例连接到Azure Syna
 
    * **[!UICONTROL 选项]**：添加您的环境可能需要的任何高级配置选项。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Azure Synapse Analytics外部帐户配置字段的屏幕截图。](assets/ext-account-azure.png)
 
@@ -231,7 +237,7 @@ Microsoft SQL Server外部帐户允许您将Campaign实例连接到Microsoft SQL
 
    * **[!UICONTROL 表和函数前缀]**：默认情况下，设置为帐户名。 如果您希望使用其他前缀来标识与Campaign相关的对象，则可以对其进行调整。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Microsoft SQL Server外部帐户配置字段的屏幕截图。](assets/ext-account-microsoft-sql.png)
 
@@ -262,7 +268,7 @@ MySQL外部帐户允许您将Campaign实例连接到MySQL外部数据库。
 
    * **[!UICONTROL 数据库]**：如果尚未在DSN中定义该数据库名称，请指定该数据库名称。 如果DSN包含数据库，则将此字段留空。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示MySQL外部帐户配置字段的屏幕截图。](assets/ext-account-mysql.png)
 
@@ -294,7 +300,7 @@ Netezza外部帐户允许您将Campaign实例连接到Netezza外部数据库。
 
    * **[!UICONTROL 数据库]**：如果尚未在DSN中定义该数据库名称，请指定该数据库名称。 如果DSN包含数据库，则将此字段留空。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Netezza外部帐户配置字段的屏幕截图。](assets/ext-account-netezza.png)
 
@@ -329,7 +335,7 @@ ODBC (Sybase ASE， Sybase IQ)外部帐户允许您将Campaign实例连接到ODB
 
    * **[!UICONTROL 批量插入工具]**：指定批量插入工具可执行文件的完整路径。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示ODBC外部帐户配置字段的屏幕截图。](assets/ext-account-odbc.png)
 
@@ -390,7 +396,7 @@ Oracle外部帐户允许您将Campaign实例连接到Oracle外部数据库。
 
    * **[!UICONTROL 密码]**：输入与用户帐户关联的密码。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Oracle外部帐户配置字段的屏幕截图。](assets/ext-account-oracle.png)
 
@@ -423,7 +429,7 @@ PostgreSQL外部帐户允许您将Campaign实例连接到PostgreSQL外部数据�
 
    * **[!UICONTROL 工作架构]**：输入Adobe Campaign将在其中创建和管理工作对象的架构的名称。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示PostgreSQL外部帐户配置字段的屏幕截图。](assets/ext-account-postgresql.png)
 
@@ -457,7 +463,7 @@ SAP HANA外部帐户允许您将Campaign实例连接到SAP HANA外部数据库�
 
    * **[!UICONTROL 工作架构]**：输入Adobe Campaign将在其中创建和管理工作对象的架构的名称。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示SAP HANA外部帐户配置字段的屏幕截图。](assets/ext-account-saphana.png)
 
@@ -493,7 +499,7 @@ Snowflake外部帐户允许您将Campaign实例连接到Snowflake外部数据库
 
    * **[!UICONTROL 选项]**：添加您的环境可能需要的任何高级配置选项。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Snowflake外部帐户配置字段的屏幕截图。](assets/ext-account-snowflake.png)
 
@@ -529,7 +535,7 @@ Teradata外部帐户允许您将Campaign实例连接到Teradata外部数据库�
 
    * **[!UICONTROL 选项]**：添加您的环境可能需要的任何高级配置选项。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Teradata外部帐户配置字段的屏幕截图。](assets/ext-account-teradata.png)
 
@@ -565,7 +571,7 @@ Teradata外部帐户允许您将Campaign实例连接到Teradata外部数据库�
 
    * **[!UICONTROL 选项]**：添加您的环境可能需要的任何高级配置选项。
 
-   * **[!UICONTROL 时区]**：选择或输入服务器的时区，以确保基于时间的操作准确无误。
+   * **[!UICONTROL 时区]**： Select或输入服务器的时区，以确保基于时间的操作准确无误。
 
    ![显示Vertica Analytics外部帐户配置字段的屏幕截图。](assets/ext-account-vertica.png)
 

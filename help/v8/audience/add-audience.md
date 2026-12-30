@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 18%
+source-wordcount: '416'
+ht-degree: 17%
 ---
 # 选择现有受众 {#add-audience}
 
@@ -25,6 +25,12 @@ ht-degree: 18%
 >id="acw_deliveries_email_audience_select"
 >title="选择现有受众"
 >abstract="浏览列表以选择现有受众。 使用“显示过滤器”图标筛选列表，或选择特定文件夹。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为投放选择现有受众、通过文件夹选择和筛选器缩小列表范围以及审查目标群体，以便您可以定义接收邮件的人。
+
+>[!ENDSHADEBOX]
 
 本节介绍在定义投放的目标群体时，如何选择现有受众。 定义投放的主要目标时，您还可以：
 * [使用查询建模器生成一次性受众](one-time-audience.md)。
@@ -34,9 +40,9 @@ ht-degree: 18%
 
 要为邮件选择现有受众，请执行以下步骤：
 
-1. 在投放创建助手的&#x200B;**受众**&#x200B;部分中，单击&#x200B;**[!UICONTROL 选择受众]**&#x200B;按钮，然后选择&#x200B;**[!UICONTROL 选择受众]**。
+1. 在投放创建助手的&#x200B;**受众**&#x200B;部分中，单击&#x200B;**[!UICONTROL Select受众]**&#x200B;按钮，然后选择&#x200B;**[!UICONTROL Select受众]**。
 
-   [此屏幕截图显示了投放创建助手中的&#x200B;**选择受众**&#x200B;按钮。](assets/create-audience.png){zoomable="yes"}
+   [此屏幕截图显示了投放创建助手中的&#x200B;**Select受众**&#x200B;按钮。](assets/create-audience.png){zoomable="yes"}
 
 1. 此屏幕显示当前文件夹的所有现有受众。
 

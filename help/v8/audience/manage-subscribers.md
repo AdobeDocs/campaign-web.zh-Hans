@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '359'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # 管理订阅者 {#manage-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何向现有订阅服务添加用户档案并发送确认消息，然后手动或自动删除订阅者，以便您可以保持订阅者列表的准确性。
+
+>[!ENDSHADEBOX]
 
 创建服务[后](manage-services.md#create-service)，您可以添加订阅者、取消订阅收件人并向该服务的订阅者发送消息。
 
@@ -29,13 +35,13 @@ ht-degree: 0%
 
 要手动添加订阅者，请执行以下步骤。
 
-1. 从&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表中选择现有服务。
+1. 从&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表中Select现有服务。
 
 1. 转到&#x200B;**[!UICONTROL 订阅者]**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL 添加订阅者]**。
 
    ![显示“订阅服务”界面中“订阅者”选项卡的屏幕截图。](assets/service-subscribers-tab.png){zoomable="yes"}
 
-1. 从列表中选择要添加的配置文件，然后单击&#x200B;**[!UICONTROL 确认]**。
+1. 从列表中Select要添加的配置文件，然后单击&#x200B;**[!UICONTROL 确认]**。
 
    ![显示用于添加订阅者的配置文件选择界面的屏幕截图。](assets/service-subscribers-select-profiles.png){zoomable="yes"}
 
@@ -55,7 +61,7 @@ ht-degree: 0%
 
 向服务[添加订阅者](#add-subscribers)后，您可以手动取消订阅每个订阅者。 请按照以下步骤操作。
 
-1. 从&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表中选择现有服务。
+1. 从&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表中Select现有服务。
 
 1. 单击所需收件人名称旁边的三个圆点图标，然后选择&#x200B;**[!UICONTROL 删除]**。
 

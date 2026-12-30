@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 16%
+source-wordcount: '808'
+ht-degree: 15%
 ---
 # 数据加载 (RDBMS) {#data-loading-rdbms}
 
@@ -24,6 +24,12 @@ ht-degree: 16%
 >id="acw_orchestration_data_loading_rdbms"
 >title="数据加载 (RDBMS) 活动"
 >abstract="**数据加载 (RDBMS)**&#x200B;活动属于&#x200B;**数据管理**&#x200B;活动。 使用此活动可将数据直接从一个外部关系数据库加载到您的工作流中。 提取的数据将在整个工作流中可用，可用于目标选择、数据扩充或进一步的数据处理。"
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何选择存储外部加载数据的位置、配置对源关系数据库的访问以及选择要收集的表列，以便将外部数据引入工作流。
+
+>[!ENDSHADEBOX]
 
 **数据加载 (RDBMS)**&#x200B;活动属于&#x200B;**数据管理**&#x200B;活动。 使用此活动可将数据直接从一个外部关系数据库加载到您的工作流中。 提取的数据将在整个工作流中可用，可用于目标选择、数据扩充或进一步的数据处理。
 
@@ -65,7 +71,7 @@ This activity relies on the [Federated Data Access (FDA)](https://experienceleag
 利用此选项，可将加载的数据存储在外部帐户中。
 
 1. 单击&#x200B;**[!UICONTROL 数据源]**&#x200B;字段右侧的按钮。
-1. 选择要使用的帐户。
+1. Select要使用的帐户。
 
    ![数据加载(RDBMS)活动](../assets/workflow-data-loading-rdbms2bis.png)
 
@@ -127,7 +133,7 @@ This activity relies on the [Federated Data Access (FDA)](https://experienceleag
 In the **[!UICONTROL Select attribute]** dialog, scoped to the schema of the selected table, pick an attribute and confirm. [Learn how to select attributes and add them to favorites](../../get-started/attributes.md)
 -->
 
-1. 选择属性并进行确认。 该属性被添加为具有&#x200B;**[!UICONTROL Column]**&#x200B;字段和可编辑的&#x200B;**[!UICONTROL Label]**&#x200B;字段的行。 使用删除图标可将其删除。
+1. Select属性并进行确认。 该属性被添加为具有&#x200B;**[!UICONTROL Column]**&#x200B;字段和可编辑的&#x200B;**[!UICONTROL Label]**&#x200B;字段的行。 使用删除图标可将其删除。
 
    ![数据加载(RDBMS)活动](../assets/workflow-data-loading-rdbms10.png)
 

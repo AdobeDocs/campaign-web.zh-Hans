@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2577'
-ht-degree: 99%
+source-wordcount: '2612'
+ht-degree: 97%
 ---
 # 2024 年发行说明 {#2024-release}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用2024 Adobe Campaign Web用户界面更新（包括外部帐户管理和事务性消息传递），以及改进工作流活动和扩充，以从每个版本获取更多信息。
+
+>[!ENDSHADEBOX]
 
 本页列出了 **2024 年版本**&#x200B;的所有变更和改进。 最新发布说明可在 [此页面](release-notes.md)中查看。
 

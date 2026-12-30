@@ -15,12 +15,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '554'
 ht-degree: 2%
 ---
 # 创建用户档案维度{#creating-a-custom-profile-dimension}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用自定义字段扩展收件人和投放日志架构，将该字段链接到报表维度，并使用维度按您自己的配置文件数据划分动态报表。
+
+>[!ENDSHADEBOX]
 
 此外，还可根据在收件人模式扩展期间创建的配置文件数据创建和管理报表。
 
@@ -80,7 +86,7 @@ ht-degree: 2%
 
 1. 单击&#x200B;**[!UICONTROL 新建]**&#x200B;以创建相应的动态报告维度。
 
-1. 选择&#x200B;**[!UICONTROL 编辑表达式]**&#x200B;并浏览收件人架构以查找您之前创建的配置文件字段。
+1. Select **[!UICONTROL 编辑表达式]**&#x200B;并浏览收件人架构以查找您之前创建的配置文件字段。
 
    ![](assets/custom_field_6.png)
 

@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2251'
-ht-degree: 100%
+source-wordcount: '2286'
+ht-degree: 98%
 ---
 # 2026 年发行说明 {#2026-release}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用2026 Adobe Campaign Web用户界面更新，从审批工作流活动、打开跟踪控件和专用项目列表视图开始，以便从每个版本受益。
+
+>[!ENDSHADEBOX]
 
 本页列出了 **2026 年版本**&#x200B;的所有变更和改进。 最新发行说明可在[此页面](release-notes.md)查看。
 
@@ -163,7 +169,7 @@ _2026 年 6 月 16 日_
 
 * 您现在可以从任何列表界面（包括跟踪日志）导出数据。 找到您的列表，然后只需点击导出按钮即可。 导出包括当前加载的行，并会根据屏幕上显示的列以及任何正在进行的搜索或过滤器进行调整。 [了解详情](../get-started/list-filters.md)
 
-* **重复数据删除**&#x200B;和&#x200B;**终止**&#x200B;工作流活动现在支持多个入站过渡。 当有多个入站过渡可用时，请使用该活动中的&#x200B;**设置连接**部分
+* **重复数据删除**&#x200B;和&#x200B;**终止**&#x200B;工作流活动现在支持多个入站过渡。 当有多个入站过渡可用时，请使用该活动中的&#x200B;**设置连接**&#x200B;部分
 属性，用于选择要连接的过渡。 请参阅以下页面了解更多信息：[重复数据删除](../workflows/activities/deduplication.md)、[终止](../workflows/activities/end.md)
 
 * 高级参数现已显示在&#x200B;**扩充数据**&#x200B;部分，该部分在&#x200B;**构建受众**（查询类型）和&#x200B;**扩充**&#x200B;工作流活动中。 这些参数可让您对扩充数据的构建方式进行精细调整，包括分组、重复数据删除、主键处理以及入站事件数据。 [了解详情](../workflows/activities/enrichment.md)
@@ -276,7 +282,7 @@ _2026 年 4 月 29 日_
 
 ### 改进 {#26-3-improvements}
 
-* 已添加&#x200B;**开始**工作流活动，以提升与客户端控制台的兼容性。 此活动为可选项，不会默认添加到新的工作流中。 不过，它会自动添加到现有工作流中。
+* 已添加&#x200B;**开始**&#x200B;工作流活动，以提升与客户端控制台的兼容性。 此活动为可选项，不会默认添加到新的工作流中。 不过，它会自动添加到现有工作流中。
   [了解详情](../workflows/activities/about-activities.md#flow-control)
 * 投放&#x200B;**计划**&#x200B;设置中的时区选择字段已移动至&#x200B;**联系日期**&#x200B;字段下方。 [了解详情](../msg/create-deliveries.md#gs-schedule)
 

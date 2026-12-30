@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 8%
+source-wordcount: '324'
+ht-degree: 7%
 ---
 # 退回摘要{#bounce-summary}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查找隔离度最高的五个投放、解释退回原因以及按收件人域分析投放问题，以便调查已发送营销活动中的投放错误。
+
+>[!ENDSHADEBOX]
 
 该报告会详细描述在投放期间遇到的整体硬错误和软错误，以及退回的自动处理。
 

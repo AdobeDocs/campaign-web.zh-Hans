@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 10%
+source-wordcount: '335'
+ht-degree: 13%
 ---
 # 关于只读工作流 {#readonly-workflows}
 
@@ -25,6 +25,12 @@ ht-degree: 10%
 >id="acw_wf_read_only_canvas"
 >title="此工作流为只读"
 >abstract="由于您的权限或工作流类型，您无法编辑此工作流。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用只读活动工作流和内置的技术工作流，查找其访问限制，并确定哪些暂停和停止操作仍然可用，以便您了解可以对每种类型做什么。
+
+>[!ENDSHADEBOX]
 
 某些工作流是只读的。 内置的技术工作流始终是只读的，但此限制也适用于其他类型的工作流。
 
@@ -61,4 +67,4 @@ Campaign用户对Adobe Campaign数据的访问权限可能受限。 Campaign管�
 
 ![只读模式的技术工作流界面，显示暂停或停止工作流的选项。](assets/readonly-technical-workflow.png){zoomable="yes"}
 
-在[本节](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/introduction/wf-type/technical-workflows)中了解有关技术工作流的更多信息。
+在[本节](https://experienceleague.adobe.com/zh-Hans/docs/campaign/automation/workflows/introduction/wf-type/technical-workflows)中了解有关技术工作流的更多信息。

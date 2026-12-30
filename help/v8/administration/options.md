@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '592'
+source-wordcount: '623'
 ht-degree: 4%
 ---
 # 配置[!DNL Campaign]选项 {#options}
@@ -32,6 +32,12 @@ ht-degree: 4%
 >id="acw_options_create"
 >title="创建选项"
 >abstract="创建选项"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问和筛选[!DNL Campaign]技术选项、创建自定义选项以及限制用于投放的发件人电子邮件地址，以便您可以根据自己的要求定制应用程序。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web包括技术选项，可让您更具体地配置应用程序。 其中有些选项是内置的，而其他选项可以根据需要手动添加。
 

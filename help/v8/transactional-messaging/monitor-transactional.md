@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 15%
+source-wordcount: '333'
+ht-degree: 14%
 ---
 # 监测事务性消息
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问事务性消息日志、消息历史记录和事件历史记录，以便您可以检查已发布消息的执行情况和状态以及触发这些消息的事件。
+
+>[!ENDSHADEBOX]
 
 发布和发送事务型消息后，您可以访问与其相关的报告和日志。
 

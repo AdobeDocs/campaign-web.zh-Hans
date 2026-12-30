@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e6ff21d3-dec6-4298-8590-7c749fffaf78
     internal-label: Content and assets
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '542'
+source-wordcount: '577'
 ht-degree: 2%
 ---
 # 创建和管理品牌 {#brands}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置访问[!DNL Adobe Campaign Web]中的品牌所需的产品配置文件，手动或从文档创建准则，以及指定自动评估内容的默认品牌。
+
+>[!ENDSHADEBOX]
 
 品牌指南是一套全面的规则和标准，用于定义品牌的视觉和语言标识。 它们用作参考，以确保在所有营销和通信渠道中一致的品牌代表性。
 
@@ -38,7 +44,7 @@ ht-degree: 2%
 
    显示Campaign产品访问权限的![Admin Console主页](assets/brands_admin_1.png)
 
-1. 根据要授予用户的权限级别选择&#x200B;**[!DNL Product profile]**。
+1. 基于要授予用户的权限级别Select **[!DNL Product profile]**。
 
    在Admin Console中选择![产品配置文件](assets/brands_admin_2.png)
 

@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
+source-wordcount: '1094'
 ht-degree: 3%
 ---
 # 创建和发布产品建议 {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问选件目录、创建具有资格和内容的选件、预览、批准和部署该选件，以及在投放中使用它，以便您可以向收件人展示相关建议。
+
+>[!ENDSHADEBOX]
 
 **选件**&#x200B;是个别建议，具有自己的资格期限、目标筛选器、权重和内容。 优惠是通过&#x200B;**类别**&#x200B;在优惠目录中组织的，通过&#x200B;**优惠空间**&#x200B;呈现给收件人。
 
@@ -41,7 +47,7 @@ ht-degree: 3%
 
 1. 从选件列表中，单击&#x200B;**[!UICONTROL 创建选件]**。
 
-1. 选择要从中创建优惠的&#x200B;**[!UICONTROL 模板]**（例如，空白优惠或匿名优惠模板）。
+1. Select从中创建优惠的&#x200B;**[!UICONTROL 模板]**（例如，空白优惠或匿名优惠模板）。
 
    ![显示优惠创建的屏幕截图。](assets/offers-offer-1.png){zoomable="yes"}
 
@@ -97,7 +103,7 @@ ht-degree: 3%
 
    ![显示优惠预览的屏幕截图。](assets/offers-offer-3.png){zoomable="yes"}
 
-1. 选择目标配置文件以及应针对其运行预览的优惠空间（如果相关）。
+1. Select目标配置文件，以及运行预览所针对的优惠空间（如果相关）。
 
    在选件空间上定义的渲染函数将应用于选件内容，并显示生成的表示形式。
 

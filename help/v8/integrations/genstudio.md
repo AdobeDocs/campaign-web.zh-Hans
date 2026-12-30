@@ -27,10 +27,10 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 7%
+source-wordcount: '596'
+ht-degree: 6%
 ---
 # 使用 GenStudio for Performance Marketing {#genstudio}
 
@@ -38,6 +38,12 @@ ht-degree: 7%
 >id="ac_genstudio_button"
 >title="使用 GenStudio 构建的模板"
 >abstract="得益于与 Adobe GenStudio for Performance Marketing 的无缝集成，您可以轻松导入使用 Adobe AI 技术优化的 GenStudio 模板。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何与[!DNL GenStudio for Performance Marketing]集成、从[!DNL Adobe Campaign]导出HTML模板以及将生成的电子邮件变体导入到投放中，以便技术和性能营销人员可以协作处理品牌电子邮件。
+
+>[!ENDSHADEBOX]
 
 ## GenStudio入门 {#gs-genstudio}
 
@@ -99,11 +105,11 @@ ht-degree: 7%
 
    <!--![](assets/genstudio-filter-experiences.png){zoomable="yes"}-->
 
-1. 选择一个体验，然后单击&#x200B;**[!UICONTROL 使用]**。
+1. Select一个体验，然后单击&#x200B;**[!UICONTROL 使用]**。
 
    ![](assets/genstudio-use-experience.png){zoomable="yes"}
 
-1. 选择要导入GenStudio体验的文件夹。
+1. 在要导入GenStudio体验的文件夹Select。
 
    ![](assets/genstudio-choose-destination.png){zoomable="yes"}
 

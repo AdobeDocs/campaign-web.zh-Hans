@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '293'
+source-wordcount: '328'
 ht-degree: 1%
 ---
 # 验证事务型消息
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用上下文示例模拟事务性消息内容并发送校样，以便在消息上线之前通过选定的渠道验证个性化并体验消息。
+
+>[!ENDSHADEBOX]
 
 在创建事务型消息期间或之后，您可能需要使用数据示例验证内容。
 

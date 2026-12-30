@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '470'
+source-wordcount: '506'
 ht-degree: 11%
 ---
 # 使用轮廓数据扩充事务性消息{#profile-enrichment}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建事务型消息、定义事件类型、设置扩充设置和定义内容，以便在验证和发送之前使用Adobe Campaign数据库数据对消息进行个性化设置。
+
+>[!ENDSHADEBOX]
 
 此功能允许您通过将Adobe Campaign数据库字段链接到消息内容来个性化事务型消息。 您可以选择目标映射、扩充列和协调键，以确保准确、实时的个性化，同时保持性能阈值。
 
@@ -50,7 +56,7 @@ ht-degree: 11%
 
 然后，您需要将事件定义为基于用户档案的事件，以定向Adobe Campaign数据库中包含的数据。
 
-1. 在&#x200B;**事件类型**&#x200B;部分中，选择&#x200B;**选择事件类型**，然后选择是要使用现有事件类型还是创建自己的事件类型。
+1. 在&#x200B;**事件类型**&#x200B;部分中，选择&#x200B;**Select事件类型**，然后选择是要使用现有事件类型还是创建自己的事件类型。
 
    >[!NOTE]
    >

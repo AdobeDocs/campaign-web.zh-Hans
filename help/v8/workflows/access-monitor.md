@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 16%
+source-wordcount: '398'
+ht-degree: 15%
 ---
 # 访问和管理工作流 {#access-monitor}
 
@@ -22,6 +22,12 @@ ht-degree: 16%
 >id="acw_targeting_workflow_list"
 >title="工作流"
 >abstract="在此屏幕中可访问独立和营销活动工作流的列表、检查工作流的当前状态、上次/下次执行日期以及创建新工作流。 浏览到“模板”选项卡以访问可用的工作流模板。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从“工作流”菜单浏览独立工作流和活动工作流，查看其执行状态，以及从“模板”选项卡打开工作流模板，以便快速找到所需内容。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 工作流]**&#x200B;菜单提供对工作流的完整列表的访问。 此列表包括从此屏幕创建的独立&#x200B;**工作流**&#x200B;和在营销活动中创建的&#x200B;**营销活动工作流**。
 

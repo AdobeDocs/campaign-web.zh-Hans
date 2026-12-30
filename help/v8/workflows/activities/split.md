@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 72%
+source-wordcount: '1111'
+ht-degree: 70%
 ---
 # 拆分 {#split}
 
@@ -22,6 +22,12 @@ ht-degree: 72%
 >id="acw_orchestration_split"
 >title="拆分活动"
 >abstract="通过&#x200B;**拆分**&#x200B;活动，可根据不同的选择标准（如筛选规则或群体大小）将传入的群体分为多个子集。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将传入的工作流群体划分到具有过滤规则或大小限制的子集中，配置输出过渡，并可以选择为剩余记录生成补充，以便处理每个配置文件。
+
+>[!ENDSHADEBOX]
 
 **拆分**&#x200B;活动是一个&#x200B;**定位**&#x200B;活动，它根据不同的选择条件（如筛选规则或群体大小）将传入的群体划分为多个子集。
 

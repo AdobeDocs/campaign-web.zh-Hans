@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '966'
-ht-degree: 32%
+source-wordcount: '1003'
+ht-degree: 31%
 ---
 # JavaScript 代码 {#javascript-code}
 
@@ -45,6 +45,12 @@ ht-degree: 32%
 >id="acw_orchestration_javascript_processerrors"
 >title="流程错误"
 >abstract="切换&#x200B;**[!UICONTROL 流程错误]**&#x200B;选项，将执行脚本期间发生的错误保留在额外的输出过渡中。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在工作流中执行JavaScript，配置高级代码活动，并遵循初始化基于群体的变量或激活基于变量值的过渡以将自定义逻辑添加到工作流的示例。
+
+>[!ENDSHADEBOX]
 
 **JavaScript代码**&#x200B;活动是&#x200B;**数据管理**&#x200B;活动。 使用此活动可在工作流的上下文中执行JavaScript脚本。 这使您能够从数据库收集信息或执行其他复杂操作。
 
@@ -82,7 +88,7 @@ ht-degree: 32%
 
 要配置高级JavaScript代码活动，请执行以下步骤：
 
-1. 选择&#x200B;**高级**&#x200B;类型，然后配置要执行的代码段：
+1. Select **Advanced**&#x200B;类型，然后配置要执行的代码段：
 
    * 单击&#x200B;**[!UICONTROL 编辑首次调用代码]**&#x200B;以定义要在首次调用期间执行的脚本。
    * 单击&#x200B;**[!UICONTROL 编辑下一个调用代码]**&#x200B;以定义在工作流后续调用期间执行的脚本。 （可选）

@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 54%
+source-wordcount: '233'
+ht-degree: 45%
 ---
 # 终止 {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 54%
 >id="acw_orchestration_signal"
 >title="外部信号"
 >abstract="用于“结束”活动参数中“外部信号”部分的占位符。 仅适用于编排的营销活动。 请勿删除"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用可选的End活动标记工作流的结尾，并使用集连接以前选定的活动作为集客过渡，以便您的画布清楚地显示流程结束的位置。
+
+>[!ENDSHADEBOX]
 
 **End**&#x200B;活动是&#x200B;**流量控制**&#x200B;活动。 它允许您以图形方式标记工作流的结尾。 此活动是可选的。
 

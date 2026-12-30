@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 29%
+source-wordcount: '463'
+ht-degree: 27%
 ---
 # 连接 {#join}
 
@@ -26,6 +26,12 @@ ht-degree: 29%
 >id="acw_orchestration_join"
 >title="连接活动"
 >abstract="**连接**&#x200B;活动允许您合并多个入站过渡。 选择是否在完成所有入站过渡后继续 (AND)，或是否在完成任何入站过渡后继续 (OR)。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将工作流分支与Join同步，选择AND或OR是否评估传入的过渡，并遵循控制何时发送推送通知的投放示例，以使分支按预期收敛。
+
+>[!ENDSHADEBOX]
 
 **加入**&#x200B;活动是&#x200B;**流控制**&#x200B;活动。 它同步工作流的多个执行分支。
 您可以选择评估集客过渡的方式：

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 44%
+source-wordcount: '416'
+ht-degree: 40%
 ---
 # 投放报告入门 {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="投放的汇总报告"
 >abstract="选择至少两个投放以供显示汇总数据报告。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从投放仪表板访问报告并选择要显示的报告，然后通过选择特定投放或联系日期来缩小重复投放结果的范围，以便重点关注重要内容。
+
+>[!ENDSHADEBOX]
 
 **投放报告**&#x200B;提供专门针对您在每个渠道上的&#x200B;**投放**&#x200B;的深入洞察和数据。 这些报告提供了有关单个交付的绩效、效果和结果的详细信息，并提供了全面的概述。
 

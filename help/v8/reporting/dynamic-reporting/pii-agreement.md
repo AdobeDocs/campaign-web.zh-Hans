@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '575'
 ht-degree: 2%
 ---
 # 动态报告使用协议 {#pii-agreement}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置个人信息收集的管理员同意选项，比较报告和Microsoft Dynamics 365的区域处理差异，以及根据需要通过[!UICONTROL realtimeReporting_collectPII]更改您的选择。
+
+>[!ENDSHADEBOX]
 
 动态报告使用协议的目的是作为数据处理的弹出窗口同意。 默认情况下，协议仅可见，并且只有分配了管理权限的用户才能接受或拒绝协议。
 

@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1087'
+source-wordcount: '1122'
 ht-degree: 26%
 ---
 # 配置工作流设置 {#workflow-settings}
@@ -22,6 +22,12 @@ ht-degree: 26%
 >id="acw_workflow_creation_properties"
 >title="工作流属性"
 >abstract="在此屏幕中，选择要用于创建工作流的模板并指定标签。 展开&#x200B;**其他选项**&#x200B;部分以配置更多设置，例如工作流内部名称、其文件夹、时区和主管组。 强烈建议选择一个主管组，以便如果出错，可提醒操作员。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置工作流属性、设置分段和执行设置以及定义错误管理行为，然后使用初始化脚本设置变量或修改特定工作流的活动属性。
+
+>[!ENDSHADEBOX]
 
 在画布中创建工作流或编排工作流活动时，访问与工作流相关的高级设置。 例如，为工作流设置特定时区，管理工作流在出错时的行为方式，或管理清除工作流历史记录后的延迟。
 
@@ -63,7 +69,7 @@ ht-degree: 26%
 >title="分段设置"
 >abstract="在此部分中，您可以选择工作流中目标轮廓的定位维度，并选择保留两次执行之间的工作流结果。 此选项只应用于测试目的，且不得在生产工作流中启用。"
 
-* **[!UICONTROL 定向维度]**：选择要用于定向用户档案的定向维度，如收件人、合同受益人、操作员、订阅者等。 [了解有关定向维度的更多信息](../audience/targeting-dimensions.md)。
+* **[!UICONTROL 定向维度]**：Select用于定向用户档案的定向维度，例如收件人、合同受益人、操作员、订阅者等。 [了解有关定向维度的更多信息](../audience/targeting-dimensions.md)。
 
 * **[!UICONTROL 保留两次执行之间的临时人口结果]**：默认情况下，仅保留工作流上次执行的工作表。 技术工作流每天运行一次，清除先前执行的工作表。
 

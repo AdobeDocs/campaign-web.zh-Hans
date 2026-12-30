@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 18%
+source-wordcount: '1367'
+ht-degree: 17%
 ---
 # 创建事务型消息
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建事务型消息模板、生成链接到事件类型的消息以及添加优惠，以便在触发事件时自动发送个性化消息。
+
+>[!ENDSHADEBOX]
 
 在事务型消息传递中，事件会触发个性化消息的发送。 要启用此功能，请为每个事件类型创建一个消息模板。 这些模板包含个性化事务型消息的所有必要信息。
 

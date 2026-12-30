@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 19%
+source-wordcount: '743'
+ht-degree: 18%
 ---
 # 外部投放报告 {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取直邮投放概览指标、分析初始目标群体以及解释投放统计信息，以便您了解外部投放的成功消息和错误。
+
+>[!ENDSHADEBOX]
 
 **外部投放报告**&#x200B;提供了特定于外部投放的综合分析和数据。 它包括有关单个交付的绩效、效果和结果的详细信息，并提供完整的概述。
 

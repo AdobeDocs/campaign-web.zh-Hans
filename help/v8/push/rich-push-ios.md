@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
+source-wordcount: '1685'
 ht-degree: 4%
 ---
 # 设计 iOS 富推送投放 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为iOS选择富推送模板并配置声音、徽章、颜色和高级选项，以便能够发送包含图像、按钮和更丰富格式的通知。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

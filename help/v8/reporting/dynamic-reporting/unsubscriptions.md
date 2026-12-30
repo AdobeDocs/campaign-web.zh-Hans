@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '71'
-ht-degree: 16%
+source-wordcount: '102'
+ht-degree: 11%
 ---
 # 退订次数{#unsubscriptions}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查找取消订阅次数最多的投放，并使用[!UICONTROL 前5项投放]表格和图形来比较已传送的邮件与点击取消订阅链接的收件人。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 取消订阅次数]**&#x200B;报告可识别取消订阅次数最多的交付内容。
 

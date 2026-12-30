@@ -11,20 +11,26 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 35%
+source-wordcount: '244'
+ht-degree: 29%
 ---
 # 调整垂直对齐方式和内边距 {#alignment-and-padding}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中选择电子邮件结构中的列、调整其垂直对齐方式，以及从[!UICONTROL 样式]选项卡设置上、左、右边距，以便您控制内容在每列中的放置方式。
+
+>[!ENDSHADEBOX]
+
 在本例中，调整由三列组成的结构组件内的填充和垂直对齐。
 
-1. 直接在电子邮件中选择结构组件，或使用左窗格中提供的&#x200B;**[!UICONTROL 导航树]**。
+1. 直接在电子邮件中Select结构组件，或使用左窗格中提供的&#x200B;**[!UICONTROL 导航树]**。
 
    ![显示导航树中结构组件选择的屏幕快照](assets/alignment_1.png){zoomable="yes"}
 
-1. 从上下文工具栏中，单击&#x200B;**[!UICONTROL 选择列]**&#x200B;并选择要编辑的列。 您也可以从左侧的结构树中选择该列。
+1. 从上下文工具栏中，单击&#x200B;**[!UICONTROL Select列]**，然后选择要编辑的列。 您也可以从左侧的结构树中选择该列。
 
    ![显示上下文工具栏中的列选择的屏幕截图](assets/alignment_2.png){zoomable="yes"}
 

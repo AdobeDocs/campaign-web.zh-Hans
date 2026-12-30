@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 25%
+source-wordcount: '383'
+ht-degree: 23%
 ---
 # 更改维度 {#change-dimension}
 
@@ -27,6 +27,12 @@ ht-degree: 25%
 >id="acw_orchestration_change_dimension"
 >title="更改维度活动"
 >abstract="通过此活动，可在生成受众时更改定位维度。 它根据数据模板和输入维度移动轴。 例如，您可以从“合同”维度切换到“客户”维度。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;通过面向购买者的示例了解如何将工作流切换到新的定向维度，在更改期间保留其记录，以及比较过渡数据，以便您可以联系正确的收件人。
+
+>[!ENDSHADEBOX]
 
 **更改维度**&#x200B;活动是&#x200B;**定位**&#x200B;活动。 利用此活动，可在构建工作流时更改定向维度。 它根据数据模板和输入维度移动轴。 [了解有关定向维度的更多信息](../../audience/about-recipients.md#targeting-dimensions)。
 

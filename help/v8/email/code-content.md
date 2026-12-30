@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 12%
+source-wordcount: '209'
+ht-degree: 10%
 ---
 # 为自己的电子邮件内容编写代码 {#code-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用[!UICONTROL 在Email Designer中使用您自己的]编码输入原始HTML，从左侧窗格添加个性化设置，以及使用测试配置文件预览结果，以便您可以在代码中直接构建电子邮件内容。
+
+>[!ENDSHADEBOX]
 
 使用&#x200B;**[!UICONTROL 对您自己的]**&#x200B;模式进行编码，以导入原始HTML并对电子邮件内容进行编码。
 

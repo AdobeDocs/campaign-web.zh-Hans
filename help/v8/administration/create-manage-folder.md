@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 42%
+source-wordcount: '240'
+ht-degree: 36%
 ---
 # 创建和管理文件夹
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign导航树中创建文件夹、查看从其父级继承的文件夹类型并选择其他类型，以便您可以保持内容井然有序。
+
+>[!ENDSHADEBOX]
 
 在Adobe Campaign中，您可以创建新文件夹来管理导航树。 在 **[!UICONTROL 资源管理器]**&#x200B;中，转到您想要创建新文件夹的文件夹。
 

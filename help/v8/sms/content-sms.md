@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 50%
+source-wordcount: '308'
+ht-degree: 45%
 ---
 # 设计短信投放 {#design-sms}
 
@@ -30,6 +30,12 @@ ht-degree: 50%
 >id="acw_deliveries_sms_msg"
 >title="SMS 消息内容"
 >abstract="定义您的短信的内容。 要编写消息，请单击&#x200B;**消息**&#x200B;字段并输入消息内容。 使用表达式编辑器添加个性化的数据和动态内容。 您还可以自定义发件人姓名。 默认情况下为所有短信投放启用跟踪，以使您可衡量收件人何时点击链接。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何自定义发件人名称、编写个性化消息内容以及审查跟踪设置，以便模拟短信并保存它以便发送。
+
+>[!ENDSHADEBOX]
 
 要设计短信投放的内容，请执行以下步骤：
 

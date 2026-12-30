@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '694'
 ht-degree: 4%
 ---
 # 对内容进行个性化设置 {#add-personalization}
@@ -38,6 +38,12 @@ ht-degree: 4%
 >id="acw_personalization_editor_add_current_date"
 >title="添加当前日期"
 >abstract="此菜单提供与日期格式相关的功能，您可以利用这些功能来个性化您的内容。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用表达式编辑器将用户档案数据插入投放内容，遵循个性化标记语法，并使用投放变量，以便您可以针对个别收件人定制消息并提高参与度。
+
+>[!ENDSHADEBOX]
 
 投放内容的Personalization是一项关键功能，它允许您为各个收件人定制消息，从而使通信更具有相关性和吸引力。
 

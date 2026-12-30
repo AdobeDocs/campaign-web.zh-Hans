@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 35%
+source-wordcount: '416'
+ht-degree: 32%
 ---
 # 测试 {#test}
 
@@ -30,6 +30,12 @@ ht-degree: 35%
 >id="acw_orchestration_test_conditions"
 >title="条件"
 >abstract="**测试**&#x200B;活动可以有多个输出过渡。 在执行工作流期间，将会按顺序测试每个条件，直到满足其中一个条件。 如果没有满足任何条件，工作流程会沿着&#x200B;**[!UICONTROL 默认条件]**&#x200B;路径继续。 如果没有激活默认条件，工作流会在此时停止。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用测试活动配置条件工作流过渡，使用事件变量或函数定义表达式，以及遵循基于目标用户档案数的分支示例。
+
+>[!ENDSHADEBOX]
 
 **测试**&#x200B;活动是&#x200B;**流量控制**&#x200B;活动。 它允许您根据指定条件启用过渡。
 

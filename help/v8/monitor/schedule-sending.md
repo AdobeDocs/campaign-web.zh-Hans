@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 8%
+source-wordcount: '568'
+ht-degree: 7%
 ---
 # 计划发送投放 {#schedule-sending}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何计划独立电子邮件、短信和推送投放，以及如何在活动工作流中计划投放，以使消息在您选择的日期和时间发出。
+
+>[!ENDSHADEBOX]
 
 您可以计划投放的发送。 这些步骤取决于它是独立（一次性）投放，还是您正在营销活动工作流的上下文中工作。
 

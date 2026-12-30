@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 29%
+source-wordcount: '431'
+ht-degree: 26%
 ---
 # 使用动态 JavaScript 页面 {#dynamic-javascript-pages}
 
@@ -30,6 +30,12 @@ ht-degree: 29%
 >id="acw_dynamic_javascript_pages_create"
 >title="创建动态 JavaScript 页面"
 >abstract="为动态 JavaScript 页面定义命名空间、名称和标签，然后使用 JavaScript 代码编写其内容。 创建后，命名空间和名称将无法修改。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用动态JavaScript页面生成服务器端内容，管理列表中的现有页面，以及创建具有标识和JavaScript内容的页面，以便您构建自定义API或导出。
+
+>[!ENDSHADEBOX]
 
 ## 关于动态JavaScript页面 {#about}
 

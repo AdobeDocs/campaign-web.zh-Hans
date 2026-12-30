@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 14%
+source-wordcount: '478'
+ht-degree: 13%
 ---
 # 开始使用轮廓 {#profiles}
 
@@ -24,6 +24,12 @@ ht-degree: 14%
 >id="acw_recipients_list"
 >title="轮廓"
 >abstract="轮廓是一条针对接收 Adobe Campaign 发送的消息的记录。 从此列表中可根据您的权限查看轮廓详情。 使用过滤选项浏览此列表。 您可以编辑和更新轮廓的一小部分属性。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用用户档案创建受众和进行个性化，并打开用户档案列表以筛选记录和查看详细信息，以便您可以监控和管理您有权访问的数据。
+
+>[!ENDSHADEBOX]
 
 ## 什么是配置文件？ {#what}
 

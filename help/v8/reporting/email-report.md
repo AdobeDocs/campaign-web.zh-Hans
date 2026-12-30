@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 38%
+source-wordcount: '2514'
+ht-degree: 37%
 ---
 # 电子邮件投放报告 {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取电子邮件投放摘要、分析指定时间范围内的投放吞吐量以及解释广播统计信息，以便您了解每条消息在报告仪表板中的执行情况。
+
+>[!ENDSHADEBOX]
 
 **电子邮件投放报告**&#x200B;提供了特定于电子邮件渠道的综合分析和数据。 它提供有关个人投放的绩效、效力和结果的详细信息，使您能够全面了解情况。
 

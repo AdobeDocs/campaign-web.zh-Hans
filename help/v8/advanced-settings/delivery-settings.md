@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3646'
-ht-degree: 40%
+source-wordcount: '3681'
+ht-degree: 39%
 ---
 # 配置投放设置 {#del-settings}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置技术投放设置，包括类型规则、受众、投放、跟踪和重试选项，以便您了解模板定义了哪些参数以及每个投放可以重载哪些参数。
+
+>[!ENDSHADEBOX]
 
 投放设置是在投放模板中定义的&#x200B;**技术投放参数**。 每次投放都会使其过载。 这些设置可通过编辑投放或投放模板时可用的&#x200B;**设置**&#x200B;按钮使用。
 

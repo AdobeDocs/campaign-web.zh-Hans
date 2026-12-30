@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 54%
+source-wordcount: '489'
+ht-degree: 50%
 ---
 # 监控投放日志 {#delivery-logs}
 
@@ -22,6 +22,12 @@ ht-degree: 54%
 >id="acw_deliveries_email_preparation_logs"
 >title="投放日志"
 >abstract="投放日志显示发送的详细信息。 日志中包含发送、已排除的目标及排除原因，以及打开和单击等跟踪信息的详情。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从投放仪表板访问投放日志、排除项及其原因、跟踪的URL和跟踪数据，以便在发送后检查警告、错误和状态。
+
+>[!ENDSHADEBOX]
 
 准备投放并单击&#x200B;**发送**&#x200B;按钮后，浏览投放日志以检查警告、错误、状态、排除和跟踪数据。 可直接从消息仪表板访问这些日志。 日志中包含发送、已排除的目标及排除原因，以及打开和单击等跟踪信息的详情。
 

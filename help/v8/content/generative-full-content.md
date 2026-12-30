@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1620'
+source-wordcount: '1660'
 ht-degree: 2%
 ---
 # 生成完整内容 {#generative-full-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign Web中为电子邮件和登陆页生成文本和图像，优化生成的变体，并为推送通知创建标题、消息和图像，从而跨渠道提供完整的品牌内内容体验。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -53,7 +59,7 @@ ht-degree: 2%
 
 打开“生成内容”后，您现在可以配置生成设置，以创建与您的品牌和营销活动目标相匹配的内容。 自定义文本和图像参数、添加品牌资产并提供提示，以指导AI为您的受众生成相关变体。
 
-1. 选择您的&#x200B;**[!UICONTROL 品牌]**&#x200B;以确保AI生成的内容与您的品牌规格一致。 [了解有关Brands的更多信息](brands.md)。
+1. Select您的&#x200B;**[!UICONTROL Brand]**，以确保AI生成的内容符合您的品牌规范。 [了解有关Brands的更多信息](brands.md)。
 
 1. 通过描述要在&#x200B;**[!UICONTROL 提示]**&#x200B;字段中生成的内容，优化内容。
 
@@ -117,7 +123,7 @@ ht-degree: 2%
 
 1. 打开&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;选项卡，查看内容如何与[品牌指南](brands.md)保持一致。
 
-1. 找到相应的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到相应的内容后，请单击&#x200B;**[!UICONTROL Select]**。
 
 1. 插入个性化字段以根据用户档案数据自定义您的内容。 然后，单击&#x200B;**[!UICONTROL 模拟内容]**&#x200B;按钮以控制渲染，并使用测试配置文件检查个性化设置。 [了解详情](../preview-test/preview-content.md)
 
@@ -147,7 +153,7 @@ ht-degree: 2%
 
 访问为推送通知生成内容后，您可以配置生成设置以创建引人注目的移动内容。 定义文本和图像偏好设置，选择品牌资产，并使用提示生成吸引移动用户的推送通知变体。
 
-1. 选择您的&#x200B;**[!UICONTROL 品牌]**&#x200B;以确保AI生成的内容与您的品牌规格一致。 [了解有关Brands的更多信息](brands.md)。
+1. Select您的&#x200B;**[!UICONTROL Brand]**，以确保AI生成的内容符合您的品牌规范。 [了解有关Brands的更多信息](brands.md)。
 
 1. 通过描述要在&#x200B;**[!UICONTROL 提示]**&#x200B;字段中生成的内容，优化内容。
 
@@ -207,7 +213,7 @@ ht-degree: 2%
 
 1. 打开&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;选项卡，查看内容如何与[品牌指南](brands.md)保持一致。
 
-1. 找到相应的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到相应的内容后，请单击&#x200B;**[!UICONTROL Select]**。
 
 1. 插入个性化字段，以根据用户档案数据自定义电子邮件内容。 然后，单击&#x200B;**[!UICONTROL 模拟内容]**&#x200B;按钮以控制渲染并检查测试用户档案的个性化设置。 [了解详情](../preview-test/preview-content.md)
 

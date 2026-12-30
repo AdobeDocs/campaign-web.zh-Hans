@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 22%
+source-wordcount: '658'
+ht-degree: 21%
 ---
 # 推送渠道全局报表 {#campaign-reports-push}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何跨渠道读取推送投放摘要量度、分析目标受众数据以及解释投放统计信息，以便您可以跟踪实例的成功通知、错误和隔离。
+
+>[!ENDSHADEBOX]
 
 全局报告在渠道级别为用户提供流量和参与量度的全面概述。
 

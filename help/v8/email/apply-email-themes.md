@@ -30,9 +30,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
+source-wordcount: '2073'
 ht-degree: 2%
 ---
 # 将主题应用于您的电子邮件内容 {#apply-email-themes}
@@ -41,6 +41,12 @@ ht-degree: 2%
 >id="acw_email_apply_theme"
 >title="将主题应用到您的电子邮件"
 >abstract="为您的电子邮件选择一个主题，以快速应用适合您的品牌和设计的特定样式。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在主题限制内工作、从内容模板创建可重复使用的样式主题，以及将默认或自定义主题应用于电子邮件和模板，以便您可以更快更轻松地提供品牌一致的设计。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

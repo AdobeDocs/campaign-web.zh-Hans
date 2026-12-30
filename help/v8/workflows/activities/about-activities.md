@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 18%
+source-wordcount: '655'
+ht-degree: 17%
 ---
 # 关于工作流活动 {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在受众操作的定位活动、处理群体数据的数据管理活动以及消息传递的渠道和流量控制活动之间进行选择，以便您能够为每个工作流选择正确的构建基块。
+
+>[!ENDSHADEBOX]
 
 工作流活动分为三类。 根据具体情况，可用的活动可能会有所不同。
 

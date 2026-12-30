@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 47%
+source-wordcount: '224'
+ht-degree: 38%
 ---
 # 等待 {#wait}
 
@@ -22,6 +22,12 @@ ht-degree: 47%
 >id="acw_orchestration_wait"
 >title="等待活动"
 >abstract="**等待**&#x200B;活动用于推迟从一个活动到另一个活动的过渡。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在具有等待的工作流活动之间插入延迟，设置其持续时间和时间单位，并遵循在电子邮件邀请后发送短信的示例，以便消息在正确的时间到达收件人。
+
+>[!ENDSHADEBOX]
 
 **等待**&#x200B;活动是&#x200B;**流量控制**&#x200B;活动。 它允许在执行两个活动之间经过一定的时间。 例如，它可以用于在电子邮件投放活动后等待几天，然后分析这期间生成的打开次数和点击次数，然后再执行后续操作，如发送提醒电子邮件或创建受众。
 
@@ -33,7 +39,7 @@ ht-degree: 47%
 
 1. 指定集客过渡和叫客过渡之间等待的&#x200B;**持续时间**。
 
-1. 在&#x200B;**期间**&#x200B;字段中选择时间单位：秒、分钟、小时或天。
+1. 在&#x200B;**期间**&#x200B;字段中Select时间单位：秒、分钟、小时或天。
 
 ## 示例 {#wait-example}
 

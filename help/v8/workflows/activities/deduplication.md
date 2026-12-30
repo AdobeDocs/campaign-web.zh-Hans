@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 36%
+source-wordcount: '869'
+ht-degree: 34%
 ---
 # 重复数据删除 {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 36%
 >id="acw_orchestration_deduplication_settings"
 >title="重复数据删除设置"
 >abstract="要删除传入数据中的重复项，请在以下字段中定义重复数据删除方法。 默认情况下，只会保留一条记录。 根据表达式或属性选择重复数据删除模式。 默认情况下，要排除重复项的记录是随机选择的。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过重复数据删除从集客群体中删除重复记录，配置如何识别和保留重复项，并将排除的配置文件保留在可重复使用的受众中，如示例所示。
+
+>[!ENDSHADEBOX]
 
 **重复数据删除**&#x200B;活动是&#x200B;**定位**&#x200B;活动。 此活动会删除集客活动结果中的重复项，如收件人列表中重复的用户档案。 **重复数据删除**&#x200B;活动通常用在定向活动之后、使用定向数据的活动之前。
 
@@ -71,7 +77,7 @@ ht-degree: 36%
    * 如果字段的值为 0：保留所有记录。
    * 如果字段的值为2：保留记录C和Z，并保留A、B和Y中的两个记录，具体情况取决于所选的重复数据删除方法。
 
-1. 选择要使用的&#x200B;**重复数据删除方法**：
+1. Select要使用的&#x200B;**重复数据删除方法**：
 
    * **[!UICONTROL 随机选择]**：随机选择要保留的重复项记录。
    * **[!UICONTROL 使用表达式]**：保留指定表达式具有最小值或最大值的记录。 输入&#x200B;**[!UICONTROL 表达式]**，然后选择&#x200B;**[!UICONTROL 排序]**&#x200B;顺序： **[!UICONTROL 升序（最小值优先）]**&#x200B;或&#x200B;**[!UICONTROL 降序（最大值优先）]**。

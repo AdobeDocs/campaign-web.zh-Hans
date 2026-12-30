@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 5%
+source-wordcount: '649'
+ht-degree: 4%
 ---
 # 使用[!DNL Adobe Experience Manager as a Cloud Service]管理模板{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将Adobe Campaign Web集成与[!DNL Adobe Experience Manager as a Cloud Service]结合使用、创建模板并将其导入电子邮件投放，以便直接在Adobe Experience Manager中管理电子邮件内容。
+
+>[!ENDSHADEBOX]
 
 ## [!DNL Adobe Experience Manager as a Cloud Service] 入门{#create-aem}
 
@@ -42,7 +48,7 @@ Adobe Campaign Web界面与Adobe Experience Manager相集成，允许直接在Ad
 
    ![在下拉菜单中显示“创建”按钮和“页面”选项的屏幕快照。](assets/aem_1.png)
 
-1. 选择&#x200B;**[!UICONTROL Adobe Campaign电子邮件]**&#x200B;模板，并命名您的新闻稿。
+1. Select **[!UICONTROL Adobe Campaign电子邮件]**&#x200B;模板，并命名您的新闻稿。
 
    ![[显示“Adobe Campaign电子邮件”模板选择和命名字段的屏幕截图。]](assets/aem_2.png)
 
@@ -84,9 +90,9 @@ Adobe Campaign Web界面与Adobe Experience Manager相集成，允许直接在Ad
 
 1. 单击&#x200B;**[!UICONTROL 编辑内容]**。
 
-1. 从&#x200B;**[!UICONTROL 编辑内容]**&#x200B;菜单中，单击&#x200B;**[!UICONTROL 选择AEM内容]**。
+1. 从&#x200B;**[!UICONTROL 编辑内容]**&#x200B;菜单中，单击&#x200B;**[!UICONTROL Select AEM content]**。
 
-   ![屏幕截图显示“编辑内容”菜单中的“选择AEM内容”选项。](assets/aem_6.png)
+   ![显示“编辑内容”菜单中的“Select AEM content”选项的屏幕截图。](assets/aem_6.png)
 
 1. 浏览AEM模板，然后选择要导入到Campaign Web的模板。
 

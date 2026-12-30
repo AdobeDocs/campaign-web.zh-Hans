@@ -11,9 +11,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '936'
 ht-degree: 18%
 ---
 # 使用查询建模器 {#segment-builder}
@@ -32,6 +32,12 @@ ht-degree: 18%
 >id="acw_deliveries_refine_target"
 >title="细化目标"
 >abstract="这些规则只能在客户端控制台中进行更改。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查找Adobe Campaign Web查询建模器、在其中心画布上生成筛选规则，以及在[!UICONTROL 规则属性]窗格中查看查询信息，以便您可以按各种条件筛选数据库。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web用户界面提供了一个查询建模器，可简化根据各种标准筛选数据库的过程。 它确保与在客户端控制台中创建的查询完全兼容，从而促进到Web用户界面的无缝过渡。
 
@@ -83,7 +89,7 @@ Adobe Campaign Web用户界面提供了一个查询建模器，可简化根据�
 
 位于画布右下角的工具栏提供了一些选项，用于轻松处理查询组件和导航画布：
 
-* **多重选择模式**：选择多个筛选组件以将其复制并粘贴到您选择的位置。
+* **多选模式**： Select多个筛选组件以将其复制并粘贴到您选择的位置。
 * **旋转**：垂直切换画布。
 * **适合屏幕**：根据屏幕调整画布缩放级别。
 * **缩小** / **放大**：缩小或放大画布。

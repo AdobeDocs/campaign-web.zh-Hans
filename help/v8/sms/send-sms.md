@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '405'
-ht-degree: 12%
+source-wordcount: '439'
+ht-degree: 11%
 ---
 # 预览并发送短信投放 {#send-sms-delivery}
 
@@ -25,6 +25,12 @@ ht-degree: 12%
 >id="acw_deliveries_metrics_newquarantines"
 >title="新的隔离指标"
 >abstract="投放失败（用户未知、域无效）后被隔离的地址总数与要投放的邮件数有关。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用测试用户档案预览短信、测试消息和发送投放，以便确认个性化内容在到达主受众之前正确显示。
+
+>[!ENDSHADEBOX]
 
 ## 预览短信投放 {#preview-sms}
 

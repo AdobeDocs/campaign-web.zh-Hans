@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '370'
+source-wordcount: '403'
 ht-degree: 1%
 ---
 # 工作流事件变量 {#event-variables}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用工作流脚本对象和事件变量，然后在表达式编辑器中使用它们从早期的活动、生成条件或计算文件名中检索数据。
+
+>[!ENDSHADEBOX]
 
 某些工作流活动允许您在表达式编辑器中编辑脚本以执行特定操作，例如，从以前的活动中检索数据、构建条件或基于事件变量计算文件名。
 

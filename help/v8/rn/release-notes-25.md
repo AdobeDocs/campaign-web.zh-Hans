@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3118'
-ht-degree: 100%
+source-wordcount: '3154'
+ht-degree: 98%
 ---
 # 2025 年发行说明 {#2025-release}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用2025 Adobe Campaign Web用户界面更新（涵盖有限可用多语言消息传递、事务性用户档案扩充、Adobe GenStudio集成和电子邮件Designer深色模式），从每个版本受益。
+
+>[!ENDSHADEBOX]
 
 本页列出了 **2025 年版本**&#x200B;的所有变更和改进。 最新发布说明可在 [此页面](release-notes.md)中查看。
 

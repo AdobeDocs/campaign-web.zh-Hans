@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 28%
+source-wordcount: '1164'
+ht-degree: 27%
 ---
 # 创建和管理订阅服务 {#manage-services}
 
@@ -22,6 +22,12 @@ ht-degree: 28%
 >id="acw_subscriptions_list"
 >title="创建和管理服务"
 >abstract="使用 Adobe Campaign 创建和监测您的服务，如新闻稿，以及检查这些服务的订阅或取消订阅情况。 订阅仅适用于电子邮件和短信投放。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问订阅服务、创建电子邮件或短信服务以及设置确认消息，以便您能够监视新闻通讯和警报的订阅和退订。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign Web管理和创建您的服务（如新闻稿），并检查这些服务的订阅或退订。
 
@@ -66,11 +72,11 @@ ht-degree: 28%
 
 要创建订阅服务，请执行以下步骤。
 
-1. 选择&#x200B;**[!UICONTROL 创建订阅服务]**&#x200B;按钮。
+1. Select **[!UICONTROL 创建订阅服务]**&#x200B;按钮。
 
    ![显示“创建订阅服务”按钮的屏幕截图](assets/service-create-button.png){zoomable="yes"}
 
-1. 选择一个渠道：**[!UICONTROL 电子邮件]**&#x200B;或&#x200B;**[!UICONTROL 短信]**。
+1. Select a渠道：**[!UICONTROL 电子邮件]**&#x200B;或&#x200B;**[!UICONTROL 短信]**。
 
 1. 在服务属性中，输入标签，并根据需要定义&#x200B;**[!UICONTROL 其他选项]**。
 
@@ -86,13 +92,13 @@ ht-degree: 28%
 
    ![显示订阅服务有效期设置的屏幕截图](assets/service-create-validity-period.png){zoomable="yes"}
 
-1. 当用户订阅服务或从服务取消订阅时，您可发送确认消息。 根据您的用例选择用于该消息的模板。 这些模板必须使用&#x200B;**[!UICONTROL 订阅]**&#x200B;目标映射进行配置。 [了解详情](#create-confirmation-message)
+1. 当用户订阅服务或从服务取消订阅时，您可发送确认消息。 根据您的用例，Select用于该消息的模板。 这些模板必须使用&#x200B;**[!UICONTROL 订阅]**&#x200B;目标映射进行配置。 [了解详情](#create-confirmation-message)
 
    ![显示确认消息模板选择的屏幕截图](assets/service-create-confirmation-msg.png){zoomable="yes"}
 
 1. 单击&#x200B;**[!UICONTROL 保存并审阅]**。 新服务已添加到&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表。
 
-1. 选择与此服务关联的默认订阅和退订登陆页面。
+1. Select与此服务关联的默认订阅和退订登陆页面。
 
    ![显示订阅服务默认登陆页面设置的屏幕截图](assets/service-create-default-lp.png){zoomable="yes"}
 
@@ -170,7 +176,7 @@ ht-degree: 28%
 
 要衡量短信和电子邮件渠道订阅服务的有效性，请访问给定服务的日志和报告。
 
-1. 从&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表中选择现有服务。 单击&#x200B;**[!UICONTROL 计算]**&#x200B;以获取订阅者总数。
+1. 从&#x200B;**[!UICONTROL 订阅服务]**&#x200B;列表中Select现有服务。 单击&#x200B;**[!UICONTROL 计算]**&#x200B;以获取订阅者总数。
 
    ![显示订阅者计算总数的屏幕截图](assets/service-logs-subscribers-count.png){zoomable="yes"}
 

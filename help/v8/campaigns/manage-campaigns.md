@@ -14,9 +14,9 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1002'
+source-wordcount: '1039'
 ht-degree: 21%
 ---
 # 访问和管理营销活动 {#manage-campaigns}
@@ -25,6 +25,12 @@ ht-degree: 21%
 >id="acw_campaign_schedule"
 >title="营销活动计划"
 >abstract="设置或修改营销活动计划。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何浏览和过滤营销活动库存，使用营销活动仪表板，以及通过模板删除、复制或重用营销活动，以使营销活动保持井然有序，更快地设置新营销活动。
+
+>[!ENDSHADEBOX]
 
 要访问和管理营销活动，请单击左侧导航栏中的&#x200B;**[!UICONTROL 营销活动]**&#x200B;菜单。 有两个选项卡可用：
 
@@ -126,7 +132,7 @@ ht-degree: 21%
 要创建营销活动模板，请执行以下步骤：
 
 1. 单击&#x200B;**[!UICONTROL 营销活动]**&#x200B;菜单，浏览到&#x200B;**模板**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL 创建模板]**&#x200B;按钮。
-1. 选择要使用的&#x200B;**模板**。 这样，您就可以基于之前创建的模板创建新模板。
+1. Select要使用的&#x200B;**模板**。 这样，您就可以基于之前创建的模板创建新模板。
 1. 为模板提供标签。
 1. 如果需要，请更改以下&#x200B;**其他选项**：内部名称、文件夹、代理人、说明和性质。
 1. 定义营销活动的&#x200B;**计划**。 在[本节](create-campaigns.md#campaign-schedule)中了解如何设置营销活动计划。

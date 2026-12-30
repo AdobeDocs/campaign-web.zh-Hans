@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '800'
-ht-degree: 21%
+source-wordcount: '839'
+ht-degree: 20%
 ---
 # 设置对照组 {#control-group}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何启用控制组、从主目标提取用户档案或添加额外人群，以及比较结果，以便衡量营销活动对收到邮件的收件人的影响。
+
+>[!ENDSHADEBOX]
 
 控制组是从投放中排除的子群体。 您可以定义控制组以避免向部分受众发送消息，并将投放后的行为与主目标进行比较。 此选项有助于衡量活动的影响。
 
@@ -65,7 +71,7 @@ ht-degree: 21%
 
 例如，要创建具有100个最新用户档案的控制组，请执行以下步骤：
 
-1. 选择&#x200B;**年龄**&#x200B;字段作为排序条件。 保留&#x200B;**升序**&#x200B;排序选项。
+1. 将&#x200B;**Age**&#x200B;字段作为排序条件Select。 保留&#x200B;**升序**&#x200B;排序选项。
 1. 添加&#x200B;**创建日期**&#x200B;字段。 更改为&#x200B;**降序**&#x200B;排序选项。
 1. 在&#x200B;**大小限制**&#x200B;部分中将100定义为阈值。
 

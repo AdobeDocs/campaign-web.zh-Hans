@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '593'
+source-wordcount: '629'
 ht-degree: 12%
 ---
 # 自动投放 {#automated-delivery}
@@ -21,6 +21,12 @@ ht-degree: 12%
 >id="acw_orchestration_automated-delivery"
 >title="自动投放活动"
 >abstract="**自动投放**&#x200B;活动用于自动化：在工作流中创建或重复使用投放，然后选择要执行的操作（准备、准备和启动、发送验证等）。 您可以选择在工作流之外创建的现有显式投放，或在每次活动运行时从模板创建新投放。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为自动投放活动选择投放源、选择要执行的操作以及配置出站过渡，并使用可选脚本根据您自己的逻辑调整活动。
+
+>[!ENDSHADEBOX]
 
 **自动交付**&#x200B;活动允许您直接在工作流中创建、配置和执行交付操作。 当您要按计划运行预定义交货，或作为自动流的一部分运行，或者当您要在每次活动运行时从模板生成新交货时，使用此模板。
 

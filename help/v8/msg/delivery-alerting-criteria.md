@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '718'
-ht-degree: 24%
+source-wordcount: '752'
+ht-degree: 23%
 ---
 # 投放警报条件 {#delivery-alerting-criteria}
 
@@ -25,6 +25,12 @@ ht-degree: 24%
 >id="acw_delivery_alerting_criteria"
 >title="投放提醒标准仪表板"
 >abstract="Campaign Web 用户界面提供了预定义的提醒条件（吞吐量低的投放、准备失败的投放......），你可以将其添加到你的仪表板。 您还可以创建自己的条件来满足您的需要。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用预定义的警报标准并创建您自己的标准，以便您的投放警报仪表板可以标记问题，例如吞吐量低或准备失败的投放。
+
+>[!ENDSHADEBOX]
 
 Campaign Web用户界面提供了预定义的警报标准，例如可添加到功能板的低吞吐量投放或准备失败的投放。 您还可以创建自己的条件来满足您的需要。
 

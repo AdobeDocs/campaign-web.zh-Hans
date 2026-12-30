@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 26%
+source-wordcount: '453'
+ht-degree: 24%
 ---
 # 开始使用受众 {#monitor-manage}
 
@@ -37,6 +37,12 @@ ht-degree: 26%
 >id="acw_audiences_workflow_error_data_execution"
 >title="受众出错"
 >abstract="无受众数据可用。 请等待工作流执行结束。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Campaign Web中浏览可用的受众及其来源、检查受众属性和配置文件计数，以及自定义数据视图，以便您可以检查谁属于每个受众。
+
+>[!ENDSHADEBOX]
 
 受众是投放的主要目标：接收消息的用户档案。 可从&#x200B;**[!UICONTROL 受众]**&#x200B;菜单访问Campaign Web中可用的受众列表。
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 1%
+source-wordcount: '401'
+ht-degree: 0%
 ---
 # 预览消息内容 {#preview-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在[!UICONTROL 模拟内容]中选择用户档案、测试用户档案或推送订阅者、查看个性化投放预览，以及调整电子邮件的桌面或移动设备显示，以便在发送内容之前检查您的内容。
+
+>[!ENDSHADEBOX]
 
 使用[!DNL Campaign]内容模拟功能在发送邮件之前预览邮件内容。 此功能允许您控制个性化并检查消息向收件人显示的方式。
 
@@ -31,7 +37,7 @@ ht-degree: 1%
 
    ![显示模拟内容按钮的图像](assets/simulate-button.png){zoomable="yes"}
 
-1. 选择用于预览内容的配置文件。 要执行此操作，请单击&#x200B;**[!UICONTROL 添加测试配置文件]**&#x200B;按钮（适用于电子邮件和短信）或&#x200B;**[!UICONTROL 添加订阅者]**&#x200B;按钮（适用于推送通知）。
+1. Select用于预览内容的配置文件。 要执行此操作，请单击&#x200B;**[!UICONTROL 添加测试配置文件]**&#x200B;按钮（适用于电子邮件和短信）或&#x200B;**[!UICONTROL 添加订阅者]**&#x200B;按钮（适用于推送通知）。
 
 1. 组合用户档案和测试用户档案以预览电子邮件或短信消息。
 
@@ -45,7 +51,7 @@ ht-degree: 1%
 
    ![显示应用于测试用户档案的过滤器的图像](assets/simulate-test-profile-filter.png){zoomable="yes"}
 
-1. 单击&#x200B;**[!UICONTROL 选择]**&#x200B;以确认您的选择。
+1. 单击&#x200B;**[!UICONTROL Select]**&#x200B;确认您的选择。
 
    投放内容的预览显示在&#x200B;**[!UICONTROL 模拟]**&#x200B;屏幕的右窗格中。 个性化元素被替换为在左窗格中选择的配置文件中的数据。
 

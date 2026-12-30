@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 13%
+source-wordcount: '431'
+ht-degree: 12%
 ---
 # 更改数据源 {#change-data-source}
 
@@ -22,6 +22,12 @@ ht-degree: 13%
 >id="acw_orchestration_change_data_source"
 >title="更改数据源"
 >abstract="使用&#x200B;**更改数据源**&#x200B;活动，可为工作流的工作表选择不同的数据源。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“更改”数据源处理其他数据库中的工作流工作表、配置活动以及遵循一个以VIP客户为目标的示例来管理您数据库中的数据。
+
+>[!ENDSHADEBOX]
 
 **更改数据源**&#x200B;活动是&#x200B;**定位**&#x200B;活动。 此活动允许您更改工作流工作表使用的数据源。 通过允许您跨不同数据库管理数据并提高性能，这提供了更大的灵活性。
 

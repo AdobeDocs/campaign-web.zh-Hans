@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1281'
-ht-degree: 36%
+source-wordcount: '1319'
+ht-degree: 35%
 ---
 # 加载文件 {#load-file}
 
@@ -37,6 +37,12 @@ ht-degree: 36%
 >id="acw_orchestration_loadfile_outboundtransition_reject"
 >title="针对拒绝的拒绝管理出站过渡"
 >abstract="针对拒绝的拒绝管理出站过渡"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过上载示例以定义外部文件导入的结构、选择目标文件源以及指定如何处理加载错误以将外部数据导入工作流，来配置外部文件导入。
+
+>[!ENDSHADEBOX]
 
 **加载文件**&#x200B;活动是一项&#x200B;**数据管理**&#x200B;活动。 使用此活动可使用存储在外部文件中的用户档案和数据。 用户档案和数据未添加到数据库，但输入文件中的所有字段均可用于[个性化](../../personalization/gs-personalization.md)，或者更新用户档案或任何其他表。
 
@@ -72,7 +78,7 @@ ht-degree: 36%
 
 1. 将&#x200B;**加载文件**&#x200B;活动添加到您的工作流中。
 
-1. 选择用于定义预期文件结构的样例文件。 为此，请单击&#x200B;**[!UICONTROL 示例文件]**&#x200B;部分中的&#x200B;**选择文件**&#x200B;按钮，然后选择要使用的本地文件。
+1. Select用于定义预期文件结构的样例文件。 为此，请单击&#x200B;**[!UICONTROL 示例文件]**&#x200B;部分中的&#x200B;**Select文件**&#x200B;按钮，然后选择要使用的本地文件。
 
    >[!NOTE]
    >
@@ -132,7 +138,7 @@ ht-degree: 36%
 
 1. 在&#x200B;**[!UICONTROL 目标文件]**&#x200B;部分中，指定检索要在服务器上上载的文件时要执行的操作。
 
-   * **[!UICONTROL 从本地计算机上传文件]**：选择要从计算机上传的文件。
+   * **[!UICONTROL 从本地计算机上传文件]**：Select要从您的计算机上传的文件。
 
    * **[!UICONTROL 在过渡中指定]**：上传在集客过渡中指定的文件，该文件即将从以前的活动（如&#x200B;**[!UICONTROL 传输文件]**）上传。
 

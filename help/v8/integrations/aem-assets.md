@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: d5ef99fa-df0c-4153-bf94-105ad0724167
     internal-label: Integrations
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '490'
+source-wordcount: '518'
 ht-degree: 3%
 ---
 # 使用[!DNL Adobe Experience Manager Assets as a Cloud Service]管理资源{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用[!DNL Adobe Experience Manager Assets as a Cloud Service]集中资源管理、将文件上传到文件夹以及将选定的资源插入电子邮件内容，以便简化您的创意工作流程。
+
+>[!ENDSHADEBOX]
 
 ## [!DNL Adobe Experience Manager Assets as a Cloud Service] 入门 {#get-started-assets-essentials}
 
@@ -49,7 +55,7 @@ ht-degree: 3%
 
 1. 从&#x200B;**[!UICONTROL 上载文件]**&#x200B;菜单中，单击&#x200B;**[!UICONTROL 浏览]**，然后选择是&#x200B;**[!UICONTROL 浏览文件]**&#x200B;还是&#x200B;**[!UICONTROL 浏览文件夹]**。
 
-1. 选择要上传的文件。 完成后，单击&#x200B;**[!UICONTROL 上传]**。
+1. Select要上传的文件。 完成后，单击&#x200B;**[!UICONTROL 上传]**。
 
    ![显示Adobe Experience Manager Assets中文件上传过程的屏幕截图](assets/assets_3.png){zoomable="yes"}
 
@@ -65,7 +71,7 @@ ht-degree: 3%
 
    ![显示Adobe Campaign中的“资产选取器”菜单的屏幕截图](assets/assets_6.png){zoomable="yes"}
 
-1. 选择您之前创建的&#x200B;**[!UICONTROL Assets]**&#x200B;文件夹。 您还可以在搜索栏中搜索资源或文件夹。
+1. Select您之前创建的&#x200B;**[!UICONTROL Assets]**&#x200B;文件夹。 您还可以在搜索栏中搜索资源或文件夹。
 
    如果需要，请单击&#x200B;**[!UICONTROL 管理资源]**&#x200B;以直接访问您的[!DNL Adobe Experience Manager Assets]工作区。
 

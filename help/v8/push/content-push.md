@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
-ht-degree: 37%
+source-wordcount: '1688'
+ht-degree: 36%
 ---
 # 设计推送投放 {#content-push}
 
@@ -27,6 +27,12 @@ ht-degree: 37%
 >id="acw_deliveries_push_ios_content"
 >title="推送 iOS 内容"
 >abstract="定义您用于 iOS 设备的推送通知的内容。 要开始编写消息，请单击&#x200B;**编辑内容**&#x200B;按钮。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为Android或iOS定义推送通知的内容并为每个平台配置高级设置，以便根据收件人的设备定制消息。
+
+>[!ENDSHADEBOX]
 
 ## 定义通知的内容 {#push-message}
 

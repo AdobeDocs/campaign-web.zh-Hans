@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 10%
+source-wordcount: '846'
+ht-degree: 9%
 ---
 # 配置品牌 {#branding-configure}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Web UI中创建或编辑品牌、定义身份和电子邮件跟踪属性以及配置事务性消息和实时实例的品牌，以便集中管理品牌设置。
+
+>[!ENDSHADEBOX]
 
 技术管理员可以直接从Web UI创建和管理多个品牌。 这允许您定义构成品牌标识的所有元素，包括徽标甚至电子邮件跟踪设置。
 

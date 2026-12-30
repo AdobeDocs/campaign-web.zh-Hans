@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '573'
+source-wordcount: '606'
 ht-degree: 1%
 ---
 # 预览和发送直邮投放 {#send-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用测试用户档案预览提取文件、发送校样和发送直邮投放，以便在为提供商生成文件之前验证个性化。
+
+>[!ENDSHADEBOX]
 
 为直邮投放配置提取文件后，请使用测试用户档案进行预览。 如果包含个性化内容，请使用测试配置文件数据检查此内容在列中的显示方式。 这可以确保正确呈现文件内容并适当合并个性化元素。
 

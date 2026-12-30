@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1012'
-ht-degree: 18%
+source-wordcount: '1051'
+ht-degree: 17%
 ---
 # 从文件加载电子邮件受众 {#audience-from-file}
 
@@ -41,6 +41,12 @@ ht-degree: 18%
 >title="预览文件"
 >abstract="检查对外部文件的列的预览。 此屏幕最多只能显示 30 条记录。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何满足从文件加载用户档案的要求，选择并配置TXT或CSV输入文件，以及预览和测试电子邮件，以便能够放心地发送到外部用户档案。
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign Web用户界面允许您定位存储在外部文件中的用户档案。 加载用户档案后，输入文件中的所有字段都可用于个性化投放[了解如何个性化内容](../personalization/personalize.md)。
 
 您可以选择仅为此特定的独立电子邮件投放加载用户档案，而不将它们添加到数据库中，也可以将这些用户档案导入并协调到数据库中。 [了解详情](#upload)。
@@ -55,22 +61,22 @@ Adobe Campaign Web用户界面允许您定位存储在外部文件中的用户�
 * 支持的文件格式有：文本 (TXT) 和逗号分隔值 (CSV)。
 * 从外部文件加载目标人群时无法使用[对照组](control-group.md)。
 
-## 选择并配置输入文件 {#upload}
+## Select并配置输入文件 {#upload}
 
 要在电子邮件中定位来自文件的用户档案，请执行以下步骤：
 
 1. 打开现有的电子邮件投放，或[创建新的电子邮件投放](../email/create-email.md)。
-1. 在&#x200B;**受众**&#x200B;部分中，单击&#x200B;**选择受众**&#x200B;按钮，然后选择&#x200B;**从文件选择**。
+1. 在&#x200B;**受众**&#x200B;部分中，单击&#x200B;**Select受众**&#x200B;按钮，然后从文件&#x200B;**中选择** Select。
 
-   ![屏幕截图显示“受众”部分中的“从文件选择”选项](assets/select-from-file.png){zoomable="yes"}
+   ![显示“受众”部分中“从文件创建Select”选项的屏幕截图](assets/select-from-file.png){zoomable="yes"}
 
-1. 选择要加载的本地文件。 文件格式必须与[示例文件](#sample-file)一致。
+1. Select要加载的本地文件。 文件格式必须与[示例文件](#sample-file)一致。
 1. 在屏幕的中央部分预览和检查如何映射数据。
 
    ![在中心部分显示数据映射预览的屏幕截图](assets/select-from-file-map.png)
 
 1. 从&#x200B;**地址字段**&#x200B;下拉列表中指定包含电子邮件地址的列。 如果输入文件中包含此类信息，也可以选择“阻止列表”列。
-1. 在&#x200B;**[!UICONTROL 列]**&#x200B;部分中，展开一列以调整其设置并使用可用选项定义数据格式化的方式。 对于要用于协调的每个列，请使用&#x200B;**[!UICONTROL 选择目标字段]**&#x200B;将其映射到收件人架构属性。
+1. 在&#x200B;**[!UICONTROL 列]**&#x200B;部分中，展开一列以调整其设置并使用可用选项定义数据格式化的方式。 对于要用于协调的每个列，请使用&#x200B;**[!UICONTROL Select目标字段]**&#x200B;将其映射到收件人架构属性。
 
 1. 使用&#x200B;**[!UICONTROL 不将收件人导入数据库]**&#x200B;开关来控制是否将文件的配置文件导入并协调到数据库中。 如果选择导入它们，则显示&#x200B;**[!UICONTROL 字段映射和协调]**&#x200B;部分。 配置以下参数：
 
@@ -158,7 +164,7 @@ Adobe Campaign Web用户界面允许您定位存储在外部文件中的用户�
 
 1. 单击投放内容编辑屏幕中的&#x200B;**[!UICONTROL 模拟内容按钮]**，然后单击&#x200B;**[!UICONTROL 添加测试配置文件]**&#x200B;按钮。
 
-1. 将显示上传的文件中包含的用户档案。 选择要用于预览内容的配置文件，然后单击&#x200B;**[!UICONTROL 选择]**。
+1. 将显示上传的文件中包含的用户档案。 Select要用于预览内容的配置文件，然后单击&#x200B;**[!UICONTROL Select]**。
 
 1. 投放内容的预览显示在屏幕的右侧窗格中。 个性化元素被替换为在左窗格中选择的配置文件中的数据。 [了解有关投放内容预览的更多信息](../preview-test/preview-content.md)
 

@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '485'
+ht-degree: 4%
 ---
 # 将可编辑列表添加到产品建议架构 {#offer-editable-list}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何向[!DNL nms:offer]架构添加收藏集链接字段、配置其可编辑列表并在选件中使用它，以便直接从选件详细信息屏幕管理相关记录。
+
+>[!ENDSHADEBOX]
 
 当您使用自定义收藏集链接（例如链接到选件的一组区段）扩展 [!DNL nms:offer] 架构[&#128279;](../administration/schemas.md)时，可以直接在选件的&#x200B;**[!UICONTROL 自定义选项]**&#x200B;部分中将其显示为可编辑列表。 收藏集不是通过单独的屏幕管理相关记录，而是呈现为选件详细信息中的列表，您可以通过专用对话框内联创建新的相关记录。
 
@@ -35,7 +41,7 @@ ht-degree: 5%
 
    ![显示屏幕定义按钮的屏幕截图。](assets/offers-editable-list.png){zoomable="yes"}
 
-1. 在&#x200B;**[!UICONTROL 详细信息屏幕配置]**&#x200B;部分中，单击&#x200B;**[!UICONTROL 自定义字段列表]**&#x200B;表上方的省略号图标，然后选择&#x200B;**[!UICONTROL 选择属性]**。 [了解详情](../administration/schemas-custom-fields.md)。
+1. 在&#x200B;**[!UICONTROL 详细信息屏幕配置]**&#x200B;部分中，单击&#x200B;**[!UICONTROL 自定义字段列表]**&#x200B;表上方的省略号图标，然后选择&#x200B;**[!UICONTROL Select属性]**。 [了解详情](../administration/schemas-custom-fields.md)。
 
    ![显示屏幕定义按钮的屏幕截图。](assets/offers-editable-list-0.png){zoomable="yes"}
 
@@ -61,7 +67,7 @@ ht-degree: 5%
 
    ![显示版本屏幕的屏幕截图。](assets/offers-editable-list-4.png){zoomable="yes"}
 
-1. 在&#x200B;**[!UICONTROL 屏幕配置]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL 选择属性]**&#x200B;并选择将新元素添加到列表时要使用的属性，例如区段名称和自定义字段。
+1. 在&#x200B;**[!UICONTROL 屏幕配置]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL Select属性]**，然后选择将新元素添加到列表时要使用的属性，例如区段名称和自定义字段。
 
    ![显示集合链接设置对话框的屏幕配置选项卡的屏幕截图。](assets/offers-editable-list-5.png){zoomable="yes"}
 
@@ -71,7 +77,7 @@ ht-degree: 5%
 
 ## 在选件中使用可编辑列表 {#use-list}
 
-1. 从左侧菜单中，单击&#x200B;**选件**&#x200B;并打开一个选件。 [了解更多](create-offer.md#create)
+1. 从左侧菜单中，单击&#x200B;**选件**&#x200B;并打开一个选件。 [了解更多信息](create-offer.md#create)
 
    ![显示选件屏幕的屏幕截图。](assets/offers-editable-list-7.png){zoomable="yes"}
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # 隔离管理 {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用隔离（该功能将无效地址从投放目标中排除），了解将地址添加到隔离的原因，并找到隔离的电子邮件地址、电话号码和设备令牌，以保护您的发件人信誉。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign管理电子邮件、推送和短信渠道的隔离地址。
 

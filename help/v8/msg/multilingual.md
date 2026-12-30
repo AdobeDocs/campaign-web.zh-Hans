@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 001cd7b1e4d95122acbec01234630963ce58bfeb
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
+source-wordcount: '1551'
 ht-degree: 6%
 ---
 # 配置多语言投放 {#multilingual-delivery}
@@ -26,6 +26,12 @@ ht-degree: 6%
 >id="acw_multilingual_file_upload"
 >title="导入语言变体"
 >abstract="使用此对话框通过导入 CSV 文件来添加语言变体。 该文件会为所选语言自动填充所有可用字段。 确认前，您可以拖放文件，或从计算机中选择文件。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何添加语言变体、定义每个变体的内容、管理变体以及从CSV导入它们以进行推送通知，以便您能够以每个用户档案的首选语言发送消息。
+
+>[!ENDSHADEBOX]
 
 在Campaign Web UI中，您可以将投放设置为多语言，这允许您根据用户档案的首选语言发送消息。 如果未定义首选项，或者没有变体与用户档案的语言匹配，则以默认语言发送消息。
 
@@ -167,7 +173,7 @@ ht-degree: 6%
 
    ![在推送通知内容编辑器中显示“添加语言”按钮的屏幕截图](assets/multilingual-csv.png){zoomable="yes"}
 
-1. 通过将CSV文件拖放到上传区域来选择该文件，或单击以浏览计算机。
+1. 将CSV文件拖放到上传区域，或单击以浏览计算机，从而Select该文件。
 
    系统会验证您的文件格式和内容。 如果验证失败，错误消息将指示哪些列或数据不正确。 修复了CSV文件中的问题并再次上传。 请参阅此[部分](#csv-troubleshooting)。
 

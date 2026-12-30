@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 5%
+source-wordcount: '355'
+ht-degree: 4%
 ---
 # 检查产品建议环境设置 {#offer-environment}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问选件环境、创建新选件环境以及配置其属性、资格、选件权重和安全设置，以便您可以组织选件目录并控制选件的部署方式。
+
+>[!ENDSHADEBOX]
 
 **优惠环境**&#x200B;是用来组织优惠目录和相关优惠空间的容器。 有两种类型的环境：
 

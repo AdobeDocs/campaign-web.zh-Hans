@@ -26,12 +26,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 4%
+source-wordcount: '564'
+ht-degree: 3%
 ---
 # 使用 Adobe Experience Manager 创建多语言电子邮件 {#aem-multilingual}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何满足Adobe Experience Manager语言副本的先决条件、启用多语言交付、在Campaign Web中创建内容变体以及管理默认语言，以便您可以发送包含其他语言内容的电子邮件。
+
+>[!ENDSHADEBOX]
 
 通过Adobe Experience Manager集成，您可以使用Adobe Experience Manager语言副本创建多语言电子邮件投放。 这允许您管理不同语言的内容变体，并根据收件人语言偏好提供个性化电子邮件。
 
@@ -55,7 +61,7 @@ ht-degree: 4%
 
    ![](assets/lg-copy-1.png)
 
-1. 选择包含AEM内容的&#x200B;**[!UICONTROL 电子邮件投放]**&#x200B;模板，然后单击&#x200B;**[!UICONTROL 创建投放]**。
+1. Select包含AEM内容的&#x200B;**[!UICONTROL 电子邮件投放]**&#x200B;模板，然后单击&#x200B;**[!UICONTROL 创建投放]**。
 
    ![](assets/lg-copy-2.png)
 
@@ -76,21 +82,21 @@ ht-degree: 4%
 
 ### 创建内容变体 {#create-variants}
 
-选择您的Adobe Experience Manager内容，然后选择要包含在投放中的语言变体。
+Select您的Adobe Experience Manager内容，并选择要包含在投放中的语言变体。
 
 1. 单击&#x200B;**[!UICONTROL 编辑内容]**。
 
-1. 选择&#x200B;**[!UICONTROL 创建内容变体]**。
+1. Select **[!UICONTROL 创建内容变体]**。
 
    ![](assets/lg-copy-4.png)
 
-1. 从列表中选择您的Adobe Experience Manager内容。
+1. 从列表中Select您的Adobe Experience Manager内容。
 
    ![](assets/lg-copy-5.png)
 
 1. 系统检测与选定内容（父子关系）关联的所有语言副本，例如，如果您的Adobe Experience Manager内容具有法语、德语和意大利语的变体，则所有变体都可供选择。
 
-   选择要包含在投放中的语言变体。
+   Select要包含在投放中的语言变体。
 
    ![](assets/lg-copy-6.png)
 
@@ -114,7 +120,7 @@ ht-degree: 4%
 
    ![](assets/lg-copy-9.png)
 
-1. 选择其他语言副本以包含更多变体，然后单击&#x200B;**[!UICONTROL 保存]**。
+1. Select要包含更多变体的其他语言副本，请单击&#x200B;**[!UICONTROL 保存]**。
 
    ![](assets/lg-copy-11.png)
 

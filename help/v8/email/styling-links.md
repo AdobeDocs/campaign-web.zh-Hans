@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 43%
+source-wordcount: '209'
+ht-degree: 35%
 ---
 # 定义链接的样式 {#styling-links}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer文本组件中选择链接、配置其下划线和目标行为，以及在[!UICONTROL 样式]选项卡中更改其颜色，以使链接的外观和打开方式符合您的预期。
+
+>[!ENDSHADEBOX]
 
 可以在电子邮件设计器中为链接添加下划线并选择其颜色和目标。
 

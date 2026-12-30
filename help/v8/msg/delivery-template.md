@@ -36,10 +36,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 19%
+source-wordcount: '1144'
+ht-degree: 18%
 ---
 # 使用投放模板 {#work-with-delivery-templates}
 
@@ -47,6 +47,12 @@ ht-degree: 19%
 >id="acw_delivery_template_for_campaign"
 >title="投放模板"
 >abstract="为了加快和改进设计流程，可创建投放模板以在营销活动中重用自定义内容和设置。 这一功能使创意的外观标准化，从而能够更快地执行和启动营销活动。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问和管理投放模板，通过复制模板、转换投放或从头开始创建模板并进行测试，以便您可以跨营销活动重复使用内容和设置。
+
+>[!ENDSHADEBOX]
 
 为了加快和改进设计流程，可创建投放模板以在营销活动中重用自定义内容和设置。 这一功能使创意的外观标准化，从而能够更快地执行和启动营销活动。
 
@@ -172,7 +178,7 @@ Campaign包括每个渠道的内置模板：电子邮件、推送和短信。 �
 
    ![创建模板按钮](assets/templates-create-button.png){zoomable="yes"}
 
-1. 选择要用于模板的渠道。
+1. Select要用于模板的渠道。
 1. 默认情况下，会使用该渠道的内置投放模板来帮助您构建自己的模板。 如果需要，请使用所选渠道右侧的专用按钮选择其他模板。
 
    新模板的![渠道选择](assets/templates-channel-browse.png){zoomable="yes"}
@@ -208,7 +214,7 @@ Campaign包括每个渠道的内置模板：电子邮件、推送和短信。 �
 
    ![模拟内容按钮](assets/templates-simulate-button.png){zoomable="yes"}
 
-1. 选择一个或多个测试用户档案以检查您的电子邮件渲染。 您还可以从数据库中选择真实的用户档案。 [了解有关测试用户档案的详细信息](../audience/test-profiles.md)
+1. Select一个或多个测试用户档案以检查您的电子邮件渲染。 您还可以从数据库中选择真实的用户档案。 [了解有关测试用户档案的详细信息](../audience/test-profiles.md)
 
 1. 在不同用户档案之间切换，以根据选定的用户档案获得消息的个性化呈现。 您还可以调整缩放级别，并选择桌面视图或移动设备视图。
 

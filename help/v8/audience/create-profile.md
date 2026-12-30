@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 45%
+source-wordcount: '639'
+ht-degree: 43%
 ---
 # 创建轮廓 {#profiles}
 
@@ -51,6 +51,12 @@ ht-degree: 45%
 >id="acw_recipients_creation_othersfields"
 >title="其他"
 >abstract="本节提供额外的内置属性。 要修改任何信息，请直接在相应字段中进行更改，然后单击屏幕右上角的&#x200B;**保存**&#x200B;按钮。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Campaign Web中添加用户档案，方法是输入基本详细信息、联系信息和邮政地址，然后保存记录，以便该用户档案存储在数据库中并可供以后编辑。
+
+>[!ENDSHADEBOX]
 
 要创建配置文件，请执行以下步骤：
 

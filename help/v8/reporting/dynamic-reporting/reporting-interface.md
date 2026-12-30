@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '460'
 ht-degree: 4%
 ---
 # 报告界面{#reporting-interface}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用面板、可视化图表和组件的选项卡，然后应用工具栏控件来管理报告、撤消编辑以及插入表或图形，以便您能够放心地导航工作区。
+
+>[!ENDSHADEBOX]
 
 例如，顶部工具栏允许您修改、保存或打印报告。
 

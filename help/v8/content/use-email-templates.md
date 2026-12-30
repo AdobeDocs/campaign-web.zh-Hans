@@ -25,14 +25,20 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 6%
+source-wordcount: '313'
+ht-degree: 5%
 ---
 # 使用电子邮件内容模板 {#use-email-templates}
 
-在[创建电子邮件](../email/create-email.md)时，请使用&#x200B;**[!UICONTROL 创建电子邮件]**&#x200B;界面的&#x200B;**[!UICONTROL 选择设计模板]**&#x200B;部分，以开始从模板构建内容。
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中的[!UICONTROL 示例模板]和[!UICONTROL 保存的模板]之间进行选择、预览可用设计并应用一个设计，以便您可以从模板开始构建电子邮件内容。
+
+>[!ENDSHADEBOX]
+
+在[创建电子邮件](../email/create-email.md)时，请使用&#x200B;**[!UICONTROL 创建您的电子邮件]**&#x200B;界面的&#x200B;**[!UICONTROL Select设计模板]**&#x200B;部分来开始从模板构建内容。
 
 ![电子邮件Designer界面显示可用模板](assets/email_designer-templates.png){zoomable="yes"}
 
@@ -62,7 +68,7 @@ ht-degree: 6%
 
    电子邮件Designer中的![已保存模板列表](assets/email_designer-saved-templates.png){zoomable="yes"}
 
-1. 从列表中选择模板以显示其内容。
+1. 从列表中Select用于显示其内容的模板。
 
 1. 使用向右和向左箭头在模板之间导航（根据您的选择选择是示例还是已保存）。
 

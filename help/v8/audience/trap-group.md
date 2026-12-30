@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '469'
 ht-degree: 4%
 ---
 # 使用陷印组 {#trap-group}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用陷阱组，这些陷阱组在定位条件之外添加收件人，解释其报告行为，并按选择或条件在投放中包含测试用户档案，以验证分发并保护邮件列表。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 陷阱组]**（也称为&#x200B;**[!UICONTROL 种子列表]**）用于在投放中包含特定地址，以通过定向不符合定义的目标条件的用户档案来监视和验证分发过程。 这样，投放范围外的收件人可以像任何其他目标收件人一样接收投放。
 
@@ -54,15 +60,15 @@ ht-degree: 4%
 
 ### 选择测试轮廓 {#select-test-profiles}
 
-选择&#x200B;**选择测试配置文件**&#x200B;时，请使用&#x200B;**添加测试配置文件**&#x200B;按钮，如下所示：
+选择&#x200B;**Select测试配置文件**&#x200B;时，请使用&#x200B;**添加测试配置文件**&#x200B;按钮，如下所示：
 
 [添加测试配置文件按钮屏幕截图](assets/trap-no-test-profile.png){zoomable="yes"}
 
-单击该按钮后，您可以访问要添加到&#x200B;**[!UICONTROL 陷阱组]**&#x200B;的测试配置文件。 选择您要使用的库。
+单击该按钮后，您可以访问要添加到&#x200B;**[!UICONTROL 陷阱组]**&#x200B;的测试配置文件。 Select ，即您想要使用的插件。
 
 您还可以创建新的测试用户档案。 [了解详情](#create-seed)
 
-[选择测试用户档案界面屏幕截图](assets/trap-select-test-profiles.png){zoomable="yes"}
+[Select测试配置文件界面屏幕截图](assets/trap-select-test-profiles.png){zoomable="yes"}
 
 确认测试配置文件后，检查&#x200B;**[!UICONTROL 陷阱组]**&#x200B;下是否显示正确的编号。
 

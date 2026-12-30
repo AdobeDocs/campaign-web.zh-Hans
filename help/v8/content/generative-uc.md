@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1282'
 ht-degree: 0%
 ---
 # 生成内容功能的用例 {#generative-uc}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“生成内容”从现有促销活动内容生成变体、通过提示优化生成的文本以及创建类似图像，使结果与您的消息、受众以及整体外观和主题保持一致。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -71,7 +77,7 @@ ht-degree: 0%
 
    此外，调整内容的&#x200B;**[!UICONTROL 音调]**&#x200B;和&#x200B;**[!UICONTROL 通信策略]**。
 
-1. 内容准备就绪后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 内容准备就绪后，单击&#x200B;**[!UICONTROL Select]**。
 
 ## 生成类似图像
 
@@ -93,7 +99,7 @@ ht-degree: 0%
 
 1. 选择&#x200B;**[!UICONTROL 生成类似项]**&#x200B;以探索与当前选项非常相似的图像变体，提供具有类似主题的替代设计。
 
-1. 找到相应的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到相应的内容后，请单击&#x200B;**[!UICONTROL Select]**。
 
 ## 上载样式引用
 
@@ -117,9 +123,9 @@ ht-degree: 0%
 
 1. 查看&#x200B;**[!UICONTROL 变体建议]**&#x200B;以找到您喜欢的资源。
 
-1. 选择&#x200B;**[!UICONTROL 预览]**&#x200B;以全屏查看所选变量。
+1. Select **[!UICONTROL 预览]**，全屏查看所选变量。
 
-1. 找到合适的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到合适的内容后，单击&#x200B;**[!UICONTROL Select]**。
 
 ## 跨支持的语言生成内容{#languages}
 
@@ -139,7 +145,7 @@ ht-degree: 0%
 
 1. 以您选择的语言查看&#x200B;**[!UICONTROL 变体建议]**。
 
-1. 找到合适的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到合适的内容后，单击&#x200B;**[!UICONTROL Select]**。
 
 ## 使用参考内容进行生成
 
@@ -163,7 +169,7 @@ ht-degree: 0%
 
 1. 根据需要调整提示，然后单击&#x200B;**[!UICONTROL 生成]**。
 
-1. 查看&#x200B;**[!UICONTROL 变量建议]**&#x200B;并单击要使用的变量上的&#x200B;**[!UICONTROL 选择]**。
+1. 查看&#x200B;**[!UICONTROL 变量建议]**&#x200B;并单击要使用的变量&#x200B;**[!UICONTROL Select]**。
 
 ## 使用生成模型 {#generative-model}
 
@@ -181,7 +187,7 @@ ht-degree: 0%
 
 1. 在营销活动中，单击&#x200B;**[!UICONTROL 编辑内容]**。
 
-1. 选择要修改的资产，并打开&#x200B;**[!UICONTROL 生成内容]**&#x200B;菜单。
+1. Select要修改的资源，并打开&#x200B;**[!UICONTROL 生成内容]**&#x200B;菜单。
 
 1. 在&#x200B;**[!UICONTROL 提示]**&#x200B;字段中指定您的请求，并根据需要调整其余设置。
 
@@ -189,7 +195,7 @@ ht-degree: 0%
 
 1. 根据需要调整提示，然后单击&#x200B;**[!UICONTROL 生成]**。
 
-1. 查看所选语言的&#x200B;**[!UICONTROL 变体建议]**，并在识别出合适的变体后单击&#x200B;**[!UICONTROL 选择]**。
+1. 查看所选语言的&#x200B;**[!UICONTROL 变体建议]**，并在识别出合适的变体后单击&#x200B;**[!UICONTROL Select]**。
 
 ## 使用Gemini作为文本叠加图像的生成模型
 
@@ -199,7 +205,7 @@ ht-degree: 0%
 
 1. 活动就绪后，单击&#x200B;**[!UICONTROL 编辑内容]**。
 
-1. 选择要用作基本图像的资产，然后打开&#x200B;**[!UICONTROL 生成内容]**。
+1. Select要用作基本图像的资源并打开&#x200B;**[!UICONTROL 生成内容]**。
 
 1. 单击&#x200B;**[!UICONTROL 打开设置]**&#x200B;可调整图像生成选项。
 
@@ -217,7 +223,7 @@ ht-degree: 0%
    * **[!UICONTROL 保存到AEM资源]**
    * **[!UICONTROL 删除]**
 
-1. 选择&#x200B;**[!UICONTROL 创建图像叠加]**。 从URL添加叠加、上载文件或使用&#x200B;**[!UICONTROL 通过AI生成文本叠加]**，并在&#x200B;**[!UICONTROL 提示]**&#x200B;中描述该叠加。
+1. Select **[!UICONTROL 创建图像叠加]**。 从URL添加叠加、上载文件或使用&#x200B;**[!UICONTROL 通过AI生成文本叠加]**，并在&#x200B;**[!UICONTROL 提示]**&#x200B;中描述该叠加。
 
 1. 单击&#x200B;**[!UICONTROL 生成]**。
 

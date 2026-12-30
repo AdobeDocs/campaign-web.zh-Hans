@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 58%
+source-wordcount: '417'
+ht-degree: 53%
 ---
 # 开始使用内容片段 {#gs-fragments}
 
@@ -27,6 +27,12 @@ ht-degree: 58%
 >id="acw_personalization_editor_fragments"
 >title="添加表达式片段"
 >abstract="表达式片段是预定义的内容块，其中包含可插入到投放中的特定渲染。 例如，您可以添加徽标、问候邮件或指向邮件的镜像页面的链接。 您还可以创建自己的表达式片段来满足您的需要。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从可视化片段中区分表达式片段，以及如何创建和插入内容片段，以便您可以更新一次可重用块，并让使用该块的所有消息都反映更改。
+
+>[!ENDSHADEBOX]
 
 ## 什么是内容片段？ {#what}
 

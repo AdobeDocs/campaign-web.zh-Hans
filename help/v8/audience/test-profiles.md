@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 15%
+source-wordcount: '682'
+ht-degree: 14%
 ---
 # 创建和管理测试轮廓 {#create-test-profiles}
 
@@ -53,6 +53,12 @@ ht-degree: 15%
 >id="acw_recipients_testprofiles_menu"
 >title="创建测试轮廓"
 >abstract="测试轮廓是额外的收件人，以便您在发送消息之前预览和测试个性化和渲染。 您可以在预览消息内容时选择测试轮廓，并将校样发送到测试轮廓，以控制和验证您的消息内容和设置。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问和管理测试用户档案、创建包含受控联系人信息的用户档案，以及使用它们预览个性化和接收校样，以便在将邮件发送给受众之前对其进行验证。
+
+>[!ENDSHADEBOX]
 
 测试用户档案用于发送校样并验证消息内容和设置。 这些用户档案是额外的收件人，允许您在发送消息之前预览和测试个性化和呈现。 您可以在预览消息内容时选择测试用户档案，并向测试用户档案发送校样，以控制和验证消息内容和设置。
 

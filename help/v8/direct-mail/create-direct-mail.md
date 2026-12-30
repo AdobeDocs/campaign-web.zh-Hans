@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 18%
+source-wordcount: '537'
+ht-degree: 17%
 ---
 # 创建直邮投放 {#create-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过选择模板、输入其属性并选择受众来创建独立的直邮投放，以便您准备好设计提取文件内容。
+
+>[!ENDSHADEBOX]
 
 您可以创建独立的直邮投放，也可以在活动工作流的上下文中创建直邮投放。 以下步骤详细介绍了独立（一次性）直邮投放的过程。 如果您在营销活动工作流的上下文中工作，有关创建步骤的详情，请参阅[此部分](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)。
 

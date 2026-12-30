@@ -12,12 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 14%
+source-wordcount: '661'
+ht-degree: 13%
 ---
 # 将可视片段添加到电子邮件 {#use-visual-fragments}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用Email Designer在电子邮件或模板中插入可重复使用的可视化块，处理只读片段并中断继承，以便您可以在电子邮件需要时独立编辑片段内容。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -40,7 +46,7 @@ ht-degree: 14%
 
 1. 使用[电子邮件Designer](../email/get-started-email-designer.md)打开任何电子邮件或模板内容。
 
-1. 从左边栏中选择&#x200B;**[!UICONTROL 片段]**&#x200B;图标。
+1. 从左边栏中Select **[!UICONTROL 片段]**&#x200B;图标。
 
    ![在电子邮件Designer界面中显示片段图标的屏幕截图](assets/fragments-in-designer.png)
 
@@ -58,7 +64,7 @@ ht-degree: 14%
 
 1. 将列表中的任何可视化片段拖放到要插入它的区域。 与任何其他组件一样，您可以在内容中移动片段。
 
-1. 选择片段以在右侧窗格中显示其选项。
+1. Select片段，以在右侧窗格中显示其选项。
 
    ![在右窗格中显示片段选项的屏幕快照](assets/fragment-right-pane.png)
 
@@ -97,7 +103,7 @@ ht-degree: 14%
 
 要中断继承，请执行以下步骤：
 
-1. 选择可视片段。
+1. Select可视片段。
 
 1. 单击上下文工具栏中的解锁图标。
 

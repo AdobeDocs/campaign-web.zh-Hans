@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5a231f1dc49379d1be5d36e1732660111f851649
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 26%
+source-wordcount: '358'
+ht-degree: 23%
 ---
 # 将元数据添加到您的电子邮件内容 {#email-metadata}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="ac_edition_preheader"
 >title="定义邮件引文"
 >abstract="邮件引文是一段简短的摘要文本，当您从电子邮件客户端查看电子邮件时，将在主题行之后显示这段内容。 在许多情况下，它提供电子邮件的简短摘要，并且一般只有一句话的长度。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在电子邮件Designer正文设置中配置[!UICONTROL 预览标题]、[!UICONTROL 文档标题]和[!UICONTROL 文档语言]，从而提高电子邮件的可读性和可访问性，并指定屏幕阅读器使用的语言。
+
+>[!ENDSHADEBOX]
 
 在设计电子邮件时，为了提高可读性和可访问性，您可以为内容定义其他元属性。 [!DNL Journey Optimizer] [电子邮件Designer](get-started-email-designer.md)允许您指定以下元素：
 

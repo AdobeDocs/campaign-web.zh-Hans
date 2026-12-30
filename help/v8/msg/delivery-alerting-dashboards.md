@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 27%
+source-wordcount: '1164'
+ht-degree: 26%
 ---
 # 投放警报仪表板 {#delivery-alerting-dashboards}
 
@@ -22,6 +22,12 @@ ht-degree: 27%
 >id="acw_delivery_alerting_dashboards"
 >title="投放警报仪表板"
 >abstract="投放警报功能是一个警报管理系统，利用该系统可让用户组自动接收包含其投放执行信息的电子邮件通知。 投放警报仪表板允许您指定谁将接收电子邮件警报，选择和配置用于发送这些警报的警报标准，以及访问所有已发送通知的历史记录。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建投放警报仪表板并管理现有仪表板，以便您可以选择接收电子邮件警报的人员、配置警报条件并访问已发送通知的历史记录。
+
+>[!ENDSHADEBOX]
 
 投放警报仪表板允许您指定谁将接收电子邮件警报，选择和配置用于发送这些警报的警报标准，以及访问所有已发送通知的历史记录。 可从左侧导航窗格的&#x200B;**功能板**&#x200B;选项卡下的&#x200B;**投放警报**&#x200B;菜单访问它们。
 
@@ -57,7 +63,7 @@ ht-degree: 27%
 
 1. 在&#x200B;**标签**&#x200B;字段中命名仪表板。 **内部名称**&#x200B;字段会自动填充且为只读。
 
-1. 在&#x200B;**选择警报组**&#x200B;字段中，指定&#x200B;**操作员组**&#x200B;以接收该仪表板发送的警报。 所选操作员组的所有成员都将收到警报。
+1. 在&#x200B;**Select警报组**&#x200B;字段中，指定&#x200B;**操作员组**&#x200B;以接收该仪表板发送的警报。 所选操作员组的所有成员都将收到警报。
 
    在[Adobe Campaign v8 （控制台）文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/admin/permissions/gs-permissions){target="_blank"}中了解有关权限和操作员组的更多信息
 

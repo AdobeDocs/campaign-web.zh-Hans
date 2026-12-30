@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 38%
+source-wordcount: '373'
+ht-degree: 35%
 ---
 # 发行说明 {#latest-release}
 
@@ -33,6 +33,12 @@ ht-degree: 38%
 >id="acw_homepage_learning_card2"
 >title="发行说明"
 >abstract="Adobe Campaign Web 用户界面版本在持续投放模型上运行，通过该模型可采用更具可扩展性、分阶段的方法部署功能。 因此，Campaign 发行说明每月更新数次，其中包含最新的功能、改进和修复。 我们建议您定期查看这些说明。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用2026年9月的Adobe Campaign Web用户界面版本（包括LINE消息传递支持以及对导航访问、投放批准和SMS定位的改进）从最新更改中获益。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web 用户界面版本在持续投放模型上运行，通过该模型可采用更具可扩展性、分阶段的方法部署功能。 因此，这些发行说明每月更新几次。 请定期检查。
 

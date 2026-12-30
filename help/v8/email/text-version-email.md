@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 43%
+source-wordcount: '235'
+ht-degree: 36%
 ---
 # 创建文本版本的电子邮件 {#text-version-email}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何将[!UICONTROL 纯文本]的Email Designer同步与HTML内容一起使用，然后禁用[!UICONTROL 与HTML同步]以独立编辑文本版本，该文本版本在HTML内容无法显示时使用。
+
+>[!ENDSHADEBOX]
 
 建议创建文本版本的电子邮件正文，以便在无法显示 HTML 内容时使用。
 

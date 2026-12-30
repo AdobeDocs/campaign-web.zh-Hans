@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
+source-wordcount: '1723'
 ht-degree: 25%
 ---
 # 电子邮件渠道的全局报告 {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在渠道级别分析电子邮件投放摘要，审查投放吞吐量，以及按错误类型和域调查无法投放项，以便您可以跨营销活动和投放评估结果。
+
+>[!ENDSHADEBOX]
 
 全局报告在渠道级别为用户提供流量和参与量度的全面概述。
 

@@ -27,9 +27,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1096'
+source-wordcount: '1133'
 ht-degree: 14%
 ---
 # 使用内容模板 {#content-templates}
@@ -38,6 +38,12 @@ ht-degree: 14%
 >id="acw_contenttemplate_menu"
 >title="内容模板"
 >abstract="为了加快并改进设计流程，您可以创建独立的电子邮件模板，从而轻松地在 Adobe Campaign 中重复使用自定义内容。 这些内容模板可以从头开始设计，根据内置或自定义模板设计，从现有内容创建，也可以导入到内容模板编辑器中。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问内容模板、从头开始或从现有电子邮件内容创建模板，以及修改、删除或复制模板，以便营销用户可以在自己的电子邮件中重复使用和修改您的设计。
+
+>[!ENDSHADEBOX]
 
 为了加快并改进设计过程，您可以创建独立的模板以轻松地在[!DNL Adobe Campaign]中重复使用自定义内容。 这些内容模板可以从头开始设计，基于内置或自定义模板，从现有内容创建，或在内容模板编辑器中导入。
 
@@ -109,7 +115,7 @@ ht-degree: 14%
 
 1. 从&#x200B;**[!UICONTROL 内容管理]** > **[!UICONTROL 内容模板]**&#x200B;左边栏浏览到内容模板列表。
 
-1. 选择&#x200B;**[!UICONTROL 创建模板]**。
+1. Select **[!UICONTROL 创建模板]**。
 
    ![在仪表板中创建内容模板按钮](assets/content-template-create.png){zoomable="yes"}
 
@@ -148,7 +154,7 @@ ht-degree: 14%
 
 1. 在电子邮件设计器中，单击屏幕右上角的&#x200B;**[!UICONTROL 更多]**&#x200B;按钮。
 
-1. 从下拉菜单中选择&#x200B;**[!UICONTROL 另存为内容模板]**。
+1. 从下拉菜单中Select **[!UICONTROL 另存为内容模板]**。
 
    ![电子邮件设计器中的“另存为内容模板”选项](assets/email_designer-save-template.png){zoomable="yes"}
 

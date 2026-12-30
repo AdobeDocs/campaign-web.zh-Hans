@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 44%
+source-wordcount: '1735'
+ht-degree: 43%
 ---
 # 创建您的第一封电子邮件 {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 44%
 >id="acw_homepage_learning_card3"
 >title="开始使用电子邮件"
 >abstract="可创建独立的电子邮件投放或在营销活动工作流程的环境下创建电子邮件。 了解如何创建投放、选择受众和设计电子邮件内容。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign中创建独立的电子邮件投放，选择忠诚度会员的现有受众，并使用基于用户档案的内容自定义预定义的模板，以便您可以计划并发送第一封有针对性的电子邮件。
+
+>[!ENDSHADEBOX]
 
 了解如何创建您的第一封定向电子邮件。 在此用例中，您计划在特定日期向银牌和金牌忠诚度会员发送电子邮件。
 
@@ -54,7 +60,7 @@ ht-degree: 44%
 
    ![屏幕截图显示“投放”菜单中的“创建投放”按钮](../msg/assets/create-a-delivery.png)
 
-1. 选择&#x200B;**[!UICONTROL 电子邮件]**&#x200B;作为渠道，并从列表中选择电子邮件投放模板。
+1. Select **[!UICONTROL 电子邮件]**&#x200B;作为渠道，并从列表中选择电子邮件投放模板。
 
    >[!NOTE]
    >
@@ -92,7 +98,7 @@ ht-degree: 44%
 
 有关如何使用受众的其他说明，请参阅[此章节](../audience/about-recipients.md)。
 
-1. 要选择电子邮件的受众，请单击&#x200B;**[!UICONTROL 选择受众]**&#x200B;按钮，然后从列表中选择现有受众。
+1. 要选择电子邮件的受众，请单击&#x200B;**[!UICONTROL Select受众]**&#x200B;按钮，然后从列表中选择现有受众。
 
    在本例中，我们希望使用现有受众，定向属于白银和金会员积分级别的客户。
 

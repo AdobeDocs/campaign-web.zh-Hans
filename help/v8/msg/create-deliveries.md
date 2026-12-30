@@ -37,12 +37,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '986'
-ht-degree: 48%
+source-wordcount: '1019'
+ht-degree: 46%
 ---
 # 创建投放 {#create-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建独立投放或工作流投放、添加个性化、预览和测试投放、计划发送以及跟踪日志，以便您能够放心地发送第一条消息。
+
+>[!ENDSHADEBOX]
 
 <!-- /NEO-92684 / DOCAC-13767-->
 

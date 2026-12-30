@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '620'
-ht-degree: 31%
+source-wordcount: '652'
+ht-degree: 30%
 ---
 # 短信投放报告 {#sms-report}
 
@@ -27,6 +27,12 @@ ht-degree: 31%
 >id="acw_delivery_reporting_sending_sms"
 >title="报告发送"
 >abstract="利用报告中的&#x200B;**发送**&#x200B;选项卡，可深入洞察访客与投放之间的交互及访客可能遇到的任何潜在错误。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取SMS投放概览量度、分析目标群体和解读总体统计信息，以跟踪单个投放的已发送消息、成功投放、错误和隔离。
+
+>[!ENDSHADEBOX]
 
 **SMS投放概述**&#x200B;提供您的SMS投放的详细摘要，提供广泛的见解和特定数据。 它包括有关投放的性能、效果和结果的全面信息。
 

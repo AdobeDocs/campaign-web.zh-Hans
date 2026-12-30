@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '502'
 ht-degree: 8%
 ---
 # 发送外部投放 {#gs-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建专用的[!UICONTROL 路由]外部帐户，然后创建和发送外部投放，以便提供商可以从提取文件批量投放个性化电子邮件、短信或推送消息。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您管理在Campaign之外创建的投放，以通过外部系统批量投放个性化电子邮件、短信消息或推送通知（iOS和Android）。
 
@@ -70,7 +76,7 @@ Adobe Campaign允许您管理在Campaign之外创建的投放，以通过外部�
    按照与设计[直邮投放](../direct-mail/content-direct-mail.md)生成的提取文件的内容时相同的步骤进行操作：
 
    * 定义提取文件的属性。 [了解详情](../direct-mail/content-direct-mail.md#properties)
-   * 选择包含要导出到文件中的信息的列。 [了解详情](../direct-mail/content-direct-mail.md#content)
+   * Select包含要导出到文件中的信息的列。 [了解详情](../direct-mail/content-direct-mail.md#content)
 
 1. 预览文件并发送校样<!--not in UI right now - to check-->。 [了解如何操作](../direct-mail/send-direct-mail.md#preview-dm)
 
