@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1653'
-ht-degree: 37%
+source-wordcount: '1688'
+ht-degree: 36%
 ---
 # 设计推送投放 {#content-push}
 
@@ -27,6 +27,12 @@ ht-degree: 37%
 >id="acw_deliveries_push_ios_content"
 >title="推送 iOS 内容"
 >abstract="定义您用于 iOS 设备的推送通知的内容。 要开始编写消息，请单击&#x200B;**编辑内容**&#x200B;按钮。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为Android或iOS定义推送通知的内容并为每个平台配置高级设置，以便根据收件人的设备定制消息。
+
+>[!ENDSHADEBOX]
 
 ## 定义通知的内容 {#push-message}
 
@@ -55,8 +61,8 @@ ht-degree: 37%
 
 * **[!UICONTROL 数据消息]**&#x200B;由客户端应用程序处理。 这些消息将直接发送到移动设备应用程序，后者在设备上生成并显示Android通知。 数据消息仅包含您的自定义应用程序变量。
 
-  要定义内容、个性化数据并添加动态内容，请单击&#x200B;**[!UICONTROL 消息]**&#x200B;字段并使用表达式编辑器。 访问此编辑器以自定义消息。
-  在&#x200B;**[!UICONTROL 应用程序变量]**&#x200B;菜单中，您的应用程序变量将自动添加。 这些变量允许您定义通知行为。 例如，配置在用户激活通知时显示的特定应用程序屏幕。
+  要定义内容、个性化数据并添加动态内容，请单击&#x200B;**[!UICONTROL 消息]**字段并使用表达式编辑器。 访问此编辑器以自定义消息。
+  在**[!UICONTROL 应用程序变量]**&#x200B;菜单中，您的应用程序变量将自动添加。 这些变量允许您定义通知行为。 例如，配置在用户激活通知时显示的特定应用程序屏幕。
 
   ![描述：在Android通知中为数据消息定义内容的示例](assets/push_content_4.png){zoomable="yes"}
 

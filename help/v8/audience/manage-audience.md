@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 26%
+source-wordcount: '453'
+ht-degree: 24%
 ---
 # 开始使用受众 {#monitor-manage}
 
@@ -38,15 +38,21 @@ ht-degree: 26%
 >title="受众出错"
 >abstract="无受众数据可用。 请等待工作流执行结束。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Campaign Web中浏览可用的受众及其来源、检查受众属性和配置文件计数，以及自定义数据视图，以便您可以检查谁属于每个受众。
+
+>[!ENDSHADEBOX]
+
 受众是投放的主要目标：接收消息的用户档案。 可从&#x200B;**[!UICONTROL 受众]**&#x200B;菜单访问Campaign Web中可用的受众列表。
 
 ![显示Campaign Web中可用受众列表的屏幕截图。](assets/audiences-list.png){zoomable="yes"}
 
 受众可以源自多个源。 **[!UICONTROL Origin]**&#x200B;列指示创建给定受众的位置：
 
-* **[!UICONTROL Adobe Campaign]**：这些受众已在[Adobe Campaign Web用户界面](create-audience.md)或[Adobe Campaign v8客户端控制台](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/create-audiences/create-audiences.html?lang=zh-Hans){target="_blank"}中创建。
+* **[!UICONTROL Adobe Campaign]**：这些受众已在[Adobe Campaign Web用户界面](create-audience.md)或[Adobe Campaign v8客户端控制台](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/create-audiences/create-audiences.html){target="_blank"}中创建。
 
-* **[!UICONTROL Adobe Experience Platform：]**&#x200B;这些受众已在Adobe Experience Platform内创建，并已通过Adobe Sources与Destinations集成集成到Campaign Web中。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=zh-Hans){target="_blank"}以了解如何设置此集成。
+* **[!UICONTROL Adobe Experience Platform：]**&#x200B;这些受众已在Adobe Experience Platform内创建，并已通过Adobe Sources与Destinations集成集成到Campaign Web中。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}以了解如何设置此集成。
 
   ➡️ [通过观看视频了解此功能](#video)
 
@@ -66,4 +72,4 @@ ht-degree: 26%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3427635?quality=12)
 
-有关如何设置Adobe Sources与Destinations集成的详细信息，请参阅[Campaign v8（客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html?lang=zh-Hans){target="_blank"}。
+有关如何设置Adobe Sources与Destinations集成的详细信息，请参阅[Campaign v8（客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-aep/ac-aep.html){target="_blank"}。

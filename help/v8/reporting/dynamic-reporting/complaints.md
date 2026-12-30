@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 17%
+source-wordcount: '127'
+ht-degree: 12%
 ---
 # 投诉{#complaints}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查找报告为垃圾邮件的投放、分析Flop表中的收件人域结果，以及比较Delivered与表中的投放级别投诉以查看哪些投放了绘制声明。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 投诉量]**&#x200B;报告会将收到最多声明的交付内容识别为垃圾邮件。
 

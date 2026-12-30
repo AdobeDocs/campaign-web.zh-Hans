@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '307'
-ht-degree: 21%
+source-wordcount: '342'
+ht-degree: 19%
 ---
 # 关于架构 {#schemas}
 
@@ -30,6 +30,12 @@ ht-degree: 21%
 >id="acw_schema"
 >title="架构"
 >abstract="Adobe Campaign 使用基于 XML 的架构来定义应用程序中数据的物理结构和逻辑结构。 在此界面中，您可以查看所有现有架构、访问架构详细信息、配置自定义表单，并直接通过 Web 用户界面创建或扩展架构。"
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何读取和解释[!DNL Adobe Campaign]架构，这些架构定义SQL表结构和XML数据结构并描述数据对象之间的关系，以便您了解应用程序数据的存储方式。
+
+>[!ENDSHADEBOX]
 
 **[!DNL Adobe Campaign]** 使用基于 XML 的架构定义应用程序内数据的物理和逻辑结构。 架构是链接到数据库表的XML文档，该数据库表定义：
 
@@ -60,4 +66,4 @@ Adobe Campaign中的每个实体都有一个专用架构，确保数据一致性
 >
 >您需要具有管理员权限才能管理架构。
 
-有关架构的详细信息，请参阅[Campaign控制台文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/shemas-forms/schemas){target="_blank"}。
+有关架构的详细信息，请参阅[Campaign控制台文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/schemas){target="_blank"}。

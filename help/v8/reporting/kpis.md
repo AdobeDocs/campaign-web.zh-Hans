@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 37%
+source-wordcount: '1238'
+ht-degree: 36%
 ---
 # 关键绩效指标 {#kpis}
 
@@ -24,6 +24,12 @@ ht-degree: 37%
 >id="acw_homepage_kpi"
 >title="关键绩效指标"
 >abstract="利用&#x200B;**关键绩效指标 (KPI)** 部分，可以通过常见关键绩效指标检查 Platform 有效性。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用主页指示器来了解传递的消息、电子邮件打开次数和点进率，并调整报告时段或渠道以检查平台的性能。
+
+>[!ENDSHADEBOX]
 
 <!-- à enlever? -->
 

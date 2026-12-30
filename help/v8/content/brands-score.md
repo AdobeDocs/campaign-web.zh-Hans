@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
+source-wordcount: '547'
 ht-degree: 4%
 ---
 # 评估您的内容 {#brands-score}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用[!UICONTROL 品牌一致性]根据已发布的品牌准则评估促销活动内容，然后单独评估内容质量，以便在电子邮件推出之前确认电子邮件内容与品牌的一致性。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -55,7 +61,7 @@ ht-degree: 4%
 
    ![](assets/brand-score-3.png)
 
-1. 选择任意已标记的准则以查看特定反馈和建议。
+1. Select任何标记的准则以查看特定反馈和建议。
 
    ![](assets/brand-score-4.png)
 
@@ -91,7 +97,7 @@ ht-degree: 4%
 
    ![](assets/quality-score-4.png)
 
-1. 选择任意已标记的项目以查看特定反馈和可操作的改进建议。 得分基于以下类别：
+1. Select任何已标记的项目，用于查看特定反馈和可操作的改进建议。 得分基于以下类别：
 
    * **[!UICONTROL CTA效果]**：评估您的call-to-action在多大程度上促使读者采取所需的操作。
    * **[!UICONTROL 主题行]**：评估清晰度、相关性和吸引注意力的质量，以鼓励打开电子邮件。

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
+source-wordcount: '1862'
 ht-degree: 9%
 ---
 # 安排活动 {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在可视工作流画布中添加和连接活动，使用工具栏导航和处理关系图，以及保存或放弃更改以保持工作流井然有序。
+
+>[!ENDSHADEBOX]
 
 在您[创建工作流](create-workflow.md)后，无论是从工作流菜单还是在营销策划中，您都可以开始编排它执行的不同任务。 为此，提供了一个可视画布，允许您构建工作流图。 在此图表中，您可以添加各种活动并按顺序连接它们。 画布周围会显示水平和垂直滚动条，您可以通过直接拖动到要查看的区域来导航大型工作流。
 

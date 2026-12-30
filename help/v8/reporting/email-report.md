@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2481'
-ht-degree: 38%
+source-wordcount: '2514'
+ht-degree: 37%
 ---
 # 电子邮件投放报告 {#email-report}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取电子邮件投放摘要、分析指定时间范围内的投放吞吐量以及解释广播统计信息，以便您了解每条消息在报告仪表板中的执行情况。
+
+>[!ENDSHADEBOX]
 
 **电子邮件投放报告**&#x200B;提供了特定于电子邮件渠道的综合分析和数据。 它提供有关个人投放的绩效、效力和结果的详细信息，使您能够全面了解情况。
 
@@ -93,7 +99,7 @@ ht-degree: 38%
 >title="投放排除原因"
 >abstract="**排除的原因**&#x200B;图表显示投放准备期间拒绝的消息按规则细分的情况。"
 
-**[!UICONTROL 排除的原因]**&#x200B;图表显示投放准备期间拒绝的消息按规则细分的情况。 有关排除规则的详情，请参见[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hans#email-error-types){_blank}。
+**[!UICONTROL 排除的原因]**&#x200B;图表显示投放准备期间拒绝的消息按规则细分的情况。 有关排除规则的详情，请参见[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){_blank}。
 
 ![排除图表和表的原因屏幕截图](assets/reporting_email_3.png){zoomable="yes"}{align="center" zoomable="yes"}
 
@@ -169,9 +175,9 @@ ht-degree: 38%
 >title="按类型细分错误"
 >abstract="**每种类型的错误细分**&#x200B;表提供了每种错误类型发生次数的全面细分。"
 
-每个类型&#x200B;**表和图形的**&#x200B;错误划分包含错误类型的可用数据。 指标详见下文。
+每个类型&#x200B;]**表和图形的**[!UICONTROL &#x200B;错误划分包含错误类型的可用数据。 指标详见下文。
 
-此报告中显示的错误会触发隔离过程。 有关隔离管理的更多信息，请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html?lang=zh-Hans){target="_blank"}。
+此报告中显示的错误会触发隔离过程。 有关隔离管理的更多信息，请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html){target="_blank"}。
 
 ![每个类型的错误划分屏幕截图](assets/campaign_report_email_6.png){zoomable="yes"}{align="left" zoomable="yes"}
 
@@ -205,7 +211,7 @@ ht-degree: 38%
 >title="按域细分错误"
 >abstract="**每个域的错误细分**&#x200B;表根据所使用的域提供了每个错误发生次数的全面细分。"
 
-每个域&#x200B;**表和图形的**&#x200B;错误划分显示每个域可能遇到的错误的可用数据。
+每个域&#x200B;]**表和图形的**[!UICONTROL &#x200B;错误划分显示每个域可能遇到的错误的可用数据。
 
 ![每个域的错误划分屏幕截图](assets/campaign_report_email_6.1.png){zoomable="yes"}{align="left" zoomable="yes"}
 

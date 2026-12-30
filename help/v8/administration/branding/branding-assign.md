@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 13%
+source-wordcount: '701'
+ht-degree: 12%
 ---
 # 分配您的品牌 {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将品牌链接到投放模板、将品牌分配给单个投放以及检查事务性消息的品牌，以便您的消息使用配置的品牌数据。
+
+>[!ENDSHADEBOX]
 
 ## 将品牌链接到模板 {#linking-a-brand-to-a-template}
 
@@ -58,13 +64,13 @@ ht-degree: 13%
 
 >[!TAB Adobe Campaign V8]
 
-要创建投放模板，您可以复制内置模板、将现有投放转换为模板或从头开始创建投放模板。 [了解详情](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html?lang=zh-Hans)
+要创建投放模板，您可以复制内置模板、将现有投放转换为模板或从头开始创建投放模板。 [了解详情](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html)
 
 创建模板后，您可以将其链接到品牌。 操作步骤：
 
 1. 在Adobe Campaign资源管理器中浏览到&#x200B;**[!UICONTROL 资源]** `>` **[!UICONTROL 模板]** `>` **[!UICONTROL 投放模板]**。
 
-1. 选择投放模板或复制现有模板。
+1. Select投放模板或复制现有模板。
 
    ![](assets/branding_assign_V8_1.png)
 
@@ -94,7 +100,7 @@ ht-degree: 13%
 
    ![](assets/branding_assign_web_4.png)
 
-1. 选择电子邮件或推送通知作为渠道，然后从列表中选择一个投放模板。
+1. 将Select电子邮件或推送通知作为渠道，并从列表中选择一个投放模板。
 
 1. 单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;按钮以进行确认。
 
@@ -106,7 +112,7 @@ ht-degree: 13%
 
    ![](assets/branding_assign_web_6.png)
 
-1. 选择要链接到模板的品牌。
+1. Select要链接到模板的品牌。
 
    ![](assets/branding_assign_web_7.png)
 
@@ -122,7 +128,7 @@ ht-degree: 13%
 
    ![](assets/branding_assign_V8_4.png)
 
-1. 选择投放模板。
+1. Select投放模板。
 
 1. 访问所选投放模板的&#x200B;**[!UICONTROL 属性]**。
 

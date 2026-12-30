@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 14%
+source-wordcount: '478'
+ht-degree: 13%
 ---
 # 开始使用轮廓 {#profiles}
 
@@ -25,9 +25,15 @@ ht-degree: 14%
 >title="轮廓"
 >abstract="轮廓是一条针对接收 Adobe Campaign 发送的消息的记录。 从此列表中可根据您的权限查看轮廓详情。 使用过滤选项浏览此列表。 您可以编辑和更新轮廓的一小部分属性。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用用户档案创建受众和进行个性化，并打开用户档案列表以筛选记录和查看详细信息，以便您可以监控和管理您有权访问的数据。
+
+>[!ENDSHADEBOX]
+
 ## 什么是配置文件？ {#what}
 
-**配置文件**（在客户端控制台中又称为“收件人”）表示存储在Campaign数据库中的记录。 它用作[为投放创建受众](create-audience.md)以及向内容添加个性化[&#128279;](../personalization/personalize.md)数据的关键组件。 Adobe Campaign支持对用户档案进行无缝管理，包括通过Campaign Web用户界面创建新条目以及访问所有用户档案属性和服务订阅的全面视图。
+**配置文件**（在客户端控制台中又称为“收件人”）表示存储在Campaign数据库中的记录。 它用作[为投放创建受众](create-audience.md)以及向内容添加个性化](../personalization/personalize.md)数据的关键组件。 [Adobe Campaign支持对用户档案进行无缝管理，包括通过Campaign Web用户界面创建新条目以及访问所有用户档案属性和服务订阅的全面视图。
 
 此外，在客户端控制台中标识为“种子配置文件”的&#x200B;**[!UICONTROL 测试配置文件]**&#x200B;允许定位与给定投放的定位条件不匹配的其他收件人。 这些用户档案包含虚构的联系信息或由发件人控制的联系信息。 测试用户档案是验证收件人，用于通过发送验证来测试消息。 [了解如何使用测试用户档案](test-profiles.md)
 
@@ -55,4 +61,4 @@ ht-degree: 14%
 
 了解如何使用Campaign Web用户界面访问、管理和浏览用户档案。
 
->[!VIDEO](https://video.tv.adobe.com/v/3448374?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427293?quality=12)

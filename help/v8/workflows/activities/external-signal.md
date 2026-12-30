@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: b12f6872-9271-4369-85e5-86969a0b99a2
     internal-label: APIs
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 9%
+source-wordcount: '445'
+ht-degree: 8%
 ---
 # 外部信号 {#external-signal}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置等待触发器的外部信号活动，然后使用PostEvent JavaScript函数启动工作流并从另一个工作流或API调用传递变量值。
+
+>[!ENDSHADEBOX]
 
 <!--External Signal End-->
 
@@ -42,7 +48,7 @@ ht-degree: 9%
 
 >[!NOTE]
 >
->本页介绍在Campaign Web用户界面中配置&#x200B;**[!UICONTROL 外部信号]**&#x200B;活动并从另一个工作流或API调用触发该活动的主要步骤。 有关如何触发工作流、最佳实践以及如何使用Campaign API的详细信息，请参阅[Campaign v8（客户端控制台）文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/advanced-management/javascript-in-workflows#trigger-example)。
+>本页介绍在Campaign Web用户界面中配置&#x200B;**[!UICONTROL 外部信号]**&#x200B;活动并从另一个工作流或API调用触发该活动的主要步骤。 有关如何触发工作流、最佳实践以及如何使用Campaign API的详细信息，请参阅[Campaign v8（客户端控制台）文档](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/advanced-management/javascript-in-workflows#trigger-example)。
 
 按照以下步骤配置&#x200B;**外部信号**&#x200B;活动并触发其执行：
 

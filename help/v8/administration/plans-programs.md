@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '666'
 ht-degree: 5%
 ---
 # 计划和项目 {#plan-and-programs}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建和配置计划、添加具有自己设置的项目以及将新的或现有的营销活动链接到项目，以便您可以按明确的分级结构组织营销工作。
+
+>[!ENDSHADEBOX]
 
 使用 Adobe Campaign 可以为营销计划和项目配置文件夹层次结构。
 
@@ -81,7 +87,7 @@ ht-degree: 5%
    ![显示“创建程序”屏幕的屏幕快照](assets/program_create.png){zoomable="yes"}
 
    * 输入&#x200B;**[!UICONTROL 标签]**。
-   * 选择要用作&#x200B;**[!UICONTROL 父文件夹]**&#x200B;的现有程序。
+   * Select现有的程序，以用作&#x200B;**[!UICONTROL 父文件夹]**。
    * （可选）在&#x200B;**[!UICONTROL 计划]**&#x200B;部分中设置&#x200B;**[!UICONTROL 日期范围]**。
 
    >[!TIP]
@@ -116,7 +122,7 @@ ht-degree: 5%
 
 ![显示用于将营销活动链接到项目的文件夹选择的屏幕截图](assets/campaign_folder.png){zoomable="yes"}
 
-选择您的&#x200B;**[!UICONTROL 程序]**&#x200B;文件夹，单击&#x200B;**[!UICONTROL 确认]**&#x200B;按钮，然后单击&#x200B;**[!UICONTROL 保存并关闭]**&#x200B;按钮。
+Select您的&#x200B;**[!UICONTROL 程序]**&#x200B;文件夹，单击&#x200B;**[!UICONTROL 确认]**&#x200B;按钮，然后单击&#x200B;**[!UICONTROL 保存并关闭]**&#x200B;按钮。
 
 ![显示链接到项目的营销活动的屏幕截图](assets/campaign_linked.png){zoomable="yes"}
 

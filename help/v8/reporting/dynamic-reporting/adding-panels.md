@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 1%
+source-wordcount: '409'
+ht-degree: 0%
 ---
 # 添加面板{#adding-panels}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何添加具有组件和区段的空白面板和自由格式表，然后调整列设置，以在从选定行创建可视化图表之前整理报表数据。
+
+>[!ENDSHADEBOX]
 
 ## 添加空白面板 {#adding-a-blank-panel}
 
@@ -73,7 +79,7 @@ ht-degree: 1%
    * **[!UICONTROL 背景]**：允许您在单元格中显示或隐藏水平进度条。
    * **[!UICONTROL 包含重试]**：允许您在结果中包含重试。 这仅适用于&#x200B;**[!UICONTROL 已发送]**&#x200B;和&#x200B;**[!UICONTROL 退回+错误]**。
 
-1. 选择一个或多个行，然后单击&#x200B;**[!UICONTROL 可视化]**&#x200B;图标。 添加了一个可视化图表以反映您选择的行。
+1. Select一行或多行，然后单击&#x200B;**[!UICONTROL 可视化]**&#x200B;图标。 添加了一个可视化图表以反映您选择的行。
 
    ![](assets/dynamic_report_freeform_5.png)
 

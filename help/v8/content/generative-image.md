@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
+source-wordcount: '1294'
 ht-degree: 2%
 ---
 # 生成图像 {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign Web中为电子邮件和登陆页配置AI图像生成、查看变体和品牌协调，以及生成推送通知图像，从而生成可与受众引起共鸣的品牌上视觉效果。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -50,7 +56,7 @@ ht-degree: 2%
    * **电子邮件**：创建和配置电子邮件投放后，单击&#x200B;**[!UICONTROL 编辑内容]**。 [了解详情](../email/create-email-content.md)
    * **登陆页面**：创建和配置登陆页面后，单击&#x200B;**[!UICONTROL 编辑内容]**。 [了解详情](../landing-pages/create-lp.md)
 
-1. 选择要更改的资产，并访问&#x200B;**[!UICONTROL 生成内容]**&#x200B;菜单。
+1. Select要更改的资源，并访问&#x200B;**[!UICONTROL 生成内容]**&#x200B;菜单。
 
    ![显示Adobe Campaign Web中的文本组件选择的屏幕截图](assets/image-genai-1.png){zoomable="yes"}
 
@@ -60,7 +66,7 @@ ht-degree: 2%
 
 1. 启用&#x200B;**[!UICONTROL 引用样式]**&#x200B;选项以使用AI根据所选内容对新内容进行个性化设置。
 
-1. 选择您的&#x200B;**[!UICONTROL 品牌]**&#x200B;以确保AI生成的内容与您的品牌规格一致。 [了解有关Brands的更多信息](brands.md)。
+1. Select您的&#x200B;**[!UICONTROL Brand]**，以确保AI生成的内容符合您的品牌规范。 [了解有关Brands的更多信息](brands.md)。
 
 1. 通过描述您要在&#x200B;**[!UICONTROL 提示]**&#x200B;字段中生成的内容，微调内容。
 
@@ -70,7 +76,7 @@ ht-degree: 2%
 
 1. 使用&#x200B;**[!UICONTROL 图像设置]**&#x200B;选项定制提示：
 
-   * **[!UICONTROL 创成模型]**：从现成的&#x200B;**[!UICONTROL Adobe模型]**、用于专门功能的&#x200B;**[!UICONTROL 合作伙伴模型]**&#x200B;或针对您的品牌资源培训的&#x200B;**[!UICONTROL 自定义模型]**&#x200B;中进行选择。 [了解详情](generative-models.md)
+   * **[!UICONTROL 创成模型]**：现成可用的&#x200B;**[!UICONTROL Adobe模型]**&#x200B;中的Select、用于专门功能的&#x200B;**[!UICONTROL 合作伙伴模型]**，或针对您的品牌资源培训的&#x200B;**[!UICONTROL 自定义模型]**。 [了解详情](generative-models.md)
    * **[!UICONTROL 宽高比]**：确定资源的宽度和高度。 从常用比率（如16:9、4:3、3:2或1:1）中进行选择，或输入自定义大小。
    * **[!UICONTROL 内容类型]**：对可视元素的性质进行分类，区分不同的可视表示形式，如照片、图形或艺术品。
    * **[!UICONTROL 视觉强度]**：通过调整图像的强度来控制其影响。 较低的设置(2)产生更柔和的外观，而较高的设置(10)使图像更生动。
@@ -104,7 +110,7 @@ ht-degree: 2%
 
 1. 打开&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;选项卡，查看内容如何与[品牌指南](../content/brands.md)保持一致。
 
-1. 找到相应的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到相应的内容后，请单击&#x200B;**[!UICONTROL Select]**。
 
 1. 定义消息内容后，单击&#x200B;**[!UICONTROL 模拟内容]**&#x200B;按钮以控制渲染并使用测试用户档案检查个性化设置。 [了解详情](../preview-test/preview-content.md)
 
@@ -130,7 +136,7 @@ ht-degree: 2%
 
 在访问生成内容后，您可以调整生成设置以创建与您的品牌相一致的图像并支持您的推送通知目标。 配置提示和图像参数，以生成针对移动设备显示器优化的视觉效果。
 
-1. 选择您的&#x200B;**[!UICONTROL 品牌]**&#x200B;以确保AI生成的内容与您的品牌规格一致。 [了解有关Brands的更多信息](brands.md)。
+1. Select您的&#x200B;**[!UICONTROL Brand]**，以确保AI生成的内容符合您的品牌规范。 [了解有关Brands的更多信息](brands.md)。
 
 1. 通过描述要在&#x200B;**[!UICONTROL 提示]**&#x200B;字段中生成的内容，优化内容。
 
@@ -138,11 +144,11 @@ ht-degree: 2%
 
    ![生成包含提示字段和选项的内容](assets/push-img-2.png){zoomable="yes"}
 
-1. 选择&#x200B;**[!UICONTROL 图像]**&#x200B;以仅生成资源。
+1. Select **[!UICONTROL 图像]**&#x200B;仅生成资源。
 
 1. 选择您的&#x200B;**[!UICONTROL 图像设置]**：
 
-   * **[!UICONTROL 创成模型]**：从现成的&#x200B;**[!UICONTROL Adobe模型]**、用于专门功能的&#x200B;**[!UICONTROL 合作伙伴模型]**&#x200B;或针对您的品牌资源培训的&#x200B;**[!UICONTROL 自定义模型]**&#x200B;中进行选择。 [了解详情](generative-models.md)
+   * **[!UICONTROL 创成模型]**：现成可用的&#x200B;**[!UICONTROL Adobe模型]**&#x200B;中的Select、用于专门功能的&#x200B;**[!UICONTROL 合作伙伴模型]**，或针对您的品牌资源培训的&#x200B;**[!UICONTROL 自定义模型]**。 [了解详情](generative-models.md)
    * **[!UICONTROL 内容类型]**：对可视元素的性质进行分类，区分不同的可视表示形式，如照片、图形或艺术品。
    * **[!UICONTROL 视觉强度]**：通过调整图像的强度来控制其影响。 较低的设置(2)产生更柔和、更受限的外观，而较高的设置(10)使图像更生动且视觉更强大。
    * **[!UICONTROL 光源]**：调整图像中的光源以调整其大气形状并突出显示特定元素。
@@ -172,6 +178,6 @@ ht-degree: 2%
 
 1. 打开&#x200B;**[!UICONTROL 品牌一致性]**&#x200B;选项卡，查看内容如何与[品牌指南](brands.md)保持一致。
 
-1. 找到相应的内容后，单击&#x200B;**[!UICONTROL 选择]**。
+1. 找到相应的内容后，请单击&#x200B;**[!UICONTROL Select]**。
 
 定义内容、受众和计划后，请准备推送投放。 [了解详情](../monitor/prepare-send.md)

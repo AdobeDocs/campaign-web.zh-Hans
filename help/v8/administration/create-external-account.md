@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 5%
+source-wordcount: '248'
+ht-degree: 4%
 ---
 # 创建外部帐户 {#create-external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过选择外部帐户的标签和类型、配置凭据和其他选项以及测试连接来创建外部帐户，以便在保存设置之前验证设置。
+
+>[!ENDSHADEBOX]
 
 要创建新的外部帐户，请执行以下步骤。 特定的配置设置取决于您创建的外部帐户类型。
 

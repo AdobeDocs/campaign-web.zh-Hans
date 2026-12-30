@@ -16,16 +16,22 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
+source-wordcount: '958'
 ht-degree: 1%
 ---
 # 创建和管理产品建议空间 {#offer-space}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建或修改优惠空间、定义其内容字段和渲染函数，然后部署和预览该空间，以便您可以控制向联系人公开优惠的位置和方式。
+
+>[!ENDSHADEBOX]
+
 **优惠空间**&#x200B;定义优惠向联系人公开的位置和方式：它使用的渠道（电子邮件、直邮、短信、入站Web等）、优惠可以使用的内容字段以及构建最终呈现的方式。 单个环境可以包含多个选件空间 — 每个展示点对应一个选件空间。
 
-优惠空间本身不是渠道。 它表示选件在渠道上显示的特定位置。 同一网页上的两个横幅通常对应于两个不同的优惠空间。 有关完整的概念模型，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hans){target="_blank"}。
+优惠空间本身不是渠道。 它表示选件在渠道上显示的特定位置。 同一网页上的两个横幅通常对应于两个不同的优惠空间。 有关完整的概念模型，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html){target="_blank"}。
 
 ## 创建或修改选件空间{#create-offer-space}
 
@@ -42,8 +48,8 @@ ht-degree: 1%
 此部分允许您：
 
 * 为优惠空间输入&#x200B;**[!UICONTROL 标签]**。
-* 选择与展示点（电子邮件、直邮、短信、Web等）匹配的&#x200B;**[!UICONTROL 渠道]**。
-* 如果此优惠空间除了批量投放调用外，还必须支持对优惠引擎的单一（实时、单一优惠）调用，请选择&#x200B;**[!UICONTROL 启用单一模式]**。
+* Select与展示点（电子邮件、直邮、短信、Web等）匹配的&#x200B;**[!UICONTROL 渠道]**。
+* 如果此优惠空间除了批量交付调用之外，还必须支持对优惠引擎的单一（实时、单一优惠）调用，则Select **[!UICONTROL 启用单一模式]**。
 
 ### 定义内容字段 {#content-fields}
 
@@ -61,7 +67,7 @@ ht-degree: 1%
 
 渲染函数从内容字段构建最终优惠表示形式。 您可以选择默认呈现（仅按原样输出内容）或将字段与HTML、XML或文本组合在一起的自定义函数。
 
-选择&#x200B;**[!UICONTROL HTML渲染]**、**[!UICONTROL XML渲染]**&#x200B;或&#x200B;**[!UICONTROL 文本渲染]**&#x200B;选项卡，并启用&#x200B;**[!UICONTROL 重载渲染函数]**&#x200B;以激活它。
+Select **[!UICONTROL HTML渲染]**、**[!UICONTROL XML渲染]**&#x200B;或&#x200B;**[!UICONTROL 文本渲染]**&#x200B;选项卡，并启用&#x200B;**[!UICONTROL 重载渲染函数]**&#x200B;以激活它。
 
 使用表达式编辑器编写渲染函数。 您可以引用[表达式编辑器](../query/expression-editor.md)中定义的内容字段、选件属性和任何函数。
 
@@ -79,19 +85,19 @@ ht-degree: 1%
 
 * 接受时&#x200B;**[!UICONTROL 状态]** — 收件人与优惠交互时应用的状态（通常为&#x200B;**[!UICONTROL 已接受]**）。
 
-可用的状态值与Client Console使用的列表相匹配。 有关详细信息，请参阅控制台文档中的[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hans#offer-proposition-statuses){target="_blank"}。
+可用的状态值与Client Console使用的列表相匹配。 有关详细信息，请参阅控制台文档中的[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#offer-proposition-statuses){target="_blank"}。
 
 <!--
 >[!NOTE]
 >
->Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hans#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
+>Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
 -->
 
 ### 配置高级设置 {#advanced}
 
-此部分允许您定义&#x200B;**[!UICONTROL 目标标识]**。 单击“添加”**&#x200B;**&#x200B;并选择一或多个&#x200B;**[!UICONTROL 收件人]**&#x200B;属性，或单击“编辑表达式”**[!UICONTROL 以定义自定义表达式]**。 对于基本选件空间，此设置是可选的。 有关其完整引用和行为，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=zh-Hans){target="_blank"}。
+此部分允许您定义&#x200B;**[!UICONTROL 目标标识]**。 单击“添加”****&#x200B;并选择一或多个&#x200B;**[!UICONTROL 收件人]**&#x200B;属性，或单击“编辑表达式”**[!UICONTROL 以定义自定义表达式]**。 对于基本选件空间，此设置是可选的。 有关其完整引用和行为，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html){target="_blank"}。
 
-在&#x200B;**入站Web渠道**&#x200B;上创建的优惠空间，还需要将网站配置为显示优惠并调用优惠引擎。 此集成在客户端控制台中执行 — 请参阅Campaign v8文档中的[实时显示优惠](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-present-offers.html?lang=zh-Hans){target="_blank"}和[配置优惠引擎集成](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-integration.html?lang=zh-Hans){target="_blank"}。
+在&#x200B;**入站Web渠道**&#x200B;上创建的优惠空间，还需要将网站配置为显示优惠并调用优惠引擎。 此集成在客户端控制台中执行 — 请参阅Campaign v8文档中的[实时显示优惠](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-present-offers.html){target="_blank"}和[配置优惠引擎集成](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-integration.html){target="_blank"}。
 
 ## 部署优惠空间 {#deploy}
 
@@ -107,7 +113,7 @@ ht-degree: 1%
 
    ![显示优惠预览的屏幕截图。](assets/offers-space-3.png){zoomable="yes"}
 
-1. 选择目标配置文件并运行预览。 匹配的选件将随渲染函数生成的表示法一起返回。
+1. Select目标配置文件并运行预览。 匹配的选件将随渲染函数生成的表示法一起返回。
 
 >[!NOTE]
 >

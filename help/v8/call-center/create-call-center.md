@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '759'
+source-wordcount: '795'
 ht-degree: 4%
 ---
 # 创建并发送呼叫中心投放 {#create-call-center}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建独立的呼叫中心投放、定义其受众、编辑内容，然后预览、测试和发送该内容，以便生成联系中心的提取文件。
+
+>[!ENDSHADEBOX]
 
 您可以创建独立的呼叫中心投放，或在活动工作流的上下文中创建一个。 以下步骤详细介绍了独立（一次性）投放的过程。 如果您在营销活动工作流的上下文中工作，有关创建步骤的详情，请参阅[此部分](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)。
 
@@ -31,7 +37,7 @@ ht-degree: 4%
 
 请按照以下步骤创建投放并配置其属性：
 
-1. 选择&#x200B;**[!UICONTROL 投放]**&#x200B;菜单并单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;按钮。
+1. Select **[!UICONTROL 投放]**&#x200B;菜单并单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;按钮。
 
 1. 选择&#x200B;**[!UICONTROL 呼叫中心]**&#x200B;作为渠道，然后单击&#x200B;**[!UICONTROL 创建投放]**&#x200B;以进行确认。
 
@@ -47,13 +53,13 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->您可以计划在特定日期发送投放。 有关更多信息，请参阅此[&#128279;](../msg/gs-deliveries.md#gs-schedule)章节。
+>您可以计划在特定日期发送投放。 有关更多信息，请参阅此](../msg/gs-deliveries.md#gs-schedule)章节[。
 
 ## 定义受众{#select-audience}
 
 现在，您需要定义提取文件将定向的受众。
 
-1. 在投放页面的&#x200B;**[!UICONTROL 受众]**&#x200B;部分中，单击&#x200B;**[!UICONTROL 选择受众]**。
+1. 在投放页面的&#x200B;**[!UICONTROL 受众]**&#x200B;部分中，单击&#x200B;**[!UICONTROL Select受众]**。
 
    ![显示呼叫中心投放的受众选择的屏幕截图](assets/cc-audience.png){zoomable="yes"}
 
@@ -80,7 +86,7 @@ ht-degree: 4%
 
 1. 指定&#x200B;**[!UICONTROL 文件名]**。 要了解如何个性化文件名，请参阅此[页面](../personalization/personalize.md)。
 
-1. 选择&#x200B;**[!UICONTROL 文件格式]**：**文本**、**使用固定宽度列的文本**、**CSV (Excel)**&#x200B;或&#x200B;**XML**。
+1. Select **[!UICONTROL 文件格式]**： **文本**，**使用固定宽度列的文本**、**CSV (Excel)**&#x200B;或&#x200B;**XML**。
 
    ![显示呼叫中心投放内容编辑的屏幕截图](assets/cc-content.png){zoomable="yes"}
 
@@ -98,7 +104,7 @@ ht-degree: 4%
 
 1. 重复这些步骤以根据需要为提取文件添加任意数量的列。
 
-   然后，您可以编辑属性、对提取文件排序或更改列的位置。 有关详细信息，请参见此 [&#x200B; 页面](../direct-mail/content-direct-mail.md#content)。
+   然后，您可以编辑属性、对提取文件排序或更改列的位置。 有关详细信息，请参见此 [ 页面](../direct-mail/content-direct-mail.md#content)。
 
    ![显示提取文件属性配置选项的屏幕快照。](assets/cc-content-attributes.png)
 
@@ -112,7 +118,7 @@ ht-degree: 4%
 
    ![在投放内容页面中显示模拟内容选项的屏幕截图](assets/cc-simulate0.png){zoomable="yes"}
 
-1. 选择一个或多个测试配置文件以预览个性化内容。 您还可以发送校样。 [了解更多信息](../direct-mail/send-direct-mail.md#preview-dm)
+1. Select一个或多个测试配置文件以预览个性化内容。 您还可以发送校样。 [了解更多信息](../direct-mail/send-direct-mail.md#preview-dm)
 
    ![在投放内容页面中显示模拟内容选项的屏幕截图](assets/cc-simulate.png){zoomable="yes"}
 

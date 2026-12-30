@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 40%
+source-wordcount: '489'
+ht-degree: 37%
 ---
 # 创建您的第一个营销活动 {#create-first-campaigns}
 
@@ -31,6 +31,12 @@ ht-degree: 40%
 >title="营销活动属性"
 >abstract="在此屏幕中，您可以检查和更新营销活动设置：其标签、内部名称、文件夹和描述。 您还可以查看将营销活动分配给的用户。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在跨渠道营销活动中创建营销活动、监控和跟踪营销活动、定义其计划以及合并渠道，以便您可以从单一位置运行协调通信。
+
+>[!ENDSHADEBOX]
+
 要创建新营销活动，请定义其设置、计划并包含工作流和投放。
 
 ## 创建营销活动 {#campaign-create}
@@ -41,7 +47,7 @@ ht-degree: 40%
 
    ![显示“营销活动”菜单中“创建营销活动”按钮的屏幕截图](assets/create-campaign-button.png)
 
-1. 选择要使用的&#x200B;**模板**，并提供营销活动的标签。 [了解更多信息](manage-campaigns.md#manage-campaign-templates)。
+1. Select要使用的&#x200B;**模板**，并提供营销活动的标签。 [了解更多信息](manage-campaigns.md#manage-campaign-templates)。
 1. 如果需要，请更改以下&#x200B;**其他选项**：内部名称、文件夹、代理人、说明和性质。
 1. 定义营销活动的&#x200B;**计划**。 在[本节](#campaign-schedule)中了解如何设置营销活动计划。
 1. 单击&#x200B;**创建**。

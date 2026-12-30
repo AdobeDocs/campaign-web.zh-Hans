@@ -17,9 +17,9 @@ feature_v2:
 subfeature_v2:
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1211'
 ht-degree: 11%
 ---
 # 定义特定于登陆页面的内容 {#lp-content}
@@ -34,13 +34,19 @@ ht-degree: 11%
 >title="定义主要页面设置"
 >abstract="当用户比如从电子邮件或网站单击您的登陆页面的链接后，将立即向用户显示主要页面。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在登陆页面上配置[!UICONTROL 表单]组件、定义提交操作和确认消息以及自定义具有样式设置的表单元素，以便您可以根据自己的需求设计每个登陆页面的内容。
+
+>[!ENDSHADEBOX]
+
 您可以编辑登陆页面中任何页面的内容。
 
 第一个页面（在用户单击指向您的登陆页面的链接后立即向用户显示）已预填充了选定模板<!-- to enable users to select and submit their choices-->的[特定于登陆页面的表单组件](#use-form-component)。
 
 **[!UICONTROL Confirmation]**、**[!UICONTROL Error]**&#x200B;和&#x200B;**[!UICONTROL Expiration]**&#x200B;页面的内容也已预填充。 根据需要编辑它们。
 
-您还可以为登陆页面[&#128279;](#lp-form-styles)定义样式。
+您还可以为登陆页面](#lp-form-styles)定义[样式。
 
 要进一步设计登陆页面内容，请执行以下操作：
 
@@ -68,7 +74,7 @@ ht-degree: 11%
    >
    >**[!UICONTROL Form]**&#x200B;组件只能在同一页面上使用一次。
 
-1. 选择它。 **[!UICONTROL 表单内容]**&#x200B;选项卡显示在右侧面板中，允许您编辑表单的不同字段。
+1. Select它。 **[!UICONTROL 表单内容]**&#x200B;选项卡显示在右侧面板中，允许您编辑表单的不同字段。
 
    ![表单组件显示在画布中](assets/lp-form-component.png){zoomable="yes"}
 
@@ -86,7 +92,7 @@ ht-degree: 11%
    >
    >如果未填写必填字段，则用户提交页面时会显示错误消息。
 
-1. 展开此复选框（如果有），或使用&#x200B;**[!UICONTROL 添加]**&#x200B;按钮添加此复选框。 选择该复选框应更新数据库中的服务或字段。
+1. 展开此复选框（如果有），或使用&#x200B;**[!UICONTROL 添加]**&#x200B;按钮添加此复选框。 如果该复选框应更新数据库中的服务或字段，则为Select。
 
    ![表单组件中的复选框设置](assets/lp-form-checkbox.png){zoomable="yes"}
 
@@ -116,7 +122,7 @@ ht-degree: 11%
 
    * **[!UICONTROL 重定向URL]**：输入用户被重定向到的页面的URL。
 
-   * **[!UICONTROL 登陆页面]**：选择用户要重定向到的其他登陆页面。 确保相应地配置选定的登陆页面。
+   * **[!UICONTROL 登陆页面]**： Select是另一个可供用户重定向到的登陆页面。 确保相应地配置选定的登陆页面。
 
 1. 要在提交表单时进行其他更新，请选择&#x200B;**[!UICONTROL 其他更新]**，然后选择要更新的项目：
    * 订阅[服务](../audience/manage-services.md) — 定义您要在提交表单时选择加入还是选择退出用户。 在设计电子邮件时，如果您定义指向此登陆页面的&#x200B;**[!UICONTROL 登陆页面]**&#x200B;类型的链接，则将自动使用选定的服务。 [了解有关插入链接的更多信息](../email/message-tracking.md)
@@ -131,9 +137,9 @@ ht-degree: 11%
 
    ![表单组件中的其他更新设置](assets/lp-form-additionnal-updates.png){zoomable="yes"}
 
-1. 选择“**[!UICONTROL 服务来自URL]**”选项，以允许将登陆页用于多个服务，使其成为动态页面。 定义在提交表单时要选择加入还是选择退出用户。
+1. Select了&#x200B;**[!UICONTROL 来自URL]**&#x200B;的服务选项，以允许将登陆页用于多个服务，使其成为动态页面。 定义在提交表单时要选择加入还是选择退出用户。
 
-   来自表单组件![&#128279;](assets/lp-form-service-from-url.png){zoomable="yes"}中的URL设置的服务
+   来自表单组件](assets/lp-form-service-from-url.png){zoomable="yes"}中的URL设置的![服务
 
    在设计电子邮件时，如果您定义指向此登陆页面的&#x200B;**[!UICONTROL 登陆页面]**&#x200B;类型的链接，则可以从列表中选择任何服务。 然后，在定义指向此登陆页面的其他链接时，您可以选择其他服务。 [了解有关插入链接的更多信息](../email/message-tracking.md)
 

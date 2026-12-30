@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 52%
+source-wordcount: '102'
+ht-degree: 34%
 ---
 # 打开次数{#opens}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查找查看次数最多的传递收件人，按浏览器、设备、平台和域分析电子邮件打开次数，并按传递的消息使用[!UICONTROL 前5]个传递以查看打开的驱动器。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 打开次数]**&#x200B;报告可识别收件人查看次数最多的交付内容。
 

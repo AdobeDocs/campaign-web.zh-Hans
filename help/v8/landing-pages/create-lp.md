@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1660'
-ht-degree: 25%
+source-wordcount: '1699'
+ht-degree: 24%
 ---
 # 创建和发布登陆页面 {#create-lp}
 
@@ -33,6 +33,12 @@ ht-degree: 25%
 >id="acw_landingpages_menu"
 >title="创建和管理登陆页面"
 >abstract="使用 Adobe Campaign，您可以创建、设计和共享登陆页面，从而将用户引导至在线网页，您可以在这些网页上根据内置模板管理客户获取、订阅/退订以及将用例列入阻止列表。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问登陆页面清单、从[!DNL Adobe Campaign]中的可用模板创建页面、配置验证码保护，然后测试并发布该页面，以便在投放中插入指向表单的链接。
+
+>[!ENDSHADEBOX]
 
 Campaign Web用户界面允许您创建、设计和发布登陆页面。 发布后，您可以在投放中插入指向表单的链接。 收件人单击该链接后，会被定向到相应的登陆页面。
 
@@ -102,7 +108,7 @@ The main steps to create landing pages are as follows:
 
    ![显示“创建登陆页面”按钮的屏幕截图。](assets/lp-create-button.png){zoomable="yes"}
 
-1. 选择模板：
+1. Select模板：
    * **[!UICONTROL 客户获取]**：这是登陆页面的默认模板，允许您捕获和更新配置文件数据。
    * **[!UICONTROL 订阅]**：使用此模板使用户能够订阅特定的[服务](../audience/manage-services.md)。
    * **[!UICONTROL 取消订阅]**：此模板可用于发送给服务订阅者的投放，以允许他们取消订阅此[服务](../audience/manage-services.md)。
@@ -150,7 +156,7 @@ The main steps to create landing pages are as follows:
 
    ![显示附加数据部分的屏幕截图。](assets/lp-additional-data.png){zoomable="yes"}
 
-1. 可定义登陆页面的开始日期和结束日期。 选择&#x200B;**[!UICONTROL 启用计划]**&#x200B;并设置日期。
+1. 可定义登陆页面的开始日期和结束日期。 Select **[!UICONTROL 启用计划]**&#x200B;并设置日期。
 
    ![显示登陆页面计划选项的屏幕截图。](assets/lp-schedule.png){zoomable="yes"}
 
@@ -175,7 +181,7 @@ The main steps to create landing pages are as follows:
 设置验证码可帮助您保护登陆页面免受垃圾邮件和滥用。
 
 若要使用它，请转到登陆页面的&#x200B;**[!UICONTROL 属性]**。
-在&#x200B;**[!UICONTROL 其他选项]**&#x200B;中。 激活&#x200B;**[!UICONTROL 其他启用验证码解决方案]**&#x200B;切换开关。
+在**[!UICONTROL 其他选项]**&#x200B;中。 激活&#x200B;**[!UICONTROL 其他启用验证码解决方案]**&#x200B;切换开关。
 
 ![屏幕截图显示“额外启用验证码”解决方案切换](assets/lp-properties-captcha.png){zoomable="yes"}
 
@@ -218,7 +224,7 @@ The main steps to create landing pages are as follows:
 
 1. 测试动态登陆页面时(选择了&#x200B;**[!UICONTROL 来自URL的服务]**&#x200B;选项 — [了解详情](../landing-pages/create-lp.md#define-actions-on-form-submission)
 
-1. 选择&#x200B;**[!UICONTROL 打开预览]**&#x200B;以测试您的登陆页面。
+1. Select **[!UICONTROL 打开预览]**&#x200B;以测试您的登陆页面。
 
    ![打开预览按钮屏幕截图](assets/lp-open-preview.png){zoomable="yes"}
 
@@ -228,7 +234,7 @@ The main steps to create landing pages are as follows:
 
    ![投放示例](assets/lp-preview.png){zoomable="yes"}
 
-1. 选择其他测试用户档案以预览登陆页面每个变体的渲染。
+1. Select其他测试用户档案以预览登陆页面每个变体的渲染。
 
 <!--Can you preview Confirmation/Error/Expiration pages?-->
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # 向服务的订阅者发送消息 {#send-to-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何构建可识别服务订阅者的受众，并使用订阅(nms:subscriptions)目标映射创建投放，以便向服务的订阅者发送消息。
+
+>[!ENDSHADEBOX]
 
 您可以在Adobe Campaign中创建订阅服务，并向订阅者发送消息。 了解如何在[此页面](../audience//manage-services.md#create-service)上创建订阅服务。
 
@@ -34,7 +40,7 @@ ht-degree: 0%
 
    ![屏幕截图显示Adobe Campaign中的受众创建流程以及订阅的自定义条件。](assets/service-audience-subscribers.png){zoomable="yes"}
 
-1. 选择&#x200B;**[!UICONTROL 确认]**，然后单击&#x200B;**[!UICONTROL 开始]**&#x200B;以执行工作流。
+1. Select **[!UICONTROL 确认]**，然后单击&#x200B;**[!UICONTROL 开始]**&#x200B;以执行工作流。
 
 1. 创建投放。 创建投放的步骤详见[此页面](../msg/gs-messages.md#create-delivery)。
 

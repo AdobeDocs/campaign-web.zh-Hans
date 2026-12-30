@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 13%
+source-wordcount: '570'
+ht-degree: 12%
 ---
 # 使用 JavaScript 代码工作 {#javascript-codes}
 
@@ -31,6 +31,12 @@ ht-degree: 13%
 >id="acw_javascript_codes_create"
 >title="创建 JavaScript 代码"
 >abstract="为 JavaScript 代码定义命名空间、名称和标签，然后使用用于条件判断和日期格式设置的预定义函数编写代码内容。 创建后，命名空间和名称将无法修改。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将JavaScript代码用作可重用的函数、创建具有命名空间和内容的代码，以及在工作流中加载库和引用函数，以便您可以跨工作流重用逻辑。
+
+>[!ENDSHADEBOX]
 
 ## 关于JavaScript代码 {#about}
 

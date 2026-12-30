@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '257'
 ht-degree: 1%
 ---
 # 添加可视化{#adding-visualizations}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将可视化项目拖到报表面板中，选择提供其数据的自由格式表，并配置图形类型、百分比、轴、图例或显示限制以图形方式显示结果。
+
+>[!ENDSHADEBOX]
 
 通过&#x200B;**可视化图表**&#x200B;选项卡，您可以拖放可视化图表项，如面积图、圆环图和图形。 可视化可为您提供数据的图形表示。
 
@@ -27,7 +33,7 @@ ht-degree: 1%
 
    ![](assets/dynamic_report_visualization_1.png)
 
-1. 向面板添加可视化图表后，动态报表会自动检测自由格式表中的数据。 选择可视化图表的设置。
+1. 向面板添加可视化图表后，动态报表会自动检测自由格式表中的数据。 Select可视化图表的设置。
 1. 如果您有多个自由格式表，请在&#x200B;**数据Source设置**&#x200B;窗口中选择要添加到图形中的可用数据源。 单击可视化图表标题旁边的彩色圆点，也可以使用此窗口。
 
    ![](assets/dynamic_report_visualization_2.png)

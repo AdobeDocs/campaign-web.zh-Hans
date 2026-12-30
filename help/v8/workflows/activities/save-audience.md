@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 15%
+source-wordcount: '475'
+ht-degree: 14%
 ---
 # 保存受众 {#save-audience}
 
@@ -27,6 +27,12 @@ ht-degree: 15%
 >id="acw_orchestration_saveaudience_outbound"
 >title="生成出站过渡"
 >abstract="如果您想在&#x200B;**保存受众**&#x200B;活动之后添加过渡，请使用此选项。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何保留工作流填充为可重复使用的受众，选择创建或更新设置，并遵循刷新现有受众中的订阅者以供以后营销活动使用的定期示例。
+
+>[!ENDSHADEBOX]
 
 **保存受众**&#x200B;活动是&#x200B;**定位**&#x200B;活动。 利用此活动，可使用工作流上游计算的群体更新现有受众或创建新受众。 创建的受众将添加到应用程序受众列表中，并可通过&#x200B;**受众**&#x200B;菜单使用。
 
@@ -46,7 +52,7 @@ ht-degree: 15%
 
    * **更新现有受众**：从现有受众列表中选择要更新的&#x200B;**受众**。
 
-1. 选择应用于现有受众的&#x200B;**更新模式**：
+1. Select适用于现有受众的&#x200B;**更新模式**：
 
    * **使用新数据替换受众内容**：所有受众内容都将被替换，旧数据将丢失。 仅保留&#x200B;**保存受众**&#x200B;活动的集客过渡中的数据。 此选项会清除已更新受众的受众类型和定向维度。
 

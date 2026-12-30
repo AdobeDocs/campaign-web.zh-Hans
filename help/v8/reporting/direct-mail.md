@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 19%
+source-wordcount: '743'
+ht-degree: 18%
 ---
 # 外部投放报告 {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取直邮投放概览指标、分析初始目标群体以及解释投放统计信息，以便您了解外部投放的成功消息和错误。
+
+>[!ENDSHADEBOX]
 
 **外部投放报告**&#x200B;提供了特定于外部投放的综合分析和数据。 它包括有关单个交付的绩效、效果和结果的详细信息，并提供完整的概述。
 
@@ -95,7 +101,7 @@ ht-degree: 19%
 >title="投放排除原因"
 >abstract="**排除原因**&#x200B;图表显示了准备投放期间遭到拒绝的邮件的分布情况，并按每项规则进行分类。"
 
-**[!UICONTROL 排除原因]**&#x200B;图形提供了在投放准备期间拒绝消息的原因细目。 此划分按各种规则组织，提供了排除报文的详细因素视图。 有关排除规则的详情，请参见[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hans#email-error-types){_blank}。
+**[!UICONTROL 排除原因]**&#x200B;图形提供了在投放准备期间拒绝消息的原因细目。 此划分按各种规则组织，提供了排除报文的详细因素视图。 有关排除规则的详情，请参见[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){_blank}。
 
 ![排除图按规则显示拒绝消息分布的原因。](assets/direct-mail-delivery-exclusions.png){zoomable="yes"}{align="center" zoomable="yes"}
 

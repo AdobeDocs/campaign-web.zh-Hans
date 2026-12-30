@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 18%
+source-wordcount: '681'
+ht-degree: 17%
 ---
 # 设计提取文件 {#design-direct-mail}
 
@@ -35,6 +35,12 @@ ht-degree: 18%
 >id="acw_directmail_properties_content"
 >title="内容"
 >abstract="在此部分中，指定要在提取文件中显示的列。 完成后，您可以使用&#x200B;**模拟内容**&#x200B;按钮预览提取文件。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置提取文件属性，包括使用数据库属性个性化的文件名及其列，以便该文件包含直邮提供商所需的数据。
+
+>[!ENDSHADEBOX]
 
 要设计直邮投放生成的提取文件的内容，请在投放页面中单击&#x200B;**[!UICONTROL 编辑内容]**&#x200B;按钮，然后配置文件属性和内容。
 

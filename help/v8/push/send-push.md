@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 2%
+source-wordcount: '425'
+ht-degree: 1%
 ---
 # 预览并发送推送投放 {#send-push-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用测试订阅者预览推送通知、发送校样和发送投放，以便查看个性化内容在到达主要受众之前的显示方式。
+
+>[!ENDSHADEBOX]
 
 ## 预览推送通知投放 {#preview-push}
 

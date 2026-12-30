@@ -17,10 +17,10 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
-ht-degree: 27%
+source-wordcount: '2770'
+ht-degree: 26%
 ---
 # 扩充 {#enrichment}
 
@@ -34,6 +34,12 @@ ht-degree: 27%
 >id="acw_orchestration_enrichment"
 >title="扩充活动"
 >abstract="通过&#x200B;**扩充**&#x200B;活动，可以使用来自数据库的附加信息来增强目标数据。 它通常用于分段活动之后的工作流中。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何添加扩充活动、创建工作表与数据库记录之间的链接以及合并外部数据库字段，以便使用有关分段和个性化的其他信息增强目标群体。
+
+>[!ENDSHADEBOX]
 
 **扩充**&#x200B;活动是一个&#x200B;**定位**&#x200B;活动。 它通过来自数据库的附加信息来增强目标数据。 它通常用于分段活动之后的工作流中。
 
@@ -260,7 +266,7 @@ ht-degree: 27%
 在工作流中，如果要使用从投放中的扩充活动中获得的选件，请执行以下步骤：
 
 1. 打开投放活动，然后进入内容版本。 单击&#x200B;**[!UICONTROL 优惠设置]**&#x200B;按钮，然后在下拉列表中选择与您的优惠对应的&#x200B;**[!UICONTROL 优惠空间]**。
-如果您只想查看扩充活动中的优惠，请将&#x200B;**[!UICONTROL 建议]**&#x200B;的数量设置为0，并保存修改。
+如果您只想查看扩充活动中的优惠，请将**[!UICONTROL 建议]**&#x200B;的数量设置为0，并保存修改。
 
    ![](../assets/offers-settings.png)
 

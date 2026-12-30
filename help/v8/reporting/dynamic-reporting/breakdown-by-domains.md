@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # 按域细分{#breakdown-by-domains}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用针对投放错误的广播统计信息以及针对打开、点击和垃圾邮件声明的跟踪统计信息，按收件人域分析电子邮件性能，以了解每个客户域的响应方式。
+
+>[!ENDSHADEBOX]
 
 此报表包含电子邮件投放的受众中表示的每个域的性能数据。 如果是营销活动或项目报表，则性能数据适用于多个受众。 此数据允许您分析每个域在响应特定事件时的行为。 例如，链接显示、阻止列表上的URL等。
 

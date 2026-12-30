@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '682'
 ht-degree: 1%
 ---
 # 审核记录 {#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign Web用户界面中使用[!UICONTROL 审核跟踪]来查看记录的实体更改和修改历史记录，以便您能够查看执行每个操作的人员和时间。
+
+>[!ENDSHADEBOX]
 
 在Adobe Campaign Web用户界面中，**[!UICONTROL 审核跟踪]**&#x200B;功能可让用户完全了解对实例中的重要实体所做的所有修改，通常是对实例的顺利操作产生显着影响的修改。
 
@@ -57,7 +63,7 @@ ht-degree: 1%
 
 * **Source架构审核跟踪**&#x200B;允许您在Campaign v8客户端控制台中监视活动以及最近对架构所做的修改。
 
-  有关架构的详细信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/shemas-forms/schemas)。
+  有关架构的详细信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/shemas-forms/schemas)。
 
 * **工作流审核跟踪**&#x200B;允许您跟踪活动以及对工作流所做的最新更改，包括其当前状态，例如：
 
@@ -74,7 +80,7 @@ ht-degree: 1%
 
 * **选项审核记录**&#x200B;允许您监视活动以及最近对Campaign v8中的选项所做的修改。
 
-  有关选项的更多信息，请参阅此[页面](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options)。
+  有关选项的更多信息，请参阅此[页面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options)。
 
 * **投放审核跟踪**&#x200B;允许您检查投放的活动和上次所做的修改。
 
@@ -86,11 +92,11 @@ ht-degree: 1%
 
 * 通过&#x200B;**投放映射**，您可以监视活动以及最近对Campaign v8中的投放映射所做的修改。
 
-  有关投放映射的详细信息，请参阅此[页面](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/audience/add-profiles/target-mappings)。
+  有关投放映射的详细信息，请参阅此[页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/add-profiles/target-mappings)。
 
 * **Web应用程序**&#x200B;允许您检查Campaign v8中对Web窗体所做的修改，这些修改用于创建具有输入和选择字段的页面，并且可能包含来自数据库的数据。
 
-  有关Web应用程序的详细信息，请参阅此[页面](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/webapps)。
+  有关Web应用程序的详细信息，请参阅此[页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/webapps)。
 
 * **选件**&#x200B;允许您检查活动和对选件所做的最后修改。
 
@@ -98,7 +104,7 @@ ht-degree: 1%
 
 * **操作员**&#x200B;允许您监视活动以及最近在Campaign v8中对操作员进行的修改。
 
-  有关运算符的详细信息，请参阅此[页面](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/offers/interaction-settings/interaction-operators)。
+  有关运算符的详细信息，请参阅此[页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-operators)。
 
 +++
 
@@ -112,7 +118,7 @@ ht-degree: 1%
 
 1. 将打开&#x200B;**[!UICONTROL 审核跟踪]**&#x200B;窗口，其中包含实体列表。 Adobe Campaign Web用户界面审核工作流、选项、投放和架构的创建、编辑和删除操作。
 
-   选择其中一个实体以了解有关上次修改的更多信息。
+   Select其中一个实体，用于了解有关上次修改的更多信息。
 
 1. **[!UICONTROL 审核实体]**&#x200B;窗口提供有关所选实体的详细信息，例如：
 

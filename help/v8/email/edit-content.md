@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 33%
+source-wordcount: '777'
+ht-degree: 32%
 ---
 # 配置电子邮件内容 {#edit-content}
 
@@ -41,6 +41,12 @@ ht-degree: 33%
 >title="编辑跟踪"
 >abstract="默认情况下为投放启用跟踪，这表示将跟踪在邮件内容中包括的所有链接。 您可以从此处禁用该选项。"
 >additional-url="https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/content/email-design/design-content/message-tracking" text="添加链接和跟踪邮件"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从电子邮件投放仪表板配置发件人详细信息和主题行，然后打开Email Designer以构建和设计电子邮件正文，以便您可以从一个位置设置和编辑电子邮件内容。
+
+>[!ENDSHADEBOX]
 
 电子邮件&#x200B;**[!UICONTROL 编辑内容]**&#x200B;屏幕允许您：
 

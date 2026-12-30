@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1215'
+source-wordcount: '1256'
 ht-degree: 13%
 ---
 # 发送校样 {#send-test-deliveries}
@@ -30,6 +30,12 @@ ht-degree: 13%
 >id="acw_deliveries_additional_proof_target"
 >title="其他校样目标"
 >abstract="这些规则只能在客户端控制台中进行更改。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为具有已定义受众的交付准备内容模拟、选择测试配置文件以接收校样，以及替换现有的配置文件数据，以便在联系目标受众之前检测内容或个性化中的错误。
+
+>[!ENDSHADEBOX]
 
 定义消息内容后，您可以通过向测试用户档案发送校样来预览和测试该内容。 如果插入个性化内容，则可以使用测试用户档案数据检查此内容在消息中的显示方式。
 
@@ -52,13 +58,13 @@ ht-degree: 13%
 
    ![模拟电子邮件测试的内容按钮](assets/simulate-test-button-email.png){zoomable="yes"}
 
-1. 选择校样收件人。
+1. Select您的校样收件人。
 
    根据消息渠道，校样可以发送给以下类型的收件人：
 
-   * 对于短信和电子邮件，您可以使用[测试用户档案](#test-profiles)，这些用户档案是数据库中的特定附加收件人。 您还可以使用主目标[&#128279;](#substitution-profiles)模式中的替换，该模式将验证发送到电子邮件测试地址或电话号码，并使用现有配置文件的个性化数据。 这样，您就可以像收件人一样体验消息，从而准确地表示用户档案将收到的内容。
+   * 对于短信和电子邮件，您可以使用[测试用户档案](#test-profiles)，这些用户档案是数据库中的特定附加收件人。 您还可以使用主目标](#substitution-profiles)模式中的[替换，该模式将验证发送到电子邮件测试地址或电话号码，并使用现有配置文件的个性化数据。 这样，您就可以像收件人一样体验消息，从而准确地表示用户档案将收到的内容。
 
-   * 对于推送消息，您可以使用[订阅者](#subscribers)，这些订阅者是添加到数据库中的虚拟订阅者。 它们是在[!DNL Campaign]控制台中创建的。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html?lang=zh-Hans){target="_blank"}以了解详情
+   * 对于推送消息，您可以使用[订阅者](#subscribers)，这些订阅者是添加到数据库中的虚拟订阅者。 它们是在[!DNL Campaign]控制台中创建的。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/test-profiles.html){target="_blank"}以了解详情
 
    下面提供了每种模式的详细配置。
 
@@ -128,7 +134,7 @@ ht-degree: 13%
    >
    >您可以输入任何电子邮件地址或电话号码。 这允许您向任何收件人发送验证，即使他们不是[!DNL Adobe Campaign]的用户。
 
-1. 从为投放定义的目标中选择要用作替换的用户档案。 您还可以让[!DNL Adobe Campaign]从目标中选择一个随机配置文件。 所选用户档案中的用户档案数据将显示在验证中。
+1. 从您为投放定义的目标中Select配置文件以用作替代。 您还可以让[!DNL Adobe Campaign]从目标中选择一个随机配置文件。 所选用户档案中的用户档案数据将显示在验证中。
 
 1. 确认收件人并重复该操作，根据需要添加任意数量的电子邮件地址或电话号码。
 

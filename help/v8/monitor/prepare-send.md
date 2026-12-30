@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '998'
-ht-degree: 33%
+source-wordcount: '1031'
+ht-degree: 32%
 ---
 # 准备并发送您的电子邮件 {#prepare-send}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何准备电子邮件、立即或按计划发送电子邮件、暂停或停止发送以及检查KPI，以便您控制投放执行。
+
+>[!ENDSHADEBOX]
 
 ## 准备发送 {#prepare}
 
@@ -24,7 +30,7 @@ ht-degree: 33%
 
 在投放准备期间，会计算目标群体，并为目标中包含的每个用户档案生成消息内容。 完成准备工作后，即可立即或在安排的日期和时间发送消息。
 
-在[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html?lang=zh-Hans){target="_blank"}中介绍了投放准备期间使用的验证规则。
+在[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/send.html){target="_blank"}中介绍了投放准备期间使用的验证规则。
 
 下面列出了准备发送的主要步骤。
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '676'
-ht-degree: 49%
+source-wordcount: '718'
+ht-degree: 46%
 ---
 # 从头开始设计电子邮件内容 {#create-email-content}
 
@@ -61,6 +61,12 @@ ht-degree: 49%
 >title="定义模板列"
 >abstract="使用电子邮件 Designer，您可以通过定义列结构来轻松定义模板的版面。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中使用拖放结构构建电子邮件布局、自定义其内容组件以及添加个性化字段，以便您能够从头开始设计电子邮件正文并预览结果。
+
+>[!ENDSHADEBOX]
+
 使用电子邮件设计器，您可以轻松定义电子邮件的结构。 通过执行简单的拖放操作来添加和移动结构元素，可在几秒钟内设计电子邮件的正文。
 
 ➡️ [通过观看视频了解此功能](#video)
@@ -81,7 +87,7 @@ ht-degree: 49%
 
    ![在Email Designer中显示结构组件窗格的屏幕截图。](assets/email_designer_structure_components.png){zoomable="yes"}
 
-1. 选择&#x200B;**[!UICONTROL n:n列]**&#x200B;组件以定义您选择的列数（3到10之间）。 通过移动每列底部的箭头来定义每列的宽度。
+1. Select **[!UICONTROL n:n列]**&#x200B;组件以定义您选择的列数（3到10之间）。 通过移动每列底部的箭头来定义每列的宽度。
 
    >[!NOTE]
    >
@@ -121,4 +127,4 @@ ht-degree: 49%
 
 了解如何在电子邮件设计器中导航。 了解如何从头开始构建和设计电子邮件、对电子邮件进行个性化和测试。
 
->[!VIDEO](https://video.tv.adobe.com/v/3453575/?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425867/?quality=12)

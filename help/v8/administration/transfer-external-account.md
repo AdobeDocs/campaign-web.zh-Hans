@@ -15,16 +15,22 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ac71499967647b9e0b51b504669e917c157cf62
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '794'
+source-wordcount: '828'
 ht-degree: 5%
 ---
 # 传输数据外部帐户 {#transfer-external-account}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为Amazon Simple Storage Service (S3)、Azure Blob Storage、SFTP、HTTP和FTP配置传输数据外部帐户，以便您可以使用Adobe Campaign导入或导出数据。
+
+>[!ENDSHADEBOX]
+
 ## Amazon Simple Storage Service (S3) {#amazon-simple-storage-service--s3--external-account}
 
-Amazon Simple Storage Service (S3)连接器可用于将数据导入或导出Adobe Campaign。 它可以在工作流活动中设置。 有关详细信息，请参见[此页面](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}。
+Amazon Simple Storage Service (S3)连接器可用于将数据导入或导出Adobe Campaign。 它可以在工作流活动中设置。 有关详细信息，请参见[此页面](https://experienceleague.adobe.com/en/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}。
 
 ![显示Amazon Simple Storage Service S3外部帐户配置字段的屏幕截图。](assets/external-AWS.png)
 
@@ -54,7 +60,7 @@ Amazon Simple Storage Service (S3)连接器可用于将数据导入或导出Adob
 
 ## Azure Blob Storage {#azure-blob-external-account}
 
-**[!UICONTROL Azure Blob Storage]**&#x200B;外部帐户可用于通过&#x200B;**[!UICONTROL 传输文件]**&#x200B;工作流活动将数据导入或导出到Adobe Campaign。 如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}。
+**[!UICONTROL Azure Blob Storage]**&#x200B;外部帐户可用于通过&#x200B;**[!UICONTROL 传输文件]**&#x200B;工作流活动将数据导入或导出到Adobe Campaign。 如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/en/docs/campaign-web/v8/wf/design-workflows/transfer-file){target=_blank}。
 
 ![显示Azure Blob Storage外部帐户配置字段的屏幕截图。](assets/external-azure.png)
 
@@ -148,7 +154,7 @@ HTTP外部帐户允许您配置和测试对Adobe Campaign外部服务器的访�
 
 * **[!UICONTROL SFTP身份验证类型]**
 
-  选择连接的身份验证类型。 选项包括：
+  Select连接的身份验证类型。 选项包括：
 
   * 密码
   * 公钥
@@ -187,7 +193,7 @@ FTP外部帐户允许您配置和测试对Adobe Campaign外部服务器的访问
 
 * **[!UICONTROL 加密]**
 
-  选择连接的加密类型。 选项包括：
+  Select连接的加密类型。 选项包括：
 
   * 默认情况下
   * POP3 + STARTTLS

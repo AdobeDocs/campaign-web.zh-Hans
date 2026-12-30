@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '805'
-ht-degree: 23%
+source-wordcount: '842'
+ht-degree: 22%
 ---
 # 将产品建议添加到您的消息 {#offers-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将优惠配置为建议并将其插入您的投放，以便您可以直接从Campaign Web UI向收件人展示相关优惠，而无需切换到客户端控制台。
+
+>[!ENDSHADEBOX]
 
 您可以直接从Campaign Web UI将选件添加到投放。 这些选件可从&#x200B;**选件**&#x200B;左侧菜单获得，通过该菜单可访问选件列表。
 
@@ -102,7 +108,7 @@ Adobe Campaign允许您通过在交互过程中向给定联系人建议一个或
 
    ![显示用于打开表达式编辑器的个性化图标的屏幕截图](assets/offer-insert-perso-icon.png){zoomable="yes"}
 
-1. 选择&#x200B;**[!UICONTROL 建议]**&#x200B;菜单。 可用建议会显示在列表中。
+1. Select **[!UICONTROL 建议]**&#x200B;菜单。 可用建议会显示在列表中。
 
    >[!NOTE]
    >
@@ -114,7 +120,7 @@ Adobe Campaign允许您通过在交互过程中向给定联系人建议一个或
 
    >[!NOTE]
    >
-   >可用建议的数目取决于引擎调用的配置方式，其顺序取决于优惠的优先级。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=zh-Hans){target="_blank"}以了解详情。
+   >可用建议的数目取决于引擎调用的配置方式，其顺序取决于优惠的优先级。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}以了解详情。
 
 1. 保存您的更改。
 

@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: bc86048e548df4c551cde273c6100c6b5450fc5b
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 14%
+source-wordcount: '882'
+ht-degree: 13%
 ---
 # 按波次发送 {#send-using-waves}
 
@@ -35,6 +35,12 @@ ht-degree: 14%
 >title="定义每个波次的大小"
 >abstract="您必须输入要添加的所有波次的大小。 输入数值（每个波次的消息数）或百分比 (0-100%)。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过计划相同大小的批次或遵循日历，将电子邮件投放拆分为多个批次，这样您就可以平衡负载，而不是一次发送大量邮件。
+
+>[!ENDSHADEBOX]
+
 要平衡负载，可以将电子邮件投放分为多个批次。 配置批次的数量及其相对于整个投放的比例以及两个批次之间的间隔。
 
 >[!NOTE]
@@ -47,7 +53,7 @@ ht-degree: 14%
 
 1. 浏览到&#x200B;**[!UICONTROL 投放]**&#x200B;部分。
 
-1. 选择&#x200B;**[!UICONTROL 使用多个批次发送]**&#x200B;选项。
+1. 使用多批次发送&#x200B;**[!UICONTROL 选项Select]**。
 
 1. 要配置批次，您可以：
 

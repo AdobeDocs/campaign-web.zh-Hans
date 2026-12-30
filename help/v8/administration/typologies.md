@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
+source-wordcount: '1533'
 ht-degree: 24%
 ---
 # 使用业务规则（类型） {#typologies}
@@ -35,6 +35,12 @@ ht-degree: 24%
 >title="筛选"
 >abstract=" 有两种类型的类型规则可用：<br/><br/>**控制**&#x200B;规则，确保发送前的消息质量和有效性，例如字符显示、SMS 长度、地址格式或 URL 缩短。 <br/><br/>**筛选**&#x200B;规则，根据特定标准（例如年龄、地区、国家、电话号码）排除某些目标受众区段。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用分类对业务规则分组、创建分类和分类规则并将它们应用于消息，以便您可以控制、筛选和监视投放的发送。
+
+>[!ENDSHADEBOX]
+
 ## 关于分类
 
 使用类型，您可以将所有投放中的业务实践标准化。 **分类**&#x200B;是&#x200B;**分类规则**&#x200B;的集合，可让您控制、筛选投放并为其设置优先级。 在准备阶段，符合类型规则中的条件的轮廓将从投放受众中被排除。
@@ -47,7 +53,7 @@ ht-degree: 24%
 
 >[!NOTE]
 >
->**[!UICONTROL 类型规则]**&#x200B;列表显示了迄今为止在Web用户界面或客户端控制台中创建的所有现有规则。 但是，在Web用户界面中只能创建&#x200B;**控件**&#x200B;和&#x200B;**筛选**&#x200B;规则。 要创建其他类型的分类规则，如压力或容量规则，请使用Campaign v8客户端控制台。 [了解如何在客户端控制台中创建类型规则](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
+>**[!UICONTROL 类型规则]**&#x200B;列表显示了迄今为止在Web用户界面或客户端控制台中创建的所有现有规则。 但是，在Web用户界面中只能创建&#x200B;**控件**&#x200B;和&#x200B;**筛选**&#x200B;规则。 要创建其他类型的分类规则，如压力或容量规则，请使用Campaign v8客户端控制台。 [了解如何在客户端控制台中创建类型规则](https://experienceleague.adobe.com/en/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
 
 将分类应用于消息的主要步骤如下：
 
@@ -103,7 +109,7 @@ ht-degree: 24%
 
 >[!NOTE]
 >
->目前，只能从Web用户界面创建&#x200B;**控件**&#x200B;和&#x200B;**筛选**&#x200B;分类规则。 要创建其他类型的规则，请使用客户端控制台。 [了解如何在客户端控制台中创建类型规则](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
+>目前，只能从Web用户界面创建&#x200B;**控件**&#x200B;和&#x200B;**筛选**&#x200B;分类规则。 要创建其他类型的规则，请使用客户端控制台。 [了解如何在客户端控制台中创建类型规则](https://experienceleague.adobe.com/en/docs/campaign/automation/campaign-optimization/campaign-typologies){target="_blank"}
 
 要创建分类规则，请执行以下步骤：
 
@@ -139,13 +145,13 @@ ht-degree: 24%
 
    +++阶段
 
-   指定将在投放生命周期的哪个时间点应用规则。 在&#x200B;**[!UICONTROL 阶段]**&#x200B;下拉列表中选择值：
+   指定将在投放生命周期的哪个时间点应用规则。 Select **[!UICONTROL 阶段]**&#x200B;下拉列表中的值：
 
    * **[!UICONTROL 在定位]**&#x200B;开始时：如果发生错误，则阻止执行个性化步骤。
 
-   * **[!UICONTROL 定位后]**：如果需要了解目标的卷以应用控制规则，请选择此阶段。 例如，**[!UICONTROL 检查校对大小]**&#x200B;控件规则在每个定位阶段之后应用。 如果校样收件人过多，此规则会阻止消息个性化。
+   * **[!UICONTROL 定位后]**：如果需要了解目标的卷以应用控制规则，请在此阶段Select。 例如，**[!UICONTROL 检查校对大小]**&#x200B;控件规则在每个定位阶段之后应用。 如果校样收件人过多，此规则会阻止消息个性化。
 
-   * **[!UICONTROL 在个性化开始时]**：如果控件涉及审批消息个性化，请选择此阶段。 在分析阶段执行消息个性化。
+   * **[!UICONTROL 在个性化开始时]**：如果控件涉及审批消息个性化，则Select此阶段。 在分析阶段执行消息个性化。
 
    * **[!UICONTROL 在分析结束时]**：应用需要完整邮件个性化的检查。
 
@@ -200,7 +206,7 @@ ht-degree: 24%
 
    默认情况下，分类规则顺序设置为50。 调整此值以管理在同一消息处理阶段执行多个相同类型的规则时执行分类规则的顺序。 例如，执行顺序为20的筛选规则在执行顺序为30的筛选规则之前执行。
 
-1. 选择要与规则关联的&#x200B;**[!UICONTROL 渠道]**。
+1. Select要与规则关联的&#x200B;**[!UICONTROL 渠道]**。
 
 您的规则已准备好在分类中引用，以将其应用于消息。
 
@@ -210,11 +216,11 @@ ht-degree: 24%
 
 1. 导航到&#x200B;**[!UICONTROL 分类]**&#x200B;选项卡，并打开要引用规则的分类。
 
-1. 选择&#x200B;**[!UICONTROL 类型规则]**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL 添加规则)]**&#x200B;按钮。
+1. 在&#x200B;**[!UICONTROL 类型规则]**&#x200B;选项卡中Select，然后单击&#x200B;**[!UICONTROL 添加规则)]**&#x200B;按钮。
 
    ![添加类型规则接口](assets/business-rules-reference.png)
 
-1. 选择要与分类关联的一个或多个分类规则并进行确认。
+1. Select一个或多个分类规则以与分类关联并进行确认。
 
    ![保存类型规则界面](assets/business-rules-typology-save.png)
 

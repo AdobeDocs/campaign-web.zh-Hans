@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 创建和发布架构 {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建或扩展架构、定义屏幕版本，以及使用导航条目发布架构更改，以使您的自定义数据与数据库同步，并可在Adobe Campaign中访问。
+
+>[!ENDSHADEBOX]
 
 ## 创建和管理架构 {#create-schemas}
 
@@ -60,8 +66,8 @@ ht-degree: 1%
 
 1. 单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
 
-1. 单击&#x200B;**[!UICONTROL 自定义字段列表]**&#x200B;表上方的省略号图标，然后选择&#x200B;**[!UICONTROL 选择属性]**。
-1. 选择要添加的自定义字段并进行确认。
+1. 单击&#x200B;**[!UICONTROL 自定义字段列表]**&#x200B;表上方的省略号图标，然后选择&#x200B;**[!UICONTROL Select属性]**。
+1. Select要添加和确认的自定义字段。
 
    ![架构创建对话框](assets/schemas-create4.png)
 
@@ -82,7 +88,7 @@ ht-degree: 1%
 
    ![架构发布对话框，显示要应用的更改](assets/schemas-publish1.png)
 
-1. 在列表中选择要同步的架构。
+1. Select，在列表中，选择要同步的架构。
 
    ![架构发布对话框，显示要应用的更改](assets/schemas-publish2.png)
 
@@ -100,7 +106,7 @@ ht-degree: 1%
 1. 导航到&#x200B;**[!UICONTROL 资源管理器]**&#x200B;菜单，然后选择要放置自定义架构的文件夹。
 1. 单击省略号图标，然后单击&#x200B;**[!UICONTROL 新建文件夹]**。
    为自定义架构创建![导航条目](assets/schemas-publish3.png)
-1. 添加标签并在&#x200B;**[!UICONTROL 文件夹类型]**&#x200B;字段中选择您的架构。
+1. 添加标签并在&#x200B;**[!UICONTROL 文件夹类型]**字段中选择您的架构。
    为自定义架构创建![导航条目](assets/schemas-publish5.png)
 1. 自定义架构现在可以从&#x200B;**[!UICONTROL 资源管理器]**&#x200B;视图中访问。
 

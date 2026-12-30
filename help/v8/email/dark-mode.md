@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1519'
-ht-degree: 10%
+source-wordcount: '1557'
+ht-degree: 9%
 ---
 # 管理深色模式内容 {#dark-mode}
 
@@ -48,6 +48,12 @@ ht-degree: 10%
 >id="ac_edition_darkmode_preview"
 >title="切换到深色模式"
 >abstract="切换至深色模式，以预览内容在支持深色模式的电子邮件客户端中的呈现效果。 <br>最终的渲染效果取决于收件人的电子邮件客户端。 请注意，并非所有电子邮件客户端都支持深色模式。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何处理深色模式行为和电子邮件客户端限制，在[!DNL Adobe Campaign]电子邮件Designer中预览默认渲染，以及为支持客户端定义自定义样式，以便在深色模式打开时您的电子邮件保持可读性。
+
+>[!ENDSHADEBOX]
 
 设计电子邮件时，[!DNL Adobe Campaign] [电子邮件Designer](get-started-email-designer.md)允许您切换到&#x200B;**[!UICONTROL 深色模式]**&#x200B;视图。
 
@@ -129,7 +135,7 @@ ht-degree: 10%
 
 * 您可以预览默认深色模式在大多数支持的电子邮件客户端中的呈现方式。 [了解详情](#preview-dark-mode)
 
-* 如果要覆盖支持自定义深色模式[&#128279;](#custom-support)的电子邮件客户端的默认设置，可以为正在编辑的电子邮件定义自定义设置。 [了解详情](#define-custom-dark-mode)
+* 如果要覆盖支持自定义深色模式](#custom-support)的电子邮件客户端[的默认设置，可以为正在编辑的电子邮件定义自定义设置。 [了解详情](#define-custom-dark-mode)
 
 ### 预览默认深色模式 {#preview-dark-mode}
 
@@ -202,7 +208,7 @@ ht-degree: 10%
 
    ![](assets/dark-mode-simulate.png)
 
-1. 选择&#x200B;**[!UICONTROL 渲染电子邮件]**&#x200B;并连接到您的Litmus帐户。 您可以看到各种电子邮件客户端的最终深色模式渲染。 了解有关[电子邮件渲染](../preview-test/email-rendering.md)的更多信息。
+1. Select **[!UICONTROL 渲染电子邮件]**&#x200B;并连接到您的Litmus帐户。 您可以看到各种电子邮件客户端的最终深色模式渲染。 了解有关[电子邮件渲染](../preview-test/email-rendering.md)的更多信息。
 
    >[!WARNING]
    >

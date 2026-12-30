@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 5%
+source-wordcount: '249'
+ht-degree: 4%
 ---
 # Adobe解决方案集成外部帐户 {#integration-external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过定义IMS连接设置、客户端凭据和组织详细信息来配置Adobe Experience Cloud外部帐户，以便您可以使用Adobe ID连接到Adobe Campaign控制台。
+
+>[!ENDSHADEBOX]
 
 根据您选择的Adobe解决方案集成外部帐户的类型，请按照以下步骤配置连接和帐户设置，以便与Adobe服务无缝集成。
 

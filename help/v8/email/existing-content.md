@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '330'
-ht-degree: 26%
+source-wordcount: '370'
+ht-degree: 23%
 ---
 # 导入电子邮件内容 {#existing-content}
 
@@ -22,6 +22,12 @@ ht-degree: 26%
 >id="acw_deliveries_email_import_content"
 >title="使用现有的电子邮件内容"
 >abstract="通过电子邮件 Designer，可导入现有的 HTML 内容。 此内容可以是内含样式表的 HTML 文件，也可以是具有 HTML 文件、样式表 (.css) 和图像的 .zip 文件夹。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将HTML文件或ZIP包导入Email Designer，转换内容以进行编辑，并将生成的电子邮件另存为模板，以便您可以重复使用已拥有的HTML内容。
+
+>[!ENDSHADEBOX]
 
 您可以在电子邮件Designer中导入现有HTML内容。 相关的内容可以是：
 
@@ -66,4 +72,4 @@ ht-degree: 26%
 
 了解如何通过上传HTML创建电子邮件、使其与电子邮件Designer兼容并将其转换为模板。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447042/?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427633/?quality=12)

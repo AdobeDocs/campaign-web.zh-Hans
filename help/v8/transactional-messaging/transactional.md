@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 13%
+source-wordcount: '294'
+ht-degree: 11%
 ---
 # 关于交易型消息传递 {#transactional-messaging}
 
@@ -25,6 +25,12 @@ ht-degree: 13%
 >id="acw_transacmessages"
 >title="交易型消息传递"
 >abstract="交易型消息传递是 Adobe Campaign 中专门用于处理触发消息的模块。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用信息系统中的事件来触发个性化消息，以及在何处查找事务性消息列表、模板和执行历史记录，以便发送通知（如订单确认）。
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!CONTEXTUALHELP]

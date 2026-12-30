@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '531'
+source-wordcount: '564'
 ht-degree: 3%
 ---
 # 访问和配置架构 {#access}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign中浏览架构、检查其概述和数据库记录并打开屏幕定义，以便您可以自定义架构数据在界面中的显示方式。
+
+>[!ENDSHADEBOX]
 
 可从&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 架构]**&#x200B;菜单访问架构。
 
@@ -54,7 +60,7 @@ ht-degree: 3%
 
    ![架构列表屏幕显示可用的架构和筛选器](assets/schemas-list2.png)
 
-1. 选择列表中的架构名称以将其打开，然后单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
+1. Select列表中的架构名称以将其打开，然后单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
 
    ![架构列表屏幕显示可用的架构和筛选器](assets/schemas-list3.png)
 
@@ -70,4 +76,4 @@ ht-degree: 3%
 * [添加收藏集列表](schemas-collection-lists.md) — 添加收藏集列表以在配置文件屏幕中显示相关数据。
 * [控制对数据的操作](schemas-action-data.md) — 限制自定义架构的创建、编辑和删除操作。
 
-对于支持左侧导航中一个或多个条目的架构，如&#x200B;**nms:delivery**&#x200B;或&#x200B;**xtk:workflow**，屏幕定义还显示&#x200B;**[!UICONTROL 侧导航访问]**&#x200B;部分。 选中与菜单项对应的&#x200B;**[!UICONTROL 删除]**&#x200B;的菜单访问权限复选框，以在左侧导航中隐藏该实例，适用于该实例上的所有用户，无论其个人访问权限如何。 某些架构支持多个菜单条目：例如，**nms:delivery**&#x200B;由&#x200B;**[!UICONTROL 投放]**&#x200B;和&#x200B;**[!UICONTROL 事务性消息]**&#x200B;条目共享，因此会为每个条目显示一个复选框。
+对于支持左侧导航中一个或多个条目的架构，如&#x200B;**nms:delivery**&#x200B;或&#x200B;**xtk:workflow**，屏幕定义还显示&#x200B;**[!UICONTROL 侧导航访问]**&#x200B;部分。 Select与菜单项对应的&#x200B;**[!UICONTROL 删除]**&#x200B;菜单访问权限复选框，可在左侧导航中隐藏该复选框，适用于实例上的所有用户，无论其个人访问权限如何。 某些架构支持多个菜单条目：例如，**nms:delivery**&#x200B;由&#x200B;**[!UICONTROL 投放]**&#x200B;和&#x200B;**[!UICONTROL 事务性消息]**&#x200B;条目共享，因此会为每个条目显示一个复选框。

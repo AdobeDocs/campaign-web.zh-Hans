@@ -24,12 +24,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1032'
 ht-degree: 1%
 ---
 # 个性化您的品牌 {#brands-personalize}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在[!UICONTROL 关于品牌]中定义您的品牌标识，如何在[!UICONTROL 书写样式]中建立语言标准，以及如何指定图像和颜色的可视化准则，以使您的内容在各个渠道之间保持一致。
+
+>[!ENDSHADEBOX]
 
 要创建全面的品牌套件以确保所有内容和渠道的一致性，请配置以下四个选项卡，每个选项卡侧重于品牌标识的不同方面：
 
@@ -110,7 +116,7 @@ ht-degree: 1%
       <td>不要过度承诺产品功能。</td>
     </tr>
     <tr>
-      <td>标语用法</td>
+      <td>标语使用</td>
       <td>在所有数字营销资源上的徽标下放置标语。</td>
       <td>请勿修改或翻译标语。</td>
     </tr>
@@ -256,13 +262,13 @@ ht-degree: 1%
 
 1. 设置指南、例外或排除项后，单击&#x200B;**[!UICONTROL 添加]**。
 
-1. 要添加显示正确用法的图像，请选择&#x200B;**[!UICONTROL 示例]**&#x200B;并单击&#x200B;**[!UICONTROL 选择图像]**。 您还可以添加显示不正确用法的图像作为排除示例。
+1. 要添加显示正确用法的图像，请选择&#x200B;**[!UICONTROL 示例]**&#x200B;并单击&#x200B;**[!UICONTROL Select图像]**。 您还可以添加显示不正确用法的图像作为排除示例。
 
    ![添加图像作为示例](assets/brands-13.png)
 
-1. 选择一个要更新或删除的准则或排除项。
+1. Select更新或删除的指南或排除项之一。
 
-1. 选择一个指南或排除项以更新它。 单击![潜水图像替换文本](assets/do-not-localize/Smock_Delete_18_N.svg "删除")图标以将其删除。
+1. Select是您的指南或排除项之一，可用于对其进行更新。 单击![潜水图像替换文本](assets/do-not-localize/Smock_Delete_18_N.svg "删除")图标以将其删除。
 
    ![删除排除项或指南](assets/brands-14.png)
 

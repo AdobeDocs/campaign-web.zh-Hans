@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '442'
+source-wordcount: '477'
 ht-degree: 1%
 ---
 # 使用自定义表单 {#custom-forms}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建和发布自定义架构、配置其屏幕定义以及添加导航条目，以便您可以从Web用户界面在自定义架构中创建、编辑和浏览记录。
+
+>[!ENDSHADEBOX]
 
 自定义表单是数据输入界面，允许您直接从Web用户界面管理自定义架构中的记录。 每个自定义表单对应于特定的自定义架构，并提供列表视图以浏览记录，并提供详细信息视图以创建、编辑和删除记录。
 

@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 30%
+source-wordcount: '1280'
+ht-degree: 29%
 ---
 # 锁定电子邮件模板中的内容 {#lock-content-email-templates}
 
@@ -63,6 +63,12 @@ ht-degree: 30%
 >id="ajo_email_locking_read_only"
 >title="只读"
 >abstract="此内容处于只读模式，不能被修改。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中启用内容锁定、锁定结构和组件以及识别锁定的内容，以便防止在模板中进行无意编辑或删除操作，同时保持所选区域可编辑。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您通过锁定整个模板或特定结构和组件来锁定电子邮件模板中的内容。 这样可防止意外编辑或删除，让您更好地控制模板自定义，并提高电子邮件营销活动的效率和可靠性。
 <!--
@@ -136,7 +142,7 @@ Adobe Campaign允许您通过锁定整个模板或特定结构和组件来锁定
 
 要在模板中锁定结构，请执行以下操作：
 
-1. 选择要锁定的结构。
+1. Select要锁定的结构。
 
 1. 在&#x200B;**[!UICONTROL 锁定类型]**&#x200B;下拉列表中，选择&#x200B;**[!UICONTROL 锁定]**。
 
@@ -148,7 +154,7 @@ Adobe Campaign允许您通过锁定整个模板或特定结构和组件来锁定
 
 锁定结构后，无法再复制内容组件或片段或将其添加到其中。 缺省情况下，锁定结构内的所有元件也被锁定。 要使组件在锁定的结构中可编辑，请执行以下操作：
 
-1. 选择要解锁的组件。
+1. Select要解锁的组件。
 
 1. 打开&#x200B;**[!UICONTROL 使用特定锁定]**&#x200B;选项。
 
@@ -165,7 +171,7 @@ Adobe Campaign允许您通过锁定整个模板或特定结构和组件来锁定
 
 要在结构内锁定特定组件，请执行以下操作：
 
-1. 选择该组件并在右窗格中启用&#x200B;**[!UICONTROL 使用特定锁定]**&#x200B;选项。
+1. Select该组件并在右窗格中启用&#x200B;**[!UICONTROL 使用特定锁定]**&#x200B;选项。
 
 1. 从&#x200B;**[!UICONTROL 锁定类型]**&#x200B;下拉列表中选择首选锁定选项：
 
@@ -225,5 +231,5 @@ TO REPLACE WITH VIDEO FOR CAMPAIGN IF/WHEN CREATED
 
 Learn how to lock content in email templates.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451617?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451591?quality=12)
 -->

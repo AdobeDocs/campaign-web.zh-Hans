@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '554'
 ht-degree: 3%
 ---
 # 创建和管理生成式模型 {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在[!UICONTROL 生成模型]选项卡中管理内置的自定义Firefly和第三方图像生成模型并添加自定义模型，以便您能够扩展AI图像创建选项并改进品牌一致性。
+
+>[!ENDSHADEBOX]
 
 通过内置模型、自定义Firefly模型和第三方图像生成提供商扩展您的AI图像创建功能，以满足您的特定需求并改善品牌一致性。
 
@@ -35,7 +41,7 @@ ht-degree: 3%
 - 由Gemini 2.5 Flash支持的&#x200B;**[!UICONTROL 合作伙伴模型]**&#x200B;提供了针对特定用例的专门功能。
 - **[!UICONTROL 自定义模型]**&#x200B;是在您自己的资产上训练并由您的组织添加的特定于品牌的模型。
 
-  在[Adobe Firefly文档](https://helpx.adobe.com/cn/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)中了解有关&#x200B;**[!UICONTROL 自定义模型]**&#x200B;的更多信息
+  在[Adobe Firefly文档](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)中了解有关&#x200B;**[!UICONTROL 自定义模型]**&#x200B;的更多信息
 
 配置完毕后，即可在内容中创建图像时选择任何创成模型。 [了解有关生成图像的更多信息](generative-image.md)。
 
@@ -73,7 +79,7 @@ ht-degree: 3%
 
 通过创建自定义Firefly模型提供程序，您可以将AI功能扩展到默认模型之外，并确保生成的内容始终反映您品牌独特的美学和要求。
 
-➡️ [了解如何训练您的自定义模型](https://helpx.adobe.com/cn/firefly/web/work-with-enterprise-features/train-custom-models/train-firefly-custom-models.html)
+➡️ [了解如何训练您的自定义模型](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/train-firefly-custom-models.html)
 
 1. 从&#x200B;**[!UICONTROL 品牌]**&#x200B;菜单中，访问&#x200B;**[!UICONTROL 生成模型]**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL 添加模型]**。
 
@@ -83,7 +89,7 @@ ht-degree: 3%
 
 1. 输入您的&#x200B;**[!UICONTROL 模型ID]**。
 
-   要查找Firefly模型ID，请访问Firefly网站并导航到经过训练的模型。 发布后，可在模型的“管理”部分中找到唯一标识符。 有关详细信息，请参阅[Firefly自定义模型文档](https://helpx.adobe.com/cn/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html)。
+   要查找Firefly模型ID，请访问Firefly网站并导航到经过训练的模型。 发布后，可在模型的“管理”部分中找到唯一标识符。 有关详细信息，请参阅[Firefly自定义模型文档](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html)。
 
    ![](assets/gen-model-manage-5.png){zoomable="yes"}
 

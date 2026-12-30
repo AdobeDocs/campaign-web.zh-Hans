@@ -20,12 +20,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '397'
-ht-degree: 19%
+source-wordcount: '440'
+ht-degree: 17%
 ---
 # 镜像页面 {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过插入镜像页面个性化块的内置链接来添加电子邮件的在线版本，以及Adobe Campaign如何控制镜像页面的生成，以便在出现呈现问题时收件人仍可以查看邮件。
+
+>[!ENDSHADEBOX]
 
 镜像页面是电子邮件的在线版本。 在电子邮件营销中，最佳做法是添加指向镜像页面的链接。 例如，如果用户在收件箱中查看电子邮件时遇到渲染问题或图像损坏，则可以访问电子邮件的镜像页面。 出于无障碍原因或鼓励社交共享的原因，还建议提供在线版本。
 
@@ -39,7 +45,7 @@ Adobe Campaign生成的镜像页面包含所有个性化数据。
 
 要在电子邮件中添加指向镜像页面的链接，请执行以下步骤：
 
-1. 选择一个元素（文本或图像），然后单击上下文工具栏中的&#x200B;**[!UICONTROL 插入链接]**。
+1. Select元素（文本或图像），然后单击上下文工具栏中的&#x200B;**[!UICONTROL 插入链接]**。
 
    ![显示“插入链接”选项的上下文工具栏](assets/message-tracking-mirror-page.png){zoomable="yes"}
 

@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 4%
+source-wordcount: '124'
+ht-degree: 3%
 ---
 # 投放吞吐量{#delivery-throughput}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过重试增益读取每小时消息处理卷和[!UICONTROL 前5个投放]，以便解释Campaign和Adobe Campaign Enhanced MTA之间的吞吐速度。
+
+>[!ENDSHADEBOX]
 
 此报表包含与一个或多个发送的投放吞吐量相关的数据。 它提供：
 

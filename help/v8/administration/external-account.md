@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '674'
+source-wordcount: '710'
 ht-degree: 2%
 ---
 # Campaign特定的外部帐户 {#external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过填写连接字段来配置退回邮件(POP3)、路由和执行实例外部帐户，以便您的Adobe Campaign环境可以接收退回邮件并与其实例进行通信。
+
+>[!ENDSHADEBOX]
 
 按照以下步骤操作，根据您选择的外部帐户类型配置帐户设置。
 
@@ -40,7 +46,7 @@ ht-degree: 2%
   * POP3不安全（默认使用端口110）。
   * POP3在SSL上安全（默认使用端口995）。
 
-* **[!UICONTROL 功能]** — 选择&#x200B;**[!UICONTROL 入站电子邮件]**&#x200B;配置接收入站电子邮件的帐户或选择&#x200B;**[!UICONTROL SOAP路由器]**&#x200B;处理SOAP请求。
+* **[!UICONTROL 功能]** - Select **[!UICONTROL 入站电子邮件]**，用于配置帐户以接收传入电子邮件，或者&#x200B;**[!UICONTROL SOAP路由器]**，用于处理SOAP请求。
 
 >[!IMPORTANT]
 >
@@ -74,11 +80,11 @@ ht-degree: 2%
 
 1. 创建外部帐户。 [了解详情](create-external-account.md)
 
-1. 选择&#x200B;**[!UICONTROL 路由]**&#x200B;类型。
+1. Select **[!UICONTROL 路由]**&#x200B;类型。
 
    ![显示路由外部帐户类型选择的屏幕截图。](assets/external-account-routing.png){zoomable="yes"}
 
-1. 选择所需的渠道并单击&#x200B;**[!UICONTROL 创建]**。
+1. Select所需的渠道，然后单击&#x200B;**[!UICONTROL 创建]**。
 
 1. 在外部帐户&#x200B;**[!UICONTROL 详细信息]**&#x200B;部分中，**[!UICONTROL 外部]**&#x200B;默认被选为&#x200B;**[!UICONTROL 传递模式]**。
 
@@ -110,6 +116,6 @@ ht-degree: 2%
 
 * **[!UICONTROL 方法]** — 在Web服务或联合数据访问(FDA)之间进行选择。
 
-  对于FDA，选择您的FDA帐户。 请注意，与外部系统的Campaign连接仅限于高级用户，并且只能从客户端控制台中使用。 [了解详情](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/connect/fda#_blank)
+  对于FDA，选择您的FDA帐户。 请注意，与外部系统的Campaign连接仅限于高级用户，并且只能从客户端控制台中使用。 [了解详情](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/fda#_blank)
 
 * **[!UICONTROL 创建存档工作流]** — 对于在消息中心中注册的每个执行实例，无论您拥有一个还是多个实例，请为与该执行实例关联的每个外部帐户创建单独的存档工作流。

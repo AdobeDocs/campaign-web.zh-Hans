@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '918'
-ht-degree: 10%
+source-wordcount: '952'
+ht-degree: 9%
 ---
 # 管理目标映射 {#target-mappings}
 
@@ -30,6 +30,12 @@ ht-degree: 10%
 >id="acw_targetmapping_list"
 >title="目标映射 "
 >abstract="目标映射"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用将通信渠道链接到收件人数据的目标映射、检查现有映射以及创建新映射，以便您可以定位符合您需求的群体。
+
+>[!ENDSHADEBOX]
 
 ## 关于目标映射 {#about}
 
@@ -39,7 +45,7 @@ ht-degree: 10%
 
 ![目标映射列表屏幕显示可用的映射](assets/target-mappings-list.png)
 
-有关Adobe Campaign提供的内置目标映射的详细信息，请参阅[Campaign v8客户端控制台文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html?lang=zh-Hans){target="_blank"}。
+有关Adobe Campaign提供的内置目标映射的详细信息，请参阅[Campaign v8客户端控制台文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html){target="_blank"}。
 
 ## 创建一个目标映射 {#create-mapping}
 
@@ -76,7 +82,7 @@ ht-degree: 10%
    然后，您可以：
 
    * 将现有订阅者应用程序的&#x200B;**[!UICONTROL 架构]**&#x200B;字段留空。 Adobe Campaign会根据收件人模板自动为您生成所需的存储架构。 您可以使用&#x200B;**[!UICONTROL 指定其他字段]**&#x200B;将自定义字段添加到生成的架构。
-   * 选择现有的订户应用程序架构。 在这种情况下，**[!UICONTROL 指定其他字段]**&#x200B;被禁用，因为架构已存在，并且根据所选架构自动填充&#x200B;**[!UICONTROL 筛选维度]**&#x200B;和&#x200B;**[!UICONTROL 定向维度]**&#x200B;字段。
+   * Select现有订阅服务器应用程序架构。 在这种情况下，**[!UICONTROL 指定其他字段]**&#x200B;被禁用，因为架构已存在，并且根据所选架构自动填充&#x200B;**[!UICONTROL 筛选维度]**&#x200B;和&#x200B;**[!UICONTROL 定向维度]**&#x200B;字段。
 
    移动设备目标映射始终使用其自己的专用存储架构，并且排除日志单独存储。 以下&#x200B;**[!UICONTROL 存储]**&#x200B;部分中描述的&#x200B;**[!UICONTROL 排除项]**&#x200B;选项不适用于移动设备目标映射。
 
@@ -84,9 +90,9 @@ ht-degree: 10%
    >
    >架构后缀不能包含空格。
 
-1. 选择目标群体。 您可以：
+1. Select目标人群。 您可以：
 
-   * **[!UICONTROL 直接使用定向维度]**：从可用维度列表中选择直接定向的维度。
+   * **[!UICONTROL 直接使用定向维度]**：从可用维度列表中Select要直接定向的维度。
    * **[!UICONTROL 使用链接的数据]**：从定向维度（例如订阅）开始，然后切换到要定向的定向维度（例如收件人）。
 
    ![目标映射属性屏幕显示填充选项](assets/target-mappings-properties.png)
@@ -131,7 +137,7 @@ ht-degree: 10%
 
     * **[!UICONTROL 将排除项和消息存储在同一个表中]**
     * **[!UICONTROL 仅存储邮件]**：不存储排除项。
-    * **[!UICONTROL 将排除项和消息存储在单独的表中]**：选择要在&#x200B;**[!UICONTROL 拒绝架构]**&#x200B;字段中存储排除日志的架构。
+    * **[!UICONTROL 将排除项和消息存储在单独的表中]**： Select该架构用于在&#x200B;**[!UICONTROL 拒绝架构]**&#x200B;字段中存储排除日志。
 
   * **[!UICONTROL 跟踪日志]**：选择存储跟踪日志和默认流量源的位置。
   * **[!UICONTROL 附加字段]**：指定要存储在投放日志中的附加字段列表。 这些字段可以永久存储有关目标的单个成员（例如`recipient/@firstName`）的信息或存储工作流期间计算的附加数据（例如`[targetData/@offeCode]`）。

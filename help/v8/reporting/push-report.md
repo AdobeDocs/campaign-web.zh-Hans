@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '579'
-ht-degree: 39%
+source-wordcount: '611'
+ht-degree: 37%
 ---
 # 推送投放报告 {#push-report}
 
@@ -27,6 +27,12 @@ ht-degree: 39%
 >id="acw_delivery_reporting_sending_push"
 >title="报告发送"
 >abstract="利用报告中的&#x200B;**发送**&#x200B;选项卡，可深入洞察访客与投放之间的交互及访客可能遇到的任何潜在错误。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取推送投放概览量度、分析目标群体以及解释总体统计信息，以便您可以跟踪单个投放的成功通知、错误和隔离。
+
+>[!ENDSHADEBOX]
 
 **推送投放报告**&#x200B;提供了推送渠道的全面概述，提供了广泛的见解和特定数据。 它提供关于每次投放的表现、效果和结果的全面信息。
 
@@ -96,7 +102,7 @@ ht-degree: 39%
 >title="推送排除项"
 >abstract="**排除项**&#x200B;图表显示阻止（从目标轮廓中排除的）用户轮廓接收消息的各种原因。"
 
-**[!UICONTROL 排除项]**&#x200B;图表显示阻止（从目标轮廓中排除的）用户轮廓接收消息的各种原因。 有关排除规则的详情，请参见[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hans#push-error-types){_blank}。
+**[!UICONTROL 排除项]**&#x200B;图表显示阻止（从目标轮廓中排除的）用户轮廓接收消息的各种原因。 有关排除规则的详情，请参见[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#push-error-types){_blank}。
 
 ![此屏幕快照显示排除项图形和表，其中显示阻止排除的用户配置文件接收消息的原因。](assets/reporting_push_6.png){zoomable="yes"}
 

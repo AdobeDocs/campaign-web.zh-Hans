@@ -10,9 +10,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
+source-wordcount: '1208'
 ht-degree: 10%
 ---
 # 创建内容试验 {#content-experiment}
@@ -21,6 +21,12 @@ ht-degree: 10%
 >id="acw_deliveries_email_content_experiment"
 >title="内容试验"
 >abstract="内容试验可定义多个 A/B 测试投放变体，以衡量哪一个最适合您的目标受众。 您可以变化投放内容、主题或发件人，以测试不同的版本，确定哪个变体能产生最佳结果。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign Web中创建电子邮件内容试验、配置受众分配和获胜策略以及定义内容处理，以便衡量哪个变体对目标受众的效果最佳。
+
+>[!ENDSHADEBOX]
 
 ## 关于内容实验 {#about-content-experiment}
 
@@ -70,7 +76,7 @@ ht-degree: 10%
 
 ### 获胜策略 {#winning-strategy}
 
-选择将用于确定入选变量的量度：
+Select用于确定入选变量的量度：
 
 * **[!UICONTROL 最佳打开率]**（默认）：电子邮件打开次数百分比最高的变体入选
 * **[!UICONTROL 最佳点进率]**：电子邮件中点击百分比最高的变体获胜
@@ -131,7 +137,7 @@ ht-degree: 10%
 
 1. 试验运行后，监控投放仪表板中显示的不同量度。
 
-在试验运行时，您可以单击&#x200B;**[!UICONTROL 停止发送]**&#x200B;以结束试验。 您还可以决定通过单击&#x200B;**[!UICONTROL 选择并发送给入选者]**，在试验结束前手动发送。
+在试验运行时，您可以单击&#x200B;**[!UICONTROL 停止发送]**&#x200B;以结束试验。 您还可以决定通过单击&#x200B;**[!UICONTROL Select并发送给入选者]**，在试验结束前手动发送。
 
 >[!NOTE]
 >

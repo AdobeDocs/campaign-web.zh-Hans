@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 11%
+source-wordcount: '516'
+ht-degree: 10%
 ---
 # 更新数据 {#update-data}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何选择操作类型、标识目标记录以及定义字段和条件，然后查看用于管理重复项的高级选项，以便对数据库中的数据执行批量更新。
+
+>[!ENDSHADEBOX]
 
 **更新数据**&#x200B;活动是&#x200B;**数据管理**&#x200B;活动。 它允许您对数据库中的字段执行批量更新。 您可以通过多个选项自定义数据更新。
 

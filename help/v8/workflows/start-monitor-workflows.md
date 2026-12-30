@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '583'
+source-wordcount: '618'
 ht-degree: 5%
 ---
 # 启动和监测工作流 {#start-monitor}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从其画布启动工作流、检查由过渡承载的数据并监视活动执行指示器，然后检查日志、任务和执行命令以遵循工作流的运行方式。
+
+>[!ENDSHADEBOX]
 
 在创建工作流并设计要在画布中执行的任务后，您可以启动工作流并监控其执行方式。
 

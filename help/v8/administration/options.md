@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '592'
+source-wordcount: '623'
 ht-degree: 4%
 ---
 # 配置[!DNL Campaign]选项 {#options}
@@ -33,6 +33,12 @@ ht-degree: 4%
 >title="创建选项"
 >abstract="创建选项"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问和筛选[!DNL Campaign]技术选项、创建自定义选项以及限制用于投放的发件人电子邮件地址，以便您可以根据自己的要求定制应用程序。
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign Web包括技术选项，可让您更具体地配置应用程序。 其中有些选项是内置的，而其他选项可以根据需要手动添加。
 
 >[!IMPORTANT]
@@ -46,7 +52,7 @@ Adobe Campaign Web包括技术选项，可让您更具体地配置应用程序�
 [在“管理”/“选项”菜单中显示的选项列表]
 
 >[!NOTE]
->尽管选项菜单在Adobe Campaign控制台和Web用户界面中的位置不同，但该列表是相同的，其操作方式与镜像类似。 有关可用选项的更多详细信息，请参阅[Campaign v7文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options){target="_blank"}中的选项列表。
+>尽管选项菜单在Adobe Campaign控制台和Web用户界面中的位置不同，但该列表是相同的，其操作方式与镜像类似。 有关可用选项的更多详细信息，请参阅[Campaign v7文档](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options){target="_blank"}中的选项列表。
 
 从选项列表中，您可以：
 

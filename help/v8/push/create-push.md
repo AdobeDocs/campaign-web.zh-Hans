@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 32%
+source-wordcount: '815'
+ht-degree: 30%
 ---
 # 创建推送通知投放 {#create-push}
 
@@ -28,6 +28,12 @@ ht-degree: 32%
 >id="acw_deliveries_push_properties"
 >title="推送投放属性"
 >abstract="定义您的推送投放属性。 输入推送的标签并使用&#x200B;**其他选项**&#x200B;配置内部名称、投放文件夹和代码。 您还可以输入自定义描述。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建独立的推送传递、配置其设置、选择受众、定义内容和计划发送，以便在适当的时间通知您的移动应用程序用户。
+
+>[!ENDSHADEBOX]
 
 您可以创建独立的推送通知投放，也可以在活动工作流的上下文中创建推送通知。 以下步骤详细介绍了独立（一次性）推送投放的过程。 如果您在营销活动工作流的上下文中工作，有关创建步骤的详情，请参阅[此部分](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow)。
 
@@ -75,7 +81,7 @@ ht-degree: 32%
 
    ![显示推送投放受众选择的屏幕截图](assets/push_create_2.png){zoomable="yes"}
 
-1. 选择现有受众，或创建自己的受众，以优化推送投放的目标群体。 对于推送通知，默认[目标维度](../audience/about-recipients.md#targeting-dimensions)为链接到收件人表的&#x200B;**订阅者应用程序** (nms:appSubscriptionRcp)。
+1. Select现有受众或创建您自己的受众，以优化推送投放的目标群体。 对于推送通知，默认[目标维度](../audience/about-recipients.md#targeting-dimensions)为链接到收件人表的&#x200B;**订阅者应用程序** (nms:appSubscriptionRcp)。
 
    了解如何在[此页面](../audience/add-audience.md)中选择现有受众。
 

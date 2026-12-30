@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '717'
+source-wordcount: '753'
 ht-degree: 11%
 ---
 # 增量查询 {#incremental-query}
@@ -35,6 +35,12 @@ ht-degree: 11%
 >id="acw_orchestration_incrementalquery_processeddata"
 >title="增量查询处理后的数据"
 >abstract="增量查询处理后的数据"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何仅使用排定的增量查询执行来定位新记录，这些执行会排除较早的结果、配置活动并遵循每周新闻稿订阅示例，以避免两次访问相同的配置文件。
+
+>[!ENDSHADEBOX]
 
 **增量查询**&#x200B;活动是&#x200B;**定位**&#x200B;活动，允许您按计划查询数据库。 每次执行此活动时，都会排除先前执行得出的结果。 这使您能够仅定向新元素。
 

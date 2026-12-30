@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '483'
 ht-degree: 3%
 ---
 # 添加自定义过滤器 {#custom-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在列表筛选器窗格中选择架构属性作为快速访问字段并限制链接类型自定义筛选器的值，以便用户更快地查找记录。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL 清单列表配置]** > **[!UICONTROL 自定义筛选器]**&#x200B;部分允许您选择在架构列表视图的[筛选器窗格](../query/filter.md)中，在&#x200B;**[!UICONTROL 高级筛选器]**&#x200B;规则生成器上方将哪些属性显示为快速访问字段。
 
@@ -24,13 +30,13 @@ ht-degree: 3%
 
 1. 浏览到&#x200B;**[!UICONTROL 架构]**&#x200B;菜单，并使用筛选器找到可编辑的架构。
 
-1. 选择列表中的架构名称以将其打开，然后单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
+1. Select列表中的架构名称以将其打开，然后单击架构详细信息视图中的&#x200B;**[!UICONTROL 屏幕版本]**&#x200B;按钮以访问屏幕定义。
 
-1. 转到&#x200B;**[!UICONTROL 清单列表配置]**&#x200B;部分，单击&#x200B;**[!UICONTROL 自定义筛选器]**&#x200B;表上方的省略号图标，然后选择&#x200B;**[!UICONTROL 选择属性]**。
+1. 转到&#x200B;**[!UICONTROL 清单列表配置]**&#x200B;部分并单击&#x200B;**[!UICONTROL 自定义筛选器]**&#x200B;表上方的省略号图标，然后选择&#x200B;**[!UICONTROL Select属性]**。
 
    ![自定义筛选器选择](assets/schemas-custom-filters1.png)
 
-1. 选择一个或多个属性并进行确认。
+1. Select一个或多个属性，然后进行确认。
 
    您可以选择：
 

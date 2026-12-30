@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '894'
 ht-degree: 1%
 ---
 # CRM 外部帐户 {#external-crm}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用其身份验证和连接设置配置Microsoft Dynamics CRM和Salesforce外部帐户，以便您可以将Adobe Campaign连接到外部CRM系统。
+
+>[!ENDSHADEBOX]
 
 使用外部CRM类型帐户将Adobe Campaign与第三方数据库连接。
 
@@ -84,7 +90,7 @@ Microsoft Dynamics CRM外部帐户允许您将Campaign实例连接到Microsoft D
 
    ![显示Microsoft Dynamics CRM外部帐户配置字段的屏幕截图。](assets/crm-microsoft-2.png)
 
-1. 选择要检索的Microsoft CRM表，或通过指定&#x200B;**[!UICONTROL 表标签]**&#x200B;和&#x200B;**[!UICONTROL 表内部名称]**&#x200B;添加远程表，然后启用&#x200B;**[!UICONTROL 选定项]**&#x200B;切换开关。
+1. Select要检索的Microsoft CRM表，或通过指定&#x200B;**[!UICONTROL 表标签]**&#x200B;和&#x200B;**[!UICONTROL 表内部名称]**&#x200B;来添加远程表，然后启用&#x200B;**[!UICONTROL 选定项]**&#x200B;切换。
 
    单击&#x200B;**[!UICONTROL 下一步]**。
 
@@ -102,7 +108,7 @@ Microsoft Dynamics CRM外部帐户允许您将Campaign实例连接到Microsoft D
 
    ![显示Microsoft CRM CRM外部帐户配置字段的屏幕截图。](assets/crm-microsoft-4.png)
 
-1. 选择与Microsoft CRM枚举匹配的Adobe Campaign枚举。
+1. Select与Microsoft CRM枚举匹配的Adobe Campaign枚举。
 
    要将Adobe Campaign值替换为Microsoft CRM值，请启用&#x200B;**[!UICONTROL 替换]**&#x200B;选项。
 
@@ -134,7 +140,7 @@ Microsoft Dynamics CRM外部帐户允许您将Campaign实例连接到Microsoft D
 
    ![显示Salesforce CRM外部帐户配置字段的屏幕截图。](assets/crm-salesforce-3.png)
 
-1. 选择要检索的Salesforce表，或通过输入&#x200B;**[!UICONTROL 表标签]**&#x200B;和&#x200B;**[!UICONTROL 表内部名称]**&#x200B;添加远程表，然后启用&#x200B;**[!UICONTROL 选定项]**&#x200B;切换开关。
+1. Select要检索的Salesforce表，或通过输入&#x200B;**[!UICONTROL 表标签]**&#x200B;和&#x200B;**[!UICONTROL 表内部名称]**&#x200B;添加远程表，然后启用&#x200B;**[!UICONTROL 选定项]**&#x200B;切换。
 
    单击&#x200B;**[!UICONTROL 下一步]**。
 
@@ -144,7 +150,7 @@ Microsoft Dynamics CRM外部帐户允许您将Campaign实例连接到Microsoft D
 
    然后，单击&#x200B;**[!UICONTROL 下一步]**&#x200B;从Salesforce检索&#x200B;**潜在客户**&#x200B;和&#x200B;**联系人**&#x200B;的Web链接。
 
-1. 选择要导出到Salesforce Web链接列表的链接。
+1. Select包含要导出到Salesforce web链接列表的链接。
 
 1. 按照屏幕上的说明将Adobe Campaign Web用户界面中的&#x200B;**营销历史记录**&#x200B;和&#x200B;**订阅管理**&#x200B;页面插入到Salesforce CRM中。
 
@@ -154,7 +160,7 @@ Microsoft Dynamics CRM外部帐户允许您将Campaign实例连接到Microsoft D
 
    ![显示Salesforce CRM外部帐户配置字段的屏幕截图。](assets/crm-salesforce-4.png)
 
-1. 选择与Adobe Campaign枚举匹配的Salesforce枚举。
+1. Select与Salesforce枚举匹配的Adobe Campaign枚举。
 
    要将Adobe Campaign值替换为Salesforce值，请启用&#x200B;**[!UICONTROL 替换]**&#x200B;选项。
 

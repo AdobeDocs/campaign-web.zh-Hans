@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '161'
-ht-degree: 26%
+source-wordcount: '199'
+ht-degree: 21%
 ---
 # 在表达式编辑器中添加表达式片段 {#expression}
 
@@ -25,6 +25,12 @@ ht-degree: 26%
 >id="acw_fragments_list"
 >title="片段"
 >abstract="当前沙盒中创建的所有表情片段都显示在此列表中。 要使用片段，请单击 + 按钮将片段 ID 添加到编辑器中。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从[!UICONTROL 片段]菜单中选择表达式片段，将其ID插入到您的内容中，并了解如何在[!UICONTROL 草稿]投放之间同步编辑，以便使用该片段的每个投放都保持最新。
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 

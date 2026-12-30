@@ -11,16 +11,22 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 35%
+source-wordcount: '178'
+ht-degree: 28%
 ---
 # 添加内联样式属性 {#adding-inline-styling-attributes}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中选择电子邮件组件、修改其内联属性值，以及通过[!UICONTROL 样式]选项卡中的[!UICONTROL 高级]添加与CSS兼容的属性，以便您可以自定义该特定元素。
+
+>[!ENDSHADEBOX]
+
 在电子邮件Designer界面中，当您选择元素并在右侧窗格中显示其设置时，您可以自定义该特定元素的内联属性及其值。
 
-1. 直接在内容中选择组件，或使用可在左窗格中找到的&#x200B;**[!UICONTROL 导航树]**。
+1. 直接在您的内容中Select组件，或者使用可在左窗格中找到的&#x200B;**[!UICONTROL 导航树]**。
 
 1. 从&#x200B;**[!UICONTROL 样式]**&#x200B;选项卡中，单击&#x200B;**[!UICONTROL 高级]**&#x200B;下拉列表。
 

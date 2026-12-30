@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2205'
+source-wordcount: '2246'
 ht-degree: 36%
 ---
 # 编辑表达式 {#expression}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何从自定义查询条件打开表达式编辑器，使用数据库属性和值构建表达式，以及使用帮助程序函数进行计算和数据处理，以便编写高级规则以执行特定查询。
+
+>[!ENDSHADEBOX]
 
 编辑表达式需要手动输入条件以形成规则。 此模式允许您使用高级函数，这些函数允许您处理用于执行特定查询（如处理日期、字符串、数字字段和排序）的值。
 
@@ -38,7 +44,7 @@ ht-degree: 36%
 
 | 从&#x200B;**属性**&#x200B;字段访问 | 从&#x200B;**值**&#x200B;字段访问 |
 | --- | --- |
-| 属性字段![&#128279;](assets/expression-editor-attribute.png){zoomable="yes"}{width="200" align="center" zoomable="yes"}的|![表达式编辑器  值字段](assets/edit-expression.png){zoomable="yes"}{width="200" align="center" zoomable="yes"}的表达式编辑器 |
+| 属性字段](assets/expression-editor-attribute.png){zoomable="yes"}{width="200" align="center" zoomable="yes"}的![表达式编辑器 | 值字段](assets/edit-expression.png){zoomable="yes"}{width="200" align="center" zoomable="yes"}的![表达式编辑器 |
 
 表达式编辑器提供：
 
@@ -261,7 +267,7 @@ ht-degree: 36%
 <td>MonthsOld（&lt;日期&gt;）</td>
 </tr>
 <tr>
-<td><strong>Oldest</strong></td>
+<td><strong>最早</strong></td>
 <td>返回范围内最早的日期</td>
 <td>Oldest（&lt;日期，日期&gt;）</td>
 </tr>

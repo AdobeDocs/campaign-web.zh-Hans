@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 16%
+source-wordcount: '482'
+ht-degree: 15%
 ---
 # 品牌策略入门 {#branding-gs}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign中集中管理品牌标识，设置子域和投放模板，以及查看兼容性说明，以便在邮件中展示一致的品牌形象。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -36,7 +42,7 @@ ht-degree: 16%
 
 您可以在Campaign中添加组织的新实体，或创建必须在其他子域下发送的新类型电子邮件。 要执行此操作，请按照以下步骤进行：
 
-1. **配置新子域** — 对于Adobe要使用的任何新子域，第一步是对其进行配置。 您可以通过[Campaign控制面板](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/subdomains-branding.html?lang=zh-Hans)或联系您的Adobe技术联系人来执行此操作。 在此页面[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/ac-domain-name-setup)中了解有关子域配置的更多信息。
+1. **配置新子域** — 对于Adobe要使用的任何新子域，第一步是对其进行配置。 您可以通过[Campaign控制面板](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/subdomains-branding.html?lang=zh-Hans)或联系您的Adobe技术联系人来执行此操作。 在此页面](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/ac-domain-name-setup)中了解有关子域配置[的更多信息。
 
    >[!NOTE]
    >
@@ -48,7 +54,7 @@ ht-degree: 16%
 
 ## 兼容性说明 {#compatibility-note}
 
-新的集中式品牌推广模型与客户端控制台中以前使用的[旧版品牌](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/additional-configurations.html?lang=zh-Hans#configuring-multibranding){target="_blank"}配置不兼容。
+新的集中式品牌推广模型与客户端控制台中以前使用的[旧版品牌](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/additional-configurations.html#configuring-multibranding){target="_blank"}配置不兼容。
 
 在旧式方法中，客户通过扩展extAccount表单并使用&#x200B;**品牌**&#x200B;选项卡实施品牌。
 

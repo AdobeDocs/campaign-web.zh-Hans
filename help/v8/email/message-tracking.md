@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 21%
+source-wordcount: '610'
+ht-degree: 20%
 ---
 # 添加链接和跟踪邮件 {#tracking}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用Email Designer将链接插入到您的电子邮件内容中，查看[!UICONTROL 链接]窗格中的跟踪URL，并调整单个链接的跟踪设置，以便您可以监视收件人的行为。
+
+>[!ENDSHADEBOX]
 
 使用电子邮件Designer向您的内容添加链接并跟踪发送的消息，从而允许您监控收件人的行为。
 
@@ -30,7 +36,7 @@ ht-degree: 21%
 
 要在电子邮件内容中插入链接，请执行以下步骤：
 
-1. 选择一个元素，然后单击上下文工具栏中的&#x200B;**[!UICONTROL 插入链接]**。
+1. Select一个元素，然后单击上下文工具栏中的&#x200B;**[!UICONTROL 插入链接]**。
 
 1. 选择要创建的链接类型：
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '242'
-ht-degree: 24%
+source-wordcount: '277'
+ht-degree: 21%
 ---
 # 持续投放 {#continuous-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用连续投放将收件人添加到单个现有投放并选择投放模板，以便发送和跟踪日志保持与一个投放实例关联，从而简化报告。
+
+>[!ENDSHADEBOX]
 
 **连续投放**&#x200B;活动允许您向现有投放添加新收件人。 此类投放无需每次都创建新投放，更适用于按需发送的小规模提醒或通知，可提升效率。
 
@@ -39,7 +45,7 @@ ht-degree: 24%
 
    * **[!UICONTROL 由入站事件指定]**：目标来自入站过渡（来自上游活动，如生成受众或增量查询）。 这是最常见的选项。
 
-   * 在投放模板&#x200B;**中指定**：目标在模板本身中定义。
+   * 在投放模板&#x200B;]**中指定**[!UICONTROL ：目标在模板本身中定义。
 
    * **[!UICONTROL 在输入事件中指定的文件]**：目标是通过工作流传递的文件提供的。
 

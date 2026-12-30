@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 51%
+source-wordcount: '219'
+ht-degree: 42%
 ---
 # 分叉 {#fork}
 
@@ -27,6 +27,12 @@ ht-degree: 51%
 >id="acw_orchestration_fork_transitions"
 >title="分叉活动过渡"
 >abstract="默认情况下，使用&#x200B;**分叉**&#x200B;活动创建两个过渡。 单击&#x200B;**添加过渡**&#x200B;按钮以定义其他叫客过渡并输入其标签。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“分支”活动创建并发工作流分支，添加和标记出站过渡，并遵循示例运行查询或并发发送电子邮件和短信以并行执行任务。
+
+>[!ENDSHADEBOX]
 
 **分叉**&#x200B;活动是一种&#x200B;**流量控制**&#x200B;活动。 通过使用该功能，可创建叫客过渡以同时启动多个活动。
 

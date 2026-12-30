@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 13%
+source-wordcount: '431'
+ht-degree: 12%
 ---
 # 更改数据源 {#change-data-source}
 
@@ -23,13 +23,19 @@ ht-degree: 13%
 >title="更改数据源"
 >abstract="使用&#x200B;**更改数据源**&#x200B;活动，可为工作流的工作表选择不同的数据源。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“更改”数据源处理其他数据库中的工作流工作表、配置活动以及遵循一个以VIP客户为目标的示例来管理您数据库中的数据。
+
+>[!ENDSHADEBOX]
+
 **更改数据源**&#x200B;活动是&#x200B;**定位**&#x200B;活动。 此活动允许您更改工作流工作表使用的数据源。 通过允许您跨不同数据库管理数据并提高性能，这提供了更大的灵活性。
 
 在工作流中，通过过渡从一个活动传输到另一个活动的数据存储在临时&#x200B;**工作表**&#x200B;中。 默认情况下，工作表是在与处理数据的源相同的数据库中创建的。 例如，在查询存储在云数据库上的“用户档案”表时，会在同一云数据库上创建一个工作表。
 
 在某些情况下，当前数据库中没有数据，或者数据不够有效，无法执行单一操作。 因此，您可能需要通过添加&#x200B;**[!UICONTROL 更改数据源]**&#x200B;活动，强制工作流使用其他数据库来执行此类操作。
 
-有关Campaign架构的详细信息，请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/config/architecture/architecture.html?lang=zh-Hans)。
+有关Campaign架构的详细信息，请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/config/architecture/architecture.html)。
 
 >[!IMPORTANT]
 >

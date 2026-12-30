@@ -16,9 +16,9 @@ feature_v2:
 subfeature_v2:
   - id: cfc95e9b-b035-4403-a6a9-b27a8a053a37
     internal-label: PI
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '587'
+source-wordcount: '623'
 ht-degree: 12%
 ---
 # 目标选择与过滤维度 {#targeting-dimensions}
@@ -27,6 +27,12 @@ ht-degree: 12%
 >id="acw_orchestration_build_audience_dimension"
 >title="选择定位维度"
 >abstract="通过定位维度，可定义操作面向的群体：收件人、合同受益人、操作人员、订阅者等。 默认情况下，对于电子邮件和 SMS，目标是在收件人内置表中进行选择的。 对于推送通知，默认目标维度是订阅者应用程序。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用定位维度来定义工作流活动处理的群体，以及如何使用筛选维度来应用相关数据的标准，以便在不更改目标群体的情况下优化查询。
+
+>[!ENDSHADEBOX]
 
 定位维度（也称为目标映射）是操作处理的数据类型。 它定义目标群体，例如用户档案、合同受益人、运营商或订阅者。 利用筛选维度，您可以通过引用相关标准将筛选器应用到目标群体，而无需更改主要定向维度。
 
@@ -54,7 +60,7 @@ ht-degree: 12%
 | 外部文件 | 通过包含所有必需信息的文件投放 | 无链接架构，未输入目标 |
 | 订阅者应用程序 | 订阅应用程序的配置文件 | nms:appSubscriptionRcp |
 
-此外，根据特定需求创建新的目标映射。 仅从客户端控制台执行此操作。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html?lang=zh-Hans#new-mapping){target="_blank"}以了解详情。
+此外，根据特定需求创建新的目标映射。 仅从客户端控制台执行此操作。 请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/audience/add-profiles/target-mappings.html#new-mapping){target="_blank"}以了解详情。
 
 ## 过滤维度 {#filtering}
 

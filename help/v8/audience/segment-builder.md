@@ -3,12 +3,18 @@ audience: end-user
 title: 使用Campaign规则生成器构建受众
 description: 了解如何使用规则生成器
 exl-id: 167ad4ce-3760-413c-9949-9649245766e3
-source-git-commit: 8de6db4dc4aa20cfb72a9e9c997f4348fccb2c39
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 24%
+source-wordcount: '658'
+ht-degree: 23%
 ---
 # 使用规则生成器 {#segment-builder}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用规则生成器调色板、画布和规则属性窗格筛选数据库数据并构建受众，以便定义投放所定向的群体。
+
+>[!ENDSHADEBOX]
 
 通过规则生成器，您可以通过筛选数据库中包含的数据，定义投放所定向的群体。 使用它可通过&#x200B;**[!UICONTROL 构建受众]**&#x200B;活动从工作流构建受众，或在创建投放以创建一次性受众时直接构建受众。
 
@@ -47,7 +53,7 @@ ht-degree: 24%
 * **代码视图**：显示SQL中受众的基于代码的版本。
 * **显示高级属性**：选中此选项可查看左侧面板中属性的完整列表，包括节点、分组、1-1链接和1-N链接。
 * **计算**：更新并显示查询所定向的用户档案数。
-* **选择或保存筛选器**：使用预定义筛选器筛选查询，或将查询另存为新的筛选器以供将来重用。 [了解如何使用预定义过滤器](../get-started/predefined-filters.md)。
+* **Select或保存筛选器**：使用预定义筛选器筛选查询，或将查询另存为新的筛选器以供将来重用。 [了解如何使用预定义过滤器](../get-started/predefined-filters.md)。
 
   >[!IMPORTANT]
   >

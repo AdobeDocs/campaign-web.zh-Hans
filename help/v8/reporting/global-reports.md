@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 43%
+source-wordcount: '422'
+ht-degree: 40%
 ---
 # 全局报告入门 {#global-report-gs}
 
@@ -30,6 +30,12 @@ ht-degree: 43%
 >id="acw_campaign_reporting_global_report"
 >title="全局报告"
 >abstract="全局报告为分析营销活动绩效提供了强大而有效的方法。 这些报告提供了活动中每个渠道的关键流量和参与量度的综合视图。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从[!UICONTROL 报表]访问功能板并查看合并的渠道量度，然后按时间范围、文件夹或查询规则过滤报表数据，以将分析集中在重要内容上。
+
+>[!ENDSHADEBOX]
 
 **全局报告**&#x200B;作为一种有效的工具，提供您的营销活动实例中每个渠道的流量和参与情况量度的综合性总体概述。 这些报告由各种小组件组成，每个小组件都提供您的营销活动或投放效果的一个独特视角。
 

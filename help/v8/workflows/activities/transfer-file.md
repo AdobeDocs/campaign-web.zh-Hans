@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1266'
-ht-degree: 27%
+source-wordcount: '1301'
+ht-degree: 26%
 ---
 # 传输文件 {#transfer-file}
 
@@ -48,6 +48,12 @@ ht-degree: 27%
 >title="转移文件源"
 >abstract="输入所需的文件名。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择文件传输协议和操作、定义远程服务器目标和配置文件历史记录，然后查看高级选项和错误管理以可靠地接收或发送文件。
+
+>[!ENDSHADEBOX]
+
 **传输文件**&#x200B;活动是&#x200B;**数据管理**&#x200B;活动。 它允许您接收或发送文件、测试文件是否存在或列出服务器上的文件。 使用的协议可以是服务器到服务器协议，也可以是 HTTP 协议。
 
 >[!NOTE]
@@ -63,7 +69,7 @@ ht-degree: 27%
    * 对于HTTP协议，选择&#x200B;**[!UICONTROL Web下载]**。 这样，您可以执行GET或POST操作，以通过显式URL、外部帐户或Adobe Campaign实例下载文件。
    * 对于其他服务器到服务器协议和相关操作，请选择&#x200B;**[!UICONTROL 文件传输]**。
 
-1. 选择要对活动执行的操作。 可用操作取决于您选择的传输类型。 展开以下部分以获取更多信息。
+1. Select要对该活动执行的操作。 可用操作取决于您选择的传输类型。 展开以下部分以获取更多信息。
 
    +++可用于&#x200B;**文件传输**&#x200B;类型活动的操作
 

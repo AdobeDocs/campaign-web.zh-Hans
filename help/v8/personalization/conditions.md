@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1072'
-ht-degree: 6%
+source-wordcount: '1115'
+ht-degree: 5%
 ---
 # 构建条件内容 {#add-conditions}
 
@@ -40,6 +40,12 @@ ht-degree: 6%
 >id="acw_conditional_content"
 >title="添加条件内容"
 >abstract="配置条件内容字段以根据收件人的轮廓数据创建高级动态个性化内容。 当满足特定条件时，将替换消息内容中的文本块、链接、主题行和/或图像。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用配置文件数据来驱动条件内容，在表达式编辑器中创建基于语言的条件，以及使用专用生成器定义电子邮件内容变体，以便每个收件人自动查看与其相关的文本块和图像。
+
+>[!ENDSHADEBOX]
 
 ## 条件内容入门 {#gs}
 

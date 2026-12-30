@@ -14,9 +14,9 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1018'
+source-wordcount: '1053'
 ht-degree: 15%
 ---
 # 创建受众 {#create-audiences}
@@ -25,6 +25,12 @@ ht-degree: 15%
 >id="acw_audiences_list"
 >title="受众"
 >abstract="在此页面中，您可以访问工作流或独立投放中可定位的所有受众列表。 单击&#x200B;**创建**，在可视化画布中创建新的受众。<br/><br/>除了从头开始创建简单受众之外，还可利用工作流活动细化受众。 例如，您可以将多个受众合并为单个受众、用外部属性充实受众，或根据所选择的规则将其划分为多个受众。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在可视画布中创建受众、审查自定义操作员组的权限以及通过工作流活动构建第一个受众，以便在工作流或投放中定位用户档案。
+
+>[!ENDSHADEBOX]
 
 <!--
 [!CONTEXTUALHELP]
@@ -118,4 +124,4 @@ Campaign Web允许您在可视化工作流画布中创建新受众。 除了从�
 
 了解如何构建和管理受众、如何为投放选择受众，以及如何定义对照组。
 
->[!VIDEO](https://video.tv.adobe.com/v/3453212?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425861?quality=12)

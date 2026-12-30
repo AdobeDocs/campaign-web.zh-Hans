@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '692'
+source-wordcount: '735'
 ht-degree: 10%
 ---
 # 为电子邮件内容添加自定义 CSS {#email-metadata}
@@ -48,6 +48,12 @@ ht-degree: 10%
 >title="输入您的自定义 CSS"
 >abstract="为了实现更高的灵活性和对内容外观的精细控制，您可以在 Email Designer 中直接添加自定义 CSS，从而应用高级且具体的样式设置。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Email Designer中为电子邮件内容定义自定义CSS，检查您的CSS是否有效，并了解如何将全局样式插入到HTML中，以便您可以将高级和特定的样式应用于电子邮件。
+
+>[!ENDSHADEBOX]
+
 在设计电子邮件时，您可以直接在[电子邮件Designer](get-started-email-designer.md)中添加自己的自定义CSS。 此功能使您能够应用高级和特定的样式，从而更灵活、更好地控制您的内容外观。
 
 ## 定义自定义CSS {#define-custom-css}
@@ -56,9 +62,9 @@ ht-degree: 10%
 
 1. 通过添加至少一个[组件](content-components.md)，确保在电子邮件Designer中定义了一些内容。
 
-1. 从左侧的&#x200B;**[!UICONTROL 导航树]**&#x200B;或右窗格顶部选择&#x200B;**[!UICONTROL 正文]**。 **[!UICONTROL CSS样式]**&#x200B;部分将显示在右侧。
+1. 从左侧的&#x200B;**[!UICONTROL 导航树]**&#x200B;或右窗格顶部的Select **[!UICONTROL 正文]**。 **[!UICONTROL CSS样式]**&#x200B;部分将显示在右侧。
 
-   ![选择“添加自定义CSS”按钮](assets/email-body-css-styles.png){width="85%"}
+   ![Select“添加自定义CSS”按钮](assets/email-body-css-styles.png){width="85%"}
 
    >[!NOTE]
    >
@@ -76,7 +82,7 @@ ht-degree: 10%
 
 1. 保存自定义CSS并检查自定义CSS是否正确应用于您的内容。 如果不是这种情况，请查看[疑难解答](#troubleshooting)部分。
 
-   ![选择“添加自定义CSS”按钮](assets/email-body-custom-css-applied.png){width="85%"}
+   ![Select“添加自定义CSS”按钮](assets/email-body-custom-css-applied.png){width="85%"}
 
 1. 如果删除所有内容，则该部分将消失，并且之前定义的自定义CSS将不再应用。
 

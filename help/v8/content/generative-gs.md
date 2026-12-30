@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 22%
+source-wordcount: '968'
+ht-degree: 21%
 ---
 # 使用“生成内容” {#generative-gs}
 
@@ -36,6 +36,12 @@ ht-degree: 22%
 >title="Adobe 生成式 AI 条款"
 >abstract="能否访问此功能取决于您是否同意遵守 Adobe Experience Cloud 生成式 AI 用户指南。 请检查此功能产生的任何输出是否准确，并确保它适合您的用例。"
 >additional-url="https://www.adobe.com/cn/legal/licenses-terms/adobe-gen-ai-user-guidelines.html" text="Adobe 生成式 AI 用户准则"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置访问Adobe Campaign Web中的“生成内容”所需的权限、应用其护栏和限制以及使用其功能，以便能够以多种语言快速生成有影响力的内容。
+
+>[!ENDSHADEBOX]
 
 >[!INFO]
 >
@@ -116,7 +122,7 @@ ht-degree: 22%
 * 使用[内置电子邮件模板](../content/create-email-templates.md)、品牌特定模板或自定义模板通过AI创建电子邮件内容。 建议使用最多包含8至10个图像的电子邮件模板。
 * 在选择变体时，使用拇指上移、拇指下移或标记图标报告任何有问题的输出。
 * 您对生成内容的使用受Adobe Experience Cloud创作AI用户指南的约束。 [了解详情](https://www.adobe.com/cn/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html)。
-* 作为Adobe在媒体创建中使用创作AI工具时实现透明化承诺的一部分，Adobe在下载或导出内容或项目时应用Content Credentials，其中包含Firefly生成的资源。 [了解详情](https://helpx.adobe.com/cn/firefly/using/content-credentials.html)。
+* 作为Adobe在媒体创建中使用创作AI工具时实现透明化承诺的一部分，Adobe在下载或导出内容或项目时应用Content Credentials，其中包含Firefly生成的资源。 [了解详情](https://helpx.adobe.com/firefly/using/content-credentials.html)。
 
 以下限制适用于在Adobe Campaign Web中生成内容：
 

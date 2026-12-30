@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '201'
-ht-degree: 33%
+source-wordcount: '234'
+ht-degree: 28%
 ---
 # 动态报告快速入门 {#about-dynamic-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从营销活动或投放访问动态报告，以及如何使用模板或自定义报告，以便您可以使用用户档案维度和电子邮件参与数据探索营销活动效果。
+
+>[!ENDSHADEBOX]
 
 动态报告提供完全可自定义的实时报告。 它增加了对轮廓数据的访问，除打开数和点击数等功能性电子邮件营销活动数据外，还支持按轮廓维度（如性别、城市和年龄）进行人口统计分析。 通过拖放界面，您可以浏览数据，确定电子邮件活动针对最重要的客户细分执行情况，并衡量其对收件人的影响。
 

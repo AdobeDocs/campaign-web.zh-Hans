@@ -9,9 +9,9 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '723'
+source-wordcount: '759'
 ht-degree: 8%
 ---
 # 审批 {#approval}
@@ -20,6 +20,12 @@ ht-degree: 8%
 >id="acw_orchestration_approval"
 >title="审批活动"
 >abstract="**审批**&#x200B;活动需要操作员参与。 将任务分配给组或单个操作员，自定义通知标题和消息，并将可选答案定义为输出分支。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何遵循审批流程、分配操作员或组以及自定义通知消息，然后定义应答分支和可选过期时间，以便您的工作流可以对每个回复做出反应。
+
+>[!ENDSHADEBOX]
 
 **审批**&#x200B;工作流活动允许您向组或个人操作员分配任务，自定义通知电子邮件标题和消息，并将可能的答案（例如“是/否”）定义为输出分支。
 
@@ -75,7 +81,7 @@ ht-degree: 8%
 
 1. 定义发送给被分派人的通知的&#x200B;**[!UICONTROL 消息]**。
 
-这两个字段都支持个性化：单击个性化图标可插入事件变量，例如已回复&#x200B;**的**&#x200B;操作员以及可在工作流中的其他位置重复使用的&#x200B;**[!UICONTROL 响应]**。
+这两个字段都支持个性化：单击个性化图标可插入事件变量，例如已回复&#x200B;]**的**[!UICONTROL &#x200B;操作员以及可在工作流中的其他位置重复使用的&#x200B;**[!UICONTROL 响应]**。
 
 ![显示消息个性化的屏幕截图](../assets/workflow-approval2bis.png){zoomable="yes"}
 
@@ -110,7 +116,7 @@ ht-degree: 8%
 
 您可以为同一审批任务定义多个过期时间。
 
-然后，您可以启动工作流。 一旦被分派人回复，工作流就会继续通过与其答案匹配的过渡。 [了解更多](#process)
+然后，您可以启动工作流。 一旦被分派人回复，工作流就会继续通过与其答案匹配的过渡。 [了解更多信息](#process)
 
 ## 相关主题 {#related}
 

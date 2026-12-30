@@ -13,14 +13,20 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '94'
+source-wordcount: '130'
 ht-degree: 0%
 ---
 # Hadoop外部帐户 {#external-hadoop}
 
-Hadoop外部帐户允许您将Campaign实例连接到Hadoop外部数据库。 您可以在[Campaign V7控制台文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/configure-fda/config-databases/configure-fda-hadoop){target=_blank}中了解有关Hadoop的更多信息。
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过指定Hadoop存储服务器的URL和帐户名称来配置Hadoop外部帐户，以便将Campaign实例连接到外部Hadoop数据库。
+
+>[!ENDSHADEBOX]
+
+Hadoop外部帐户允许您将Campaign实例连接到Hadoop外部数据库。 您可以在[Campaign V7控制台文档](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/configure-fda/config-databases/configure-fda-hadoop){target=_blank}中了解有关Hadoop的更多信息。
 
 ![显示Hadoop外部帐户配置的屏幕截图。](assets/external-hadoop.png)
 

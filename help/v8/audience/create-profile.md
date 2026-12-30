@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 45%
+source-wordcount: '639'
+ht-degree: 43%
 ---
 # 创建轮廓 {#profiles}
 
@@ -52,6 +52,12 @@ ht-degree: 45%
 >title="其他"
 >abstract="本节提供额外的内置属性。 要修改任何信息，请直接在相应字段中进行更改，然后单击屏幕右上角的&#x200B;**保存**&#x200B;按钮。"
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Campaign Web中添加用户档案，方法是输入基本详细信息、联系信息和邮政地址，然后保存记录，以便该用户档案存储在数据库中并可供以后编辑。
+
+>[!ENDSHADEBOX]
+
 要创建配置文件，请执行以下步骤：
 
 1. 导航到&#x200B;**[!UICONTROL 客户管理]** > **[!UICONTROL 配置文件]**，然后单击屏幕右上角的&#x200B;**[!UICONTROL 创建配置文件]**&#x200B;按钮。
@@ -66,8 +72,8 @@ ht-degree: 45%
    | **联系信息** | 用户档案的联系信息，如电子邮件地址或电话号码。 |
    | **地址** | 用户档案的邮政地址。 此部分还提供地址质量的评估。 如果指定了“姓氏”、“城市”和“邮政编码”字段，则会将用户档案的地址视为有效。 |
    | **帐户详细信息** | 用户档案帐户的信息，如状态或帐号。 |
-   | **不再联系** | 配置文件的联系人首选项。 当选取这些选项中的任何一个选项时，配置文件都会处于阻止列表中。<br/>例如，如果收件人点击了新闻稿中的退订链接，此信息将添加到联系人数据中。 此类收件人不再位于所选渠道中。 请参阅[Adobe Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/quarantines.html?lang=zh-Hans){target="_blank"}以了解有关隔离管理的更多信息 |
-   | **自定义字段** | 如果自定义字段已配置，则会显示在此部分中。 自定义字段是通过Adobe Campaign控制台添加到&#x200B;**[!UICONTROL 配置文件]**&#x200B;架构的其他属性。 请参阅[Adobe Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema.html?lang=zh-Hans){target="_blank"}以了解详情 |
+   | **不再联系** | 配置文件的联系人首选项。 当选取这些选项中的任何一个选项时，配置文件都会处于阻止列表中。<br/>例如，如果收件人点击了新闻稿中的退订链接，此信息将添加到联系人数据中。 此类收件人不再位于所选渠道中。 请参阅[Adobe Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/quarantines.html){target="_blank"}以了解有关隔离管理的更多信息 |
+   | **自定义字段** | 如果自定义字段已配置，则会显示在此部分中。 自定义字段是通过Adobe Campaign控制台添加到&#x200B;**[!UICONTROL 配置文件]**&#x200B;架构的其他属性。 请参阅[Adobe Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/developer/shemas-forms/extend-schema.html){target="_blank"}以了解详情 |
    | **其他** | 其他内置属性。 |
 
 1. 配置配置文件后，单击&#x200B;**[!UICONTROL 创建]**&#x200B;以将其保存到数据库中。

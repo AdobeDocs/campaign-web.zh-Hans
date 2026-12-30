@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 24%
+source-wordcount: '410'
+ht-degree: 22%
 ---
 # 营销活动报告入门 {#campaign-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从[!UICONTROL 营销活动]打开营销活动功能板并按渠道浏览报表数据，然后按选定的投放、时间范围、文件夹或查询规则过滤结果，以集中您的分析。
+
+>[!ENDSHADEBOX]
 
 **营销活动报告**&#x200B;提供&#x200B;**营销活动**&#x200B;的全面概述，其中纳入了所包含不同投放的全部相关信息。 这些报表提供了每个渠道每次投放性能的详细分析，包括成功率、受众参与度和其他关键量度。 它们可帮助您评估活动的整体效率和影响。
 

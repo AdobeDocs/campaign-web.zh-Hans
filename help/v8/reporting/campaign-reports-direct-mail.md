@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 19%
+source-wordcount: '609'
+ht-degree: 18%
 ---
 # 外部投放渠道的营销活动报告 {#campaign-reports-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过投放概览量度、初始受众统计和执行结果分析直邮营销活动效果，以及如何对呼叫中心和自定义外部渠道重用同一报告。
+
+>[!ENDSHADEBOX]
 
 每个营销活动报告都分为不同的小组件，其中详细说明了营销活动的成功和错误。 对于外部投放渠道，报告和量度详述如下。 在[此页面](campaign-reports.md)中了解如何访问您的营销活动报告。
 

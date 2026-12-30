@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '694'
 ht-degree: 4%
 ---
 # 对内容进行个性化设置 {#add-personalization}
@@ -38,6 +38,12 @@ ht-degree: 4%
 >id="acw_personalization_editor_add_current_date"
 >title="添加当前日期"
 >abstract="此菜单提供与日期格式相关的功能，您可以利用这些功能来个性化您的内容。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用表达式编辑器将用户档案数据插入投放内容，遵循个性化标记语法，并使用投放变量，以便您可以针对个别收件人定制消息并提高参与度。
+
+>[!ENDSHADEBOX]
 
 投放内容的Personalization是一项关键功能，它允许您为各个收件人定制消息，从而使通信更具有相关性和吸引力。
 
@@ -72,7 +78,7 @@ Personalization标记遵循特定语法： `<%= table.field %>`。 例如，要�
    | 菜单 | 说明 |
    |------|-------------|
    | ![订阅者应用程序菜单图标](assets/do-not-localize/perso-subscribers-menu.png){zoomable="yes"} | **[!UICONTROL 订阅者应用程序]**&#x200B;菜单列出了与应用程序的订阅者相关的字段，例如使用的终端或操作系统。 *此菜单仅适用于推送通知。* |
-   | ![收件人菜单图标](assets/do-not-localize/perso-recipients-menu.png){zoomable="yes"} | **[!UICONTROL 收件人]**&#x200B;菜单列出了在收件人表中定义的字段，如收件人的姓名、年龄或地址。 当从外部文件[&#128279;](../audience/file-audience.md)上载独立电子邮件投放的联系人时，此菜单列出输入文件中所有可用的字段。 |
+   | ![收件人菜单图标](assets/do-not-localize/perso-recipients-menu.png){zoomable="yes"} | **[!UICONTROL 收件人]**&#x200B;菜单列出了在收件人表中定义的字段，如收件人的姓名、年龄或地址。 当从外部文件](../audience/file-audience.md)上载独立电子邮件投放的联系人时[，此菜单列出输入文件中所有可用的字段。 |
    | ![消息菜单图标](assets/do-not-localize/perso-message-menu.png){zoomable="yes"} | **[!UICONTROL 消息]**&#x200B;菜单列出了与投放日志相关的字段，包括跨所有渠道发送到收件人或设备的所有消息，如与给定收件人的上次事件的日期。 |
    | ![传递菜单图标](assets/do-not-localize/perso-delivery-menu.png){zoomable="yes"} | **[!UICONTROL 投放]**&#x200B;菜单列出了与执行投放所需的参数相关的字段，如投放渠道或标签。 |
 

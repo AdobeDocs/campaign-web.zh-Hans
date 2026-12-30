@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
+source-wordcount: '1723'
 ht-degree: 25%
 ---
 # 电子邮件渠道的全局报告 {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在渠道级别分析电子邮件投放摘要，审查投放吞吐量，以及按错误类型和域调查无法投放项，以便您可以跨营销活动和投放评估结果。
+
+>[!ENDSHADEBOX]
 
 全局报告在渠道级别为用户提供流量和参与量度的全面概述。
 
@@ -115,7 +121,7 @@ ht-degree: 25%
 
 排除项图表和表说明了阻止从目标用户档案排除的用户用户档案接收消息的原因。
 
-电子邮件错误类型列在[Adobe Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html?lang=zh-Hans#email-error-types){target="_blank"}中。
+电子邮件错误类型列在[Adobe Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/failures/delivery-failures.html#email-error-types){target="_blank"}中。
 
 ## 投放吞吐量 {#delivery-throughput}
 
@@ -147,9 +153,9 @@ ht-degree: 25%
 
 ![按类型量度划分错误](assets/global_report_email_breakdown_type.png){zoomable="yes"}{align="center"}
 
-每个类型&#x200B;**表和图形的**&#x200B;错误划分显示了与各个域中遇到的潜在错误相关的数据，具体指标如下所示。
+每个类型&#x200B;]**表和图形的**[!UICONTROL &#x200B;错误划分显示了与各个域中遇到的潜在错误相关的数据，具体指标如下所示。
 
-此报告中显示的错误会触发隔离过程。 有关隔离管理的更多信息，请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html?lang=zh-Hans){target="_blank"}。
+此报告中显示的错误会触发隔离过程。 有关隔离管理的更多信息，请参阅[Campaign v8 （客户端控制台）文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/campaigns/send/failures/delivery-failures.html){target="_blank"}。
 
 +++详细了解每种类型量度的错误细分。
 
@@ -178,7 +184,7 @@ ht-degree: 25%
 
 ![每个域量度的错误细分](assets/global_report_email_breakdown_domain.png){zoomable="yes"}{align="center"}
 
-每个域&#x200B;**表和图形的**&#x200B;[!UICONTROL &#x200B;错误划分显示了与每个域中潜在错误相关的数据。 指标与上面详述的每种类型&#x200B;]&#x200B;**表和图表的**&#x200B;错误划分共同。
+每个域&#x200B;]**表和图形的**[!UICONTROL &#x200B;错误划分显示了与每个域中潜在错误相关的数据。 指标与上面详述的每种类型&#x200B;]**表和图表的**[!UICONTROL &#x200B;错误划分共同。
 
 ## 跟踪指标 {#tracking-indicators-email}
 

@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/6CerJ1hOBDDc3gAN-AQFuxkiBpbcxH-2YLPAXaB
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 1c4cdd5164d0cf572e9b88881bbe240b06308866
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 50%
+source-wordcount: '566'
+ht-degree: 46%
 ---
 # 生成受众 {#build-audience}
 
@@ -18,6 +18,12 @@ ht-degree: 50%
 >id="acw_orchestration_build_audience"
 >title="生成受众活动"
 >abstract="通过&#x200B;**生成受众**&#x200B;活动，可定义将进入工作流的受众。 在工作流的上下文中发送消息时，不在渠道活动中，而是在&#x200B;**生成受众**&#x200B;活动中定义消息受众。"
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“构建”受众定义进入工作流的群体，选择现有受众或基于查询的选择，并查看将受众与渠道投放相结合的示例以得到正确的用户档案。
+
+>[!ENDSHADEBOX]
 
 **生成受众**&#x200B;活动是一个&#x200B;**定位**&#x200B;活动。 此活动允许您定义将输入工作流的受众。 在工作流的上下文中发送消息时，不在渠道活动中，而是在&#x200B;**生成受众**&#x200B;活动中定义消息受众。
 

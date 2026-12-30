@@ -16,18 +16,24 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 18%
+source-wordcount: '1367'
+ht-degree: 17%
 ---
 # 创建事务型消息
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建事务型消息模板、生成链接到事件类型的消息以及添加优惠，以便在触发事件时自动发送个性化消息。
+
+>[!ENDSHADEBOX]
 
 在事务型消息传递中，事件会触发个性化消息的发送。 要启用此功能，请为每个事件类型创建一个消息模板。 这些模板包含个性化事务型消息的所有必要信息。
 
 ## 创建事务型消息模板 {#transactional-template}
 
-在Campaign Web用户界面中，事务性消息配置的第一步是创建模板或直接创建消息。 这与客户端控制台[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/send/real-time/transactional)上的事务性消息的配置不同。
+在Campaign Web用户界面中，事务性消息配置的第一步是创建模板或直接创建消息。 这与客户端控制台](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/real-time/transactional)上的[事务性消息的配置不同。
 
 事务型消息模板可用于在到达最终受众之前预览用户档案收到的投放内容。 例如，管理员可以设置和配置模板，以便营销用户随时使用。
 
@@ -77,7 +83,7 @@ ht-degree: 18%
 * **[!UICONTROL 执行文件夹]**，在执行后存储消息。
 * **[!UICONTROL 传递代码]**，如果需要，该代码有助于识别消息以进行报告。
 * **[!UICONTROL 描述]**。
-* 在枚举&#x200B;*deliveryNature*&#x200B;中列出的&#x200B;**[!UICONTROL Nature]**，它是您的投放的性质。 [了解有关枚举的详细信息](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/config/configuration/ui-settings#enumerations)。
+* 在枚举&#x200B;*deliveryNature*&#x200B;中列出的&#x200B;**[!UICONTROL Nature]**，它是您的投放的性质。 [了解有关枚举的详细信息](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/configuration/ui-settings#enumerations)。
 
 ![显示事务性消息模板属性部分的屏幕截图。](assets/template-properties.png){zoomable="yes"}
 
