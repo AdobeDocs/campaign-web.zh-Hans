@@ -73,13 +73,13 @@ ht-degree: 3%
   >
   >考虑资格期限与父类别的交集：即使优惠自己的计划更广，也仅在父类别也符合资格时显示优惠。
 
-* **[!UICONTROL 目标上的筛选器]** — 单击&#x200B;**[!UICONTROL 创建筛选器]**&#x200B;以打开规则生成器并将选件限制为特定受众。 将筛选器留空以使选件符合整个环境受众的条件。 要重用在平台级别声明的&#x200B;**预定义过滤器**，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html){target="_blank"}。 预定义过滤器是从客户端控制台创建的。
+* **[!UICONTROL 目标上的筛选器]** — 单击&#x200B;**[!UICONTROL 创建筛选器]**&#x200B;以打开规则生成器并将选件限制为特定受众。 将筛选器留空以使选件符合整个环境受众的条件。 要重用在平台级别声明的&#x200B;**预定义过滤器**，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-predefined-filters.html?lang=zh-Hans){target="_blank"}。 预定义过滤器是从客户端控制台创建的。
 
 * **[!UICONTROL 管理优惠权重]** — 单击&#x200B;**[!UICONTROL 显示优惠权重]**，然后单击&#x200B;**[!UICONTROL 添加权重]**，以便在多个优惠同时符合条件时影响优惠的优先级。 每个权重均具有开始日期、结束日期和可选过滤器。
 
 >[!NOTE]
 >
->优惠引擎通过降低权重对符合条件的优惠进行排序，并首先返回最高加权建议。 选择逻辑（称为&#x200B;**套利**）还考虑了在父类别和环境上配置的资格规则和权重。 在[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html){target="_blank"}中了解有关套利原则的更多信息。
+>优惠引擎通过降低权重对符合条件的优惠进行排序，并首先返回最高加权建议。 选择逻辑（称为&#x200B;**套利**）还考虑了在父类别和环境上配置的资格规则和权重。 在[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-best-practices.html?lang=zh-Hans){target="_blank"}中了解有关套利原则的更多信息。
 
 ### 定义内容 {#content}
 
@@ -149,5 +149,5 @@ ht-degree: 3%
 
 选件处于活动状态时，可以从任何以匹配选件空间为目标的投放中进行选择。 在[将优惠添加到您的消息](../msg/offers.md)中了解如何在投放中设置优惠。
 
-有关完整的出站投放集成，包括如何生成引擎调用以及如何将跟踪应用于选件链接，请参阅出站投放[&#128279;](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html){target="_blank"}中的Campaign v8文档选件。
+有关完整的出站投放集成，包括如何生成引擎调用以及如何将跟踪应用于选件链接，请参阅出站投放[&#128279;](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-send-offers.html?lang=zh-Hans){target="_blank"}中的Campaign v8文档选件。
 
